@@ -1,0 +1,23 @@
+This documentation is written using `asciidoc`. If you don't know `asciidoc`, it's a simple text format (like Markdown but better -- standardized and with complete feature set), with powerful tools to process it (asciidoctor, asciidoctor-pdf -- to trivially easy convert documents to HTML or PDF). As a bonus, GitHub also interprets Asciidoc, so it even works as a wiki format on GitHub, and has a "formatted preview" when committed to GitHub repo.
+
+* Lack of standard. I feel it deeply because of GitHub and SourceForge wiki differences:
+
+** GitHub Markdown is great at handling paragraphs and code blocks nested in list items. It's a feature I use often.
++
+Like this.
++
+One more?
++
+*** One more list inside.
+*** This one has nested paras too.
++
+Another para
+
+** SourceForge Markdown supports TOC macro, which GitHub lacks (I use https://github.com/ekalinin/github-markdown-toc to solve this, but it's very tiresome and error-prone to repeat this process every time I change the document).
+
+## Nice Asciidoc stuff
+
+* You can express mdash like -- this. It works in Asciidoc nicely! (Although I used to use 3 dashes for this --- but that's just LaTeX history).
+
+* Supports inlines, so it can be used for longer texts.
+
