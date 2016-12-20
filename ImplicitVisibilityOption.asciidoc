@@ -1,0 +1,34 @@
+When you declare a class, ObjectPascal rules say that default
+("implicit") visibility of members is __public__, unless the class is
+declared within \{$M+} state or the class inherits from another class
+declared in \{$M+} state (like TPersistent) -- then it's __published__.
+
+However, pasdoc cannot absolutely correctly implement this behavior (see
+comments at bug 1221900_ for large reasoning; roughly speaking, only the
+compiler knows whether class inherits from another class declared in
+\{$M+} state).
+
+You can control using the command-line option --implicit-visibility how
+exactly pasdoc handles members with "implicit visibility":
+
+* --implicit-visibility=public +
+______________________________________________________________________________________________________________________________________________________________
+Visibility of implicit members is __public__, unless the class is
+declared within \{$M+} state, then visibility is __published__. This is
+the default setting.
+______________________________________________________________________________________________________________________________________________________________
+* --implicit-visibility=published +
+_______________________________________________________ Visibility of
+implicit members is always __published__.
+_______________________________________________________ *
+--implicit-visibility=implicit +
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+Visibility of implicit members is always __implicit__. _Implicit_ is new
+visibility kind, invented only for the sake of pasdoc. It's another
+possible kind for --visible-members option_. By default,
+--visible-members do not include _implicit_ members.
+
+If you don't use --implicit-visibility=implicit CommandLine_ option then
+_no_ members will be ever considered as having an _implicit_ visibility
+by pasdoc.
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________

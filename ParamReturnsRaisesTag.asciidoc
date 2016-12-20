@@ -1,0 +1,29 @@
+link:../PasDoc[PasDoc] supports three link:../SupportedTags[tags] for
+describing functions: @param, @returns and @raises.
+
+* @param marks the description of a function's parameter
+* @returns marks the description of a function's result value
+* @raises marks the description of an exception raised inside a function
+
+Examples:
+
+.... \{ This does something with name and value. @param(Name is a string
+with the item's name) @param(Value is a string with the item's value)
+@returns(@true on success, @false otherwise) @raises(EUnknownItem if the
+name can not be found) } function DoSomething(const Name: string; const
+Value: string): boolean; ....
+
+link:../PasDoc[PasDoc] (currently!) does not check whether the parameter
+names in the description match those of the function. This can be a
+feature if your coding guidelines require some special syntax for
+parameters like this
+
+.... function DoSomething(const _Name: string; const _Value: string):
+boolean; ....
+
+But you don't want to see those underscores in the description.
+
+If you want proper links to parameters and exceptions, you better use
+the exact wording of the names. A future link:../PasDoc[PasDoc] parser
+may parse parameters as kind of local variables, and @@raises may link
+to a description of the exception.

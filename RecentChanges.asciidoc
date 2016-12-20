@@ -1,0 +1,19 @@
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+[[RecentChanges]]_
+
+last, but not least, a randomly chosen page: [[RandomPage(1)]]_
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+'''''
+
+This page contains a list of recent changes in this wiki of
+_[[PageCount]]_ pages_ (more system information on
+link:../SystemInfo[SystemInfo]). For changes on other wikis, see
+../wiki:OpenWiki:WikiSites/Aggregation[WikiSites/Aggregation].
+______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________

@@ -1,0 +1,11 @@
+These users are known contributors/developers, so they don't have to
+answer moinmoin TextCha when editing pages. Please report on pasdoc-main
+mailing list if you'd like to join this group, Michalis can add you
+here.
+
+* APressato
+* link:../GarfieldFr[GarfieldFr]
+* link:../DoDi[DoDi]
+* link:../JohannesBerg[JohannesBerg]
+* link:../MichalisKamburelis[MichalisKamburelis]
+* link:../ThomasMueller[ThomasMueller]

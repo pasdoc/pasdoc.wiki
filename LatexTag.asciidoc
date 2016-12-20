@@ -1,0 +1,39 @@
+The @latex tag is the equivalent of the link:../HtmlTag[@html tag] for
+LaTeX output formats. Text inside a @latex(...) tag will be copied
+verbatim when pasdoc generates documentation in
+link:../LatexOutput[LaTeX] or link:../Latex2RtfOutput[latex2rtf]
+formats, otherwise it will be discarded. E.g.
+
+.... (* Text visible in every output format.
+
+_____________________________________________________________________
+@latex(Some \{bf test} text, visible only in LaTeX/latex2rtf output.)
+
+@html(Some <b>test</b> text, visible only in HTML output.)
+_____________________________________________________________________
+
+[[section]]
+*)
+--
+
+[[example-how-to-include-graphics-in-latex-output]] Example how to
+include graphics in LaTeX output
+-----------------------------------------------
+
+The @latex tag together with the --latex-head
+link:../CommandLine[CommandLine] option can be used to include graphics
+in the LaTeX output. For example, the following inserts a figure with a
+caption.
+
+.... @latex(begin\{figure}[h] centering includegraphics\{algorithm1.png}
+caption\{Polygon, point, and line illustrating algorithm.} end\{figure})
+....
+
+For this to work, however, you must insert one of the following two
+lines into the preamble of the LaTeX document using the --latex-head
+link:../CommandLine[CommandLine] option.
+
+.... usepackage[pdftex]\{graphicx} usepackage[dvips]\{graphicx} ....
+
+Use the first line if you want to create a pdf from the LaTeX file. Use
+the second if you want to create a dvi file from the LaTeX file.

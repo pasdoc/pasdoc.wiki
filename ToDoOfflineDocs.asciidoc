@@ -1,0 +1,37 @@
+We want to create offline documentation for pasdoc (to include in pasdoc
+release archives) generated automatically from content of this wiki.
+
+What do we have:
+
+* We have an old outdated documentation written in LaTeX in pasdoc
+sources, see docs/ subdirectory. It was being converted to pdf and html
+versions using pdflatex and htlatex. This was provided with older (<
+0.9.0) versions of pasdoc. + With pasdoc 0.9.0 the decision is to drop
+it because it is too outdated and lacks too many things (see
+https://sourceforge.net/mailarchive/message.php?msg_id=12114871%5Bmail
+about this]). * Approach that we're currently at is using page
+link:../OfflinePages[OfflinePages] that includes all the relevant wiki
+pages, in the correct order, using [[Include()]] macro. BTW: Some wiki
+pages are _meant_ to be omitted from offline documentation (e.g.
+moinmoin system pages, and also some pages like link:../ToDo[ToDo]) so
+actually it's _good_ that we have to explicitly mention each page on
+link:../OfflinePages[OfflinePages]. + link:../JohannesBerg[JohannesBerg]
+published improved moinmoin text/latex converter to generate offline
+LaTeX version from the wiki, see
+http://moinmoin.wikiwikiweb.de/FormatterMarket/text_latex.py.
+
+What do we want:
+
+* All content from old outdated documentation in docs/pasdoc.tex should
+be moved to wiki. This is __almost done__, but if someone has time, it
+could be worthy to carefully browse docs/pasdoc.tex and check if indeed
+every relevant content is available in wiki. See
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.html%5BHTML
+version] and
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.pdf%5BPDF
+version] of old docs. * Finish Johannes' text_latex.py and appropriately
+hack default moinmoin text/html formatter, see
+(https://sourceforge.net/mailarchive/message.php?msg_id=12116441%5BJohannes
+mail about this] and
+https://sourceforge.net/mailarchive/message.php?msg_id=12117381%5BMichalis
+mail about this]).

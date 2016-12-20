@@ -1,0 +1,13 @@
+_(This page is to be removed, it's contents are instead directly
+available on the main page. Do not link here!)_
+
+Everyone is welcome to
+http://lists.sourceforge.net/lists/listinfo/pasdoc-main%5Bsubscribe to
+the pasdoc-main mailing list] to discuss pasdoc features, contribute
+patches, or report bugs. A
+http://sourceforge.net/mailarchive/forum.php?forum_name=pasdoc-main%5Blist
+archive] is also available.
+
+You can also use the
+https://sourceforge.net/tracker/?group_id=4213%5Btrackers%5D to report
+bugs, feature requests or submit patches.

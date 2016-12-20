@@ -1,0 +1,2 @@
+GraphViz is a toolkit for automatically drawing and arranging graphs.
+Please see http://www.graphviz.org/ for more information.

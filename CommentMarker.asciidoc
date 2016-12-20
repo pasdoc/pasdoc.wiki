@@ -1,0 +1,32 @@
+A "comment marker" is a special marker in the comment that marks this
+comment for use by link:../PasDoc[PasDoc]. By default, pasdoc doesn't
+require any comment marker: any comment that is placed right before
+declaration of some item is automatically incorporated as part of
+documentation.
+
+If you prefer to use some markers, you can control it with the following
+link:../CommandLine[CommandLine] options:
+
+* --staronly + ______________________________________________ Parse only
+\{**, (*** and //** style comments.
+
+Example: :
+
+.... \{__* This is a pasdoc comment for WriteLn } procedure
+WriteLn(const s: string); ....
+________________________________________________ --marker <marker> +
+___________________________________________________________________________________________________________________________________
+Parse only \{<marker>, (*<marker> and //<marker> comments. Overrides the
+--staronly option, which is a shortcut for --marker=**
+
+Example using : as marker: :
+
+.... \{: WriteLn takes a string and writes it to the console @param(s is
+the string to write) @returns(true if successfull and false if there is
+no console window.) } function WriteLn(const s: string): boolean; ....
+___________________________________________________________________________________________________________________________________
+* --marker-optional +
+_______________________________________________________________________________________________________
+Do not require the markers given in --marker <marker> but remove them
+from the comment if they exist.
+_______________________________________________________________________________________________________

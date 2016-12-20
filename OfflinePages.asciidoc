@@ -1,0 +1,33 @@
+[[Include(PasDoc)]]_
+
+[[Include(HtmlOutput)]]_ [[Include(HtmlHelp)]]_
+[[Include(LatexOutput)]]_ [[Include(Latex2RtfOutput)]]_
+
+[[Include(WritingDocumentation)]]_ [[Include(TagsParameters)]]_
+[[Include(TagsParametersWithoutParenthesis)]]_
+
+[[Include(SupportedTags)]]_ [[Include(AbstractTag)]]_
+[[Include(AuthorTag)]]_ [[Include(BrTag)]]_ [[Include(CodeTag)]]_
+[[Include(CreatedLastmodTag)]]_ [[Include(CvsTag)]]_
+[[Include(DeprecatedTag)]]_ [[Include(ExcludeTag)]]_
+[[Include(HtmlTag)]]_ [[Include(InheritedClassnameNameTag)]]_
+[[Include(LatexTag)]]_ [[Include(LinkTag)]]_ [[Include(LongcodeTag)]]_
+[[Include(MemberValueTag)]]_ [[Include(ParamReturnsRaisesTag)]]_
+[[Include(TrueFalseNilTag)]]_
+
+[[Include(CommandLine)]]_ [[Include(CommandlineExamples)]]_
+[[Include(AutoAbstractOption)]]_ [[Include(CacheOption)]]_
+[[Include(CommentMarker)]]_ [[Include(ConditionalDefines)]]_
+[[Include(CssOption)]]_ [[Include(DocumentationTitle)]]_
+[[Include(ExcludeGeneratorOption)]]_ [[Include(FileAsHeaderOrFooter)]]_
+[[Include(FulllinkOption)]]_ [[Include(GraphViz)]]_
+[[Include(GraphVizSupport)]]_ [[Include(IncludeByVisibility)]]_
+[[Include(IncludeInSearchPath)]]_
+[[Include(IntroductionAndConclusion)]]_ [[Include(LinkLookOption)]]_
+[[Include(NameOption)]]_ [[Include(OutputLanguage)]]_
+[[Include(UseTipueSearchOption)]]_ [[Include(WriteUsesList)]]_
+[[Include(ReadDescriptionFromFile)]]_ [[Include(SortOption)]]_
+[[Include(SpellChecking)]]_
+
+[[Include(ObjectPascal)]]_ [[Include(CompilingPasDoc)]]_
+[[Include(MailingList)]]_
