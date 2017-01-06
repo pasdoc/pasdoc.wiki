@@ -1,6 +1,6 @@
 User homepages (personal notes) on the wiki:
 
-* link:JohannesBerg
-* link:GarfieldFr
-* link:ThomasMueller
-* link:MichalisKamburelis
+* link:JohannesBerg[JohannesBerg]
+* link:GarfieldFr[GarfieldFr]
+* link:ThomasMueller[ThomasMueller]
+* link:MichalisKamburelis[MichalisKamburelis]
