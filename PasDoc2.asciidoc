@@ -7,7 +7,8 @@ I put some comments about wiki syntax on my personal page, see
 http://pasdoc.sipsolutions.net/MichalisKamburelis#head-21febe80a72e61b8689d526113c961ee39d59c0a[Michalis' comments about wiki-like syntax].
 --link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* new parser (using Martin Waldenburg's excellent Lexer) * plugins for
+* new parser (using Martin Waldenburg's excellent Lexer)
+* plugins for
 tags instead of hard-coding them +
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 This is not so far away to implement now, that we have TagManager.
@@ -26,7 +27,8 @@ ________________________________________________________________________________
 * parse units in dependency order, ie. when a unit is encountered that
 uses another unit, then try parsing that other unit first. If it cannot
 be found, then write a warning. Allow giving a list of units that should
-not be warned about, and ship a default RTL list. * proper caching of an
+not be warned about, and ship a default RTL list.
+* proper caching of an
 intermediate format, not the final generated documentation +
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________
 _(Done)_ I just treated TPasItem tree (with RawDescription values

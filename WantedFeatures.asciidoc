@@ -5,7 +5,8 @@ list. Alternatively, you can submit your requests to
 http://sourceforge.net/tracker/?group_id=4213&atid=354213[PasDoc feature requests tracker].
 
 * Parse TODO items and save them in a table in a separate file similar
-to AllVariables.html, AllTypes.html, etc. * Support for the ampersand
+to AllVariables.html, AllTypes.html, etc.
+* Support for the ampersand
 operator and the deprecated directive +
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --The deprecated statement can be used to mark methods/etc as
@@ -160,7 +161,8 @@ back comment. Likewise "-" could be used to suppress meaningless
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* link:DocBook[DocBook] output ? * use a Delphi project (.dpr) file
+* link:DocBook[DocBook] output ?
+* use a Delphi project (.dpr) file
 as input and process all files listed there +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 This depends on doing
@@ -172,11 +174,14 @@ link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Delphi IDE-Plugin to build documentation for the current editor window
 on the fly and display it (should work great using the caching
-algorithm) * Delphi IDE-Plugin to show the documentation of a unit on a
+algorithm)
+* Delphi IDE-Plugin to show the documentation of a unit on a
 separate tab page of the editor window with clickable links to the
-actual implementation. (Yes, I am dreaming |;-)| ) * support for
+actual implementation. (Yes, I am dreaming |;-)| )
+* support for
 link:EnvironmentVariables[EnvironmentVariables] in addition to
-link:CommandLine[CommandLine] options, e.g. INCLUDE * allow excluding
+link:CommandLine[CommandLine] options, e.g. INCLUDE
+* allow excluding
 classes from the documentation (or maybe make them invisible, e.g. make
 their members appear to belong to all descendant classes, this would be
 convenient with
@@ -189,7 +194,8 @@ automatically reparse descendent classes of classes in this unit that
 are defined in other units). __* implemented half of this (expires
 units, but not units that need the expired unit)__* implementing
 re-parsing is harder than it appears because units are not parsed in
-dependency order * ship files with defines from Delphi, Kylix and FPC
+dependency order
+* ship files with defines from Delphi, Kylix and FPC
 (maybe even GPC) for different platforms. +
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 If someone wrote his source code, then he already _knows_ about the
@@ -212,9 +218,11 @@ link:MichalisKamburelis[MichalisKamburelis]
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * ability to deal with files that have the same name but are in
 different directories. How does one distinguish those without having
-search paths? * ability to link external documentation that was created
+search paths?
+* ability to link external documentation that was created
 by link:PasDoc[PasDoc] (some mapping file class/function -> html file
-must exist for this) * a link:CommandLine[CommandLine] options
+must exist for this)
+* a link:CommandLine[CommandLine] options
 --file AFilename where AFilename is a config file that contains all
 parameters to use in addition to the command line. This is usefull if
 link:CommandLine[CommandLine] options are very long and/or to

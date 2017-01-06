@@ -123,5 +123,6 @@ So the text "MyProcedure" will be specially formatted in the output
 auto-linking. This means that you can e.g. write TMyClass.MyField and it
 will be turned into a link if there exists a class named TMyClass with a
 field MyField. Similar for things like e.g. MyUnit.MyVariable or even
-MyUnit.TMyClass.MyField. * Auto-linking in pasdoc is quite similar to
+MyUnit.TMyClass.MyField.
+* Auto-linking in pasdoc is quite similar to
 idea of links in doxygen.

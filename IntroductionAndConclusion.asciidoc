@@ -44,7 +44,8 @@ Some special @-tags are allowed only in introduction/conclusion files:
 
 * @shorttitle: In HTML output, the argument is the text used in
 navigation frame to link to the introduction and conclusion. In LaTeX
-output, this tag is ignored. * @title: This is the title of
+output, this tag is ignored.
+* @title: This is the title of
 introduction/conclusion. In HTML output, the argument is the top level
 heading at the beginning of the page for the introduction and
 conclusion. In LaTeX output, the argument is the chapter's title. *

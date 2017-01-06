@@ -10,10 +10,16 @@ controlled by --sort link:CommandLine[CommandLine] option. As an
 argument, this options takes the list of things that should be sorted in
 the final documentation (separated by commas):
 
-* structures (this decides whether summary of classes / objects /
-records / interfaces is sorted on unit page) * constants * functions
-(this applies to global functions / procedures) * types * variables *
-uses-clauses * record-fields * non-record-fields * methods * properties
+* structures (this decides whether summary of classes / objects / records / interfaces is sorted on unit page)
+* constants
+* functions (this applies to global functions / procedures)
+* types
+* variables
+* uses-clauses
+* record-fields
+* non-record-fields
+* methods
+* properties
 
 Example: before 2005-05-25, it was hardcoded in pasdoc what things to
 sort (and what not). To get this behavior, run pasdoc like this:

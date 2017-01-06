@@ -9,7 +9,8 @@ italic text.) @italic( @code(This is a code text (that is also italic).)
 In the example above
 
 * some parentheses are used to indicate where @bold and @code parameters
-begin and end, * and some parentheses (around "(1, 'some_string')" and
+begin and end,
+* and some parentheses (around "(1, 'some_string')" and
 "(that is also italic)") are normal parentheses and will be simply
 copied to the output documentation.
 

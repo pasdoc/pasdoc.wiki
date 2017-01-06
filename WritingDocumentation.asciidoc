@@ -104,11 +104,13 @@ format should show everything:
 * I want to see documentation at least stating that some item exists, if
 there is no description for it. So all items should be documented, even
 those without any description attached. If I want to exclude some item I
-can always use link:ExcludeTag[@exclude tag]. * It makes links
+can always use link:ExcludeTag[@exclude tag].
+* It makes links
 broken, since I can link from some item's description using
 link:LinkTag[@link()] to an item that has no description. And I want
 to be able to make such links, to show user how some item is declared
-and in case I will attach some comment to it in the future. * When both
+and in case I will attach some comment to it in the future.
+* When both
 an overview and a detailed view is shown (in the same HTML page), the
 detailed view should be omitted for all items without any further
 descriptive information.

@@ -21,9 +21,11 @@ Be aware that various documentation formats require various image
 formats:
 
 * latex (that converts pasdoc's latex output to dvi) accepts images only
-in EPS (Encapsulated PostScript) format. * pdflatex (that converts
+in EPS (Encapsulated PostScript) format.
+* pdflatex (that converts
 pasdoc's latex output to pdf) accepts images only in PDF, JPEG and PNG
-formats. * WWW browsers generally accept many image formats (including
+formats.
+* WWW browsers generally accept many image formats (including
 JPEG and PNG), but not EPS and not PDF.
 
 link:PasDoc[PasDoc] doesn't try to convert your supplied image to any
@@ -46,9 +48,11 @@ diagram.pdf diagram.png) } procedure DoSomething; ....
 and this means that
 
 * diagram.eps will be used by latex program when making dvi from
-pasdoc's link:LatexOutput[LatexOutput]. * diagram.pdf will be used by
+pasdoc's link:LatexOutput[LatexOutput].
+* diagram.pdf will be used by
 pdflatex program when making pdf from pasdoc's
-link:LatexOutput[LatexOutput]. * diagram.png will be used in pasdoc's
+link:LatexOutput[LatexOutput].
+* diagram.png will be used in pasdoc's
 link:HtmlOutput[HtmlOutput].
 
 [[detailed-rules]] Detailed rules ~~~~~~~~~~~~~~
@@ -57,10 +61,12 @@ The precise rules when choosing image for each output format are as
 follows:
 
 * For link:HtmlOutput[HtmlOutput], the first specifed image that is
-neither EPS nor PDF will be used. * For pdf section in
+neither EPS nor PDF will be used.
+* For pdf section in
 link:LatexOutput[LatexOutput], the first specifed image that is in
 PDF format will be used. If no such image is available, then the first
-specifed image that is in JPEG or PNG format will be used. * For non-pdf
+specifed image that is in JPEG or PNG format will be used.
+* For non-pdf
 section in link:LatexOutput[LatexOutput] (processed by normal latex
 program, htlatex etc.), the first specifed image that is in EPS format
 will be used.

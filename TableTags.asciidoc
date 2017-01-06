@@ -17,18 +17,22 @@ function ExclusiveOr(Value1, Value2: boolean): boolean; ....
 Notes:
 
 * Every table must have at least one row and every row must have at
-least one cell. * Nested tables (i.e. creating new table within a cell,
-by using @table tag within @cell tag) are allowed. * Table is always
+least one cell.
+* Nested tables (i.e. creating new table within a cell,
+by using @table tag within @cell tag) are allowed.
+* Table is always
 treated as a separate paragraph in the text.
 
 Things to avoid:
 
 * Although it's allowed to put various number of cells into rows of a
 given table, you should not do this, to be sure that you get sensible
-results in all output formats. * Although it's allowed to have any
+results in all output formats.
+* Although it's allowed to have any
 number of @rowHead rows within a given table, and for now results look
 sensible in all output formats, you should refrain from doing this.
-Every @table should have zero or one @rowHead row, no more. * For
+Every @table should have zero or one @rowHead row, no more.
+* For
 LatexOutput_, LaTeX seriously limits the allowed content of @cell: __*
 Lists_ inside a @cell are not allowed.__* Paragraph breaks inside cells
 are allowed but ignored. __* Long lines inside cells are not

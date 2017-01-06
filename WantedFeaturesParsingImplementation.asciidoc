@@ -13,7 +13,8 @@ unit, and get comments from there:
 * To document things visible in the interface by the comments from the
 implementation section. This is useful if you want to keep the interface
 section short, and you simply prefer to put (long) comments in the
-implementation section. * Or to document __everything__, not only things
+implementation section.
+* Or to document __everything__, not only things
 visible in the interface. This is useful if you want a documentation of
 unit internals. Closely related to this is the idea to parse a program
 file (which is very similar to the unit implementation).
@@ -35,12 +36,14 @@ can cheat by simply skipping some things without really understanding
 them (e.g. if you find a token begin then parser can simply consume
 tokens up to a matching end, without paying any attention to what it
 reads). So, keep hacking PasDoc_Parser.pas until it can parse the
-implementation section of your units. * This cannot break existing
+implementation section of your units.
+* This cannot break existing
 pasdoc working, so this feature should be only activated by a
 command-line option, like --parse-implementation. You can add two
 versions: --parse-implementation=only-for-interface and
 --parse-implementation=all, it looks like both approaches have their
-needs. * Decide how to merge documentation between
+needs.
+* Decide how to merge documentation between
 interface/implementation (comments from the interface override comments
 from the implementation? The other way around? Maybe they should be
 glued together?)

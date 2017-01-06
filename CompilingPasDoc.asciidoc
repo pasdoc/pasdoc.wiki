@@ -21,8 +21,10 @@ Lazarus version is always adviced and best tested.
 
 * You can install pasdoc components by installing
 source/packages/lazarus/pasdoc_package.lpk. This package is used by
-console pasdoc and by pasdoc_gui. * You can compile console pasdoc from
-Lazarus by compiling source/console/pasdoc.lpi. * You can compile
+console pasdoc and by pasdoc_gui.
+* You can compile console pasdoc from
+Lazarus by compiling source/console/pasdoc.lpi.
+* You can compile
 pasdoc_gui from Lazarus by compiling source/gui/pasdoc_gui.lpi.
 
 [[fpc-2.0.0]] FPC < 2.0.0 ~~~~~~~~~~~

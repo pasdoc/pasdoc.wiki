@@ -26,7 +26,7 @@ to avoid these star characters in documentation.
 
 Consecutive occurrences of the character are ignored too. Whitespace
 preceding the character to ignore is irrelevant. Trailing characters
-(like in * MyTest *) are _not_ removed from the comments. This is
+(like in `* MyTest *`) are _not_ removed from the comments. This is
 compatible with JavaDoc behavior.
 
 This doesn't interfere with the link:CommentMarker[--staronly and

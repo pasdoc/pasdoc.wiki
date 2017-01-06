@@ -9,7 +9,8 @@ normal latex tools (like latex or pdflatex) because we had to remove
 some things crucial for normal latex tools. So
 
 * if you want to process your file by latex or pdflatex you _must_ use
-link:LatexOutput[LatexOutput] (--format=latex). * if you want to
+link:LatexOutput[LatexOutput] (--format=latex).
+* if you want to
 process your file by latex2rtf you _must_ use latex2rtf output
 (--format=latex2rtf).
 

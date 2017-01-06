@@ -71,9 +71,12 @@ tagging -------------------------------------
 
 * change version of all packages in pasdoc/source/packages/ dir. Right
 now this means changing __* .../packages/lazarus/pasdoc_package.lpk__*
-all Delphi packages * change VERSION in pasdoc/Makefile * change
+all Delphi packages
+* change VERSION in pasdoc/Makefile
+* change
 PASDOC_VERSION and PASDOC_DATE in
-pasdoc/source/components/PasDoc_Versions.pas * Add a tag x.y.z to SVN.
+pasdoc/source/components/PasDoc_Versions.pas
+* Add a tag x.y.z to SVN.
 Use the command like +
 ___________________________________________________________ .... svn
 copy https://svn.code.sf.net/p/pasdoc/code/trunk
@@ -91,8 +94,10 @@ ___________________________________________________________
 + ___________________________________________________ .... lazbuild
 source/packages/lazarus/pasdoc_package.lpk lazbuild
 source/gui/pasdoc_gui.lpi ....
-___________________________________________________ * Compile
-link:PasDocGui[PasDocGui] interactively, from within Lazarus. * Test
+___________________________________________________
+* Compile
+link:PasDocGui[PasDocGui] interactively, from within Lazarus.
+* Test
 pasdoc_gui: for basic test, open the project with pasdoc's autodoc
 source/autodoc/autodoc.pds and hit "Generate".
 
@@ -121,11 +126,13 @@ Notes:
 * Package name for archives with compiled version (created by
 make dist-<os/arch>) is _PasDoc os-arch_ (there's not much space, so the
 word "binary" doesn't fit anymore). Package name for source archive (the
-one created by make dist-src) is __PasDoc Sources__. * Release name
+one created by make dist-src) is __PasDoc Sources__.
+* Release name
 (inside all packages) is just version number (e.g. __0.9.0__). *
 Remember to mark files that should be the default download on some
 systems (Linux, Windows). For Linux, mark 64-bit version to download by
-default, as 64-bit is more popular now. * Download the uploaded files
+default, as 64-bit is more popular now.
+* Download the uploaded files
 and check md5sums, to be absolutely sure they are Ok.
 
 [[final-things-to-do]] Final things to do ------------------
