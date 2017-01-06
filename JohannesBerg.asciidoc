@@ -6,6 +6,4 @@ Another project I started is http://klf.sf.net/[KLF].
 
 '''''
 
-[[link..categoryhomepagecategoryhomepage]]
-link:../CategoryHomepage[CategoryHomepage]
-------------------------------------------
+link:CategoryHomepage[CategoryHomepage]

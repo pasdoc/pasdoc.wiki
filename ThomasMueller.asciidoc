@@ -16,6 +16,4 @@ Other stuff in which I am / have been involved:
 
 '''''
 
-[[link..categoryhomepagecategoryhomepage]]
-link:../CategoryHomepage[CategoryHomepage]
-------------------------------------------
+link:CategoryHomepage[CategoryHomepage]

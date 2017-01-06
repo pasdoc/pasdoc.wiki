@@ -8,8 +8,4 @@ I love this programm!! link:../PasDoc[PasDoc] is really very usefull.
 
 '''''
 
-[[link..categoryhomepagecategoryhomepage]]
-link:../CategoryHomepage[CategoryHomepage]
-------------------------------------------
-
-[Cajun French]
+link:CategoryHomepage[CategoryHomepage]

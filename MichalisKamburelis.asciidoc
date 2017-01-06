@@ -549,6 +549,4 @@ link:../TemplateDocumentation[TemplateDocumentation]_ editing comment is
 
 '''''
 
-[[link..categoryhomepagecategoryhomepage]]
-link:../CategoryHomepage[CategoryHomepage]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:CategoryHomepage[CategoryHomepage]
