@@ -3,7 +3,8 @@ link:CommandLine[CommandLine] option
 ignore <leading-characters> at the beginning of comment lines. This
 means that you can decorate comments like
 
-~~~~
+[source,pascal]
+----
 {*
  * Test
  *} procedure Foo;
@@ -12,11 +13,14 @@ means that you can decorate comments like
   * Test2
   ****************}
 procedure Bar;
-~~~~
+----
 
 and run pasdoc like
 
-.... pasdoc --ignore-leading=* my.pas ....
+[source]
+----
+pasdoc --ignore-leading=* my.pas
+----
 
 to avoid these star characters in documentation.
 
