@@ -78,7 +78,8 @@ GitHub repository as an SVN URL, or you can use SourceForge SVN
 .... svn co http://svn.code.sf.net/p/pasdoc/code/trunk ....
 ____________________________________________________________________________________________________________________________________________________________________________________
 * See link:CompilingPasDoc[CompilingPasDoc] for instructions how to
-compile PasDoc. * See link:ReleaseMaking[ReleaseMaking] to know how
+compile PasDoc.
+* See link:ReleaseMaking[ReleaseMaking] to know how
 we test and package PasDoc for final releases.
 
 While developing PasDoc we also developed some
@@ -87,10 +88,12 @@ link:OtherTools[OtherTools] that you may find useful.
 About these web pages:
 
 * We are using https://moinmo.in/[MoinMoin wiki] to easily update
-these pages. You are welcome to contribute to the documentation! * All
+these pages. You are welcome to contribute to the documentation!
+* All
 text within this wiki is licensed on terms of
 http://www.gnu.org/copyleft/gpl.html[GNU General Public License] (just
-like PasDoc sources). * A
+like PasDoc sources).
+* A
 http://pasdoc.sipsolutions.net/snapshot.tar.bz2[snapshot] of this
 wiki (including all page history) is generated nightly at 3:10 UTC.
 

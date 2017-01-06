@@ -39,7 +39,8 @@ correct_output/html html diff -wur correct_output/htmlhelp htmlhelp diff
 -wur correct_output/latex latex diff -wur correct_output/latex2rtf
 latex2rtf diff -wur correct_output/simplexml simplexml
 
-make validate_html # requires onsgmls installed make validate_simplexml
+make validate_html
+# requires onsgmls installed make validate_simplexml
 # requires xmllint installed
 
 cd scripts/ ./check_cache.sh html ./check_cache.sh htmlhelp

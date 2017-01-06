@@ -15,16 +15,19 @@ command-line options. Pretty much something like this wiki page you're
 reading now.
 ________________________________________________________________________________________________________________________________________________________
 * --version + ______________________________________ Show pasdoc version
-(and related info) ______________________________________ * -v,
+(and related info) ______________________________________
+* -v,
 --verbosity + _____________________________ Set log verbosity (0-6) [2]
 _____________________________ *
 ..%20_-d,%20--conditionals:%20../ConditionalDefines[-D, --define] +
-__________________ Define conditional __________________ * -d,
+__________________ Define conditional __________________
+* -d,
 --conditionals_ + ________________________________ Read conditionals
 from this file ________________________________ *
 link:ReadDescriptionFromFile[-R, --description] +
 _______________________________ Read description from this file
-_______________________________ * link:IncludeInSearchPath[-I,
+_______________________________
+* link:IncludeInSearchPath[-I,
 --include] + ___________________ Include search path ___________________
 * -S, --source +
 ________________________________________________________________________
@@ -44,19 +47,24 @@ Documentation title ___________________ *
 ..%20_-H,%20--header:%20../FileAsHeaderOrFooter[-F, --footer] +
 ______________________ Include file as footer ______________________ *
 -H, --header_ + ______________________ Include file as header
-______________________ * -O, --format + ______________ Output format:
+______________________
+* -O, --format + ______________ Output format:
 ______________ __* html (see link:HtmlOutput[HtmlOutput])__* htmlhelp
 (see HtmlHelp_) __* latex (see link:LatexOutput[LatexOutput])__*
 latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput]) _* simplexml
 (in development version only, will be included in next release)_
 link:OutputOption[-E, --output] + ___________________ Specify output
-path ___________________ * link:ExcludeGeneratorOption[-X,
+path ___________________
+* link:ExcludeGeneratorOption[-X,
 --exclude-generator] + _____________________________ Exclude generator
-information _____________________________ * --include-creation-time_ +
+information _____________________________
+* --include-creation-time_ +
 ________________________________ Show creation time in the output
-________________________________ * link:OutputLanguage[-L,
+________________________________
+* link:OutputLanguage[-L,
 --language] + ___________________ Set output language
-___________________ * --staronly_ +
+___________________
+* --staronly_ +
 _____________________________________________ Parse only \{**, (*** and
 //__* style comments _______________________________________________
 --marker_ +
@@ -85,14 +93,16 @@ link:GraphViz[GraphViz] to generate a unit dependency graph
 __________________________________________________________________________________________________________________________________
 * --link-gv-uses_ + ______________________________________________ Add a
 link to the GVUses to the overview frame
-______________________________________________ * --graphviz-classes_ +
+______________________________________________
+* --graphviz-classes_ +
 _____________________________________________________________________________________________________________________________________
 Write a GVClasses.dot file that can be used for the dot program from
 link:GraphViz[GraphViz] to generate a class hierarchy graph
 _____________________________________________________________________________________________________________________________________
 * --link-gv-classes_ + _____________________________________________ Add
 a link to GVClasses to the overview frame
-_____________________________________________ * --abbreviations +
+_____________________________________________
+* --abbreviations +
 _________________________________________________________________________________________________________________________________________
 Abbreviation file, format is "[name] value", value is trimmed, lines
 that do not start with [ (or whitespace before that) are ignored
@@ -106,13 +116,15 @@ contain one word on every line
 __________________________________________________________________________________________________
 * --cache-dir_ + __________________________________________________
 Cache directory for parsed files (default not set)
-__________________________________________________ * --link-look_ +
+__________________________________________________
+* --link-look_ +
 ______________________________________________________________________
 How multipart links (like @link(Unit.Procedure)) look like in output
 ______________________________________________________________________ *
 --full-link_ + ____________________________________________ Obsolete
 name for --link-look=full option.
-____________________________________________ * --auto-abstract_ +
+____________________________________________
+* --auto-abstract_ +
 _____________________________________________________________________________________________
 Automatically deduce @abstract description of item from 1st sentence of
 it's full description
@@ -124,7 +136,8 @@ one.
 _________________________________________________________________________
 * --use-tipue-search_ + _______________________________________ Use
 tipue search engine in HTML output.
-_______________________________________ * --sort_ +
+_______________________________________
+* --sort_ +
 __________________________________________ Specifies what groups of
 items are sorted. __________________________________________ *
 --introduction_ +
@@ -147,7 +160,8 @@ _______________________________________________________________________
 How pasdoc should handle class members within default class visibility.
 _______________________________________________________________________
 * --no-macro_ + ___________________________ Turn FPC macro support off.
-___________________________ * --auto-link_ +
+___________________________
+* --auto-link_ +
 ______________________________________________________________________________________________
 Automatically turn your identifiers into links, without the need to
 enclose them in @link tag.

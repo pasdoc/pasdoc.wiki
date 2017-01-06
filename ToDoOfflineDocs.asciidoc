@@ -8,7 +8,8 @@ sources, see docs/ subdirectory. It was being converted to pdf and html
 versions using pdflatex and htlatex. This was provided with older (<
 0.9.0) versions of pasdoc. + With pasdoc 0.9.0 the decision is to drop
 it because it is too outdated and lacks too many things (see
-https://sourceforge.net/mailarchive/message.php?msg_id=12114871[mail about this]). * Approach that we're currently at is using page
+https://sourceforge.net/mailarchive/message.php?msg_id=12114871[mail about this]).
+* Approach that we're currently at is using page
 link:OfflinePages[OfflinePages] that includes all the relevant wiki
 pages, in the correct order, using [[Include()]] macro. BTW: Some wiki
 pages are _meant_ to be omitted from offline documentation (e.g.
@@ -26,7 +27,8 @@ be moved to wiki. This is __almost done__, but if someone has time, it
 could be worthy to carefully browse docs/pasdoc.tex and check if indeed
 every relevant content is available in wiki. See
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.html[HTML version] and
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.pdf[PDF version] of old docs. * Finish Johannes' text_latex.py and appropriately
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.pdf[PDF version] of old docs.
+* Finish Johannes' text_latex.py and appropriately
 hack default moinmoin text/html formatter, see
 (https://sourceforge.net/mailarchive/message.php?msg_id=12116441[Johannes mail about this] and
 https://sourceforge.net/mailarchive/message.php?msg_id=12117381[Michalis mail about this]).

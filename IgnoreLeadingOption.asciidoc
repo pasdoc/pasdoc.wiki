@@ -3,8 +3,16 @@ link:CommandLine[CommandLine] option
 ignore <leading-characters> at the beginning of comment lines. This
 means that you can decorate comments like
 
-.... \{* * Test __} procedure Foo; \{__*************** *
-Test2****************} procedure Bar; ....
+~~~~
+{*
+ * Test
+ *} procedure Foo;
+
+{ ***************
+  * Test2
+  ****************}
+procedure Bar;
+~~~~
 
 and run pasdoc like
 

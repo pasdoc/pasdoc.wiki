@@ -41,16 +41,21 @@ displayed where section numbers like (6.3) should be).
 Like instructed by latex2rtf, you must first generate docs.aux using one
 of normal latex tools. E.g. use the following set of commands:
 
-.... # Make docs.tex usable with latex pasdoc --format=latex
---output=latex/ ...
+....
+# Make docs.tex usable with latex
+pasdoc --format=latex --output=latex/ ...
 
-# Make latex/docs.aux file cd latex/ latex docs.tex cd ../
+# Make latex/docs.aux file
+cd latex/
+latex docs.tex
+cd ../
 
-# Make docs.tex usable with latex2rtf pasdoc --format=latex2rtf
---output=latex2rtf/ ...
+# Make docs.tex usable with latex2rtf
+pasdoc --format=latex2rtf --output=latex2rtf/ ...
 
-# Make docs.rtf using latex/docs.aux file cd latex2rtf/ latex2rtf -a
-../latex/docs.aux docs.tex ....
+# Make docs.rtf using latex/docs.aux file
+cd latex2rtf/
+latex2rtf -a ../latex/docs.aux docs.tex ....
 
 [[other-latex2rtf-warnings]] Other latex2rtf warnings
 ------------------------

@@ -14,7 +14,8 @@ Examples below will use the second case, @link(UnitName.Identifier).
 * --link-look=default + This is the default setting, this is simple:
 when you write link like @link(UnitName.Identifier), pasdoc will display
 it as a text "UnitName.Identifier" that links to UnitName.Identifier.
-Pretty obvious, huh ? * --link-look=full + This tells pasdoc to display
+Pretty obvious, huh ?
+* --link-look=full + This tells pasdoc to display
 link like @link(UnitName.Identifier) as __* Text "UnitName" that links
 to UnitName__* Then period _* Then text "Identifier" that links to
 UnitName.Identifier + The effect is that pasdoc also shows the text
