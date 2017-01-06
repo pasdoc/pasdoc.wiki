@@ -13,7 +13,7 @@ Parsing logic is simple: If a tag requires some parameters but you do
 not put an opening parenthesis '(' char right after it, then the tag's
 parameters are supposed to span to the end of line (or to the end of
 comment). Note that this rule does not "break" the behavior of
-parameter-less tags like link:../InheritedClassnameNameTag[@name tag].
+parameter-less tags like link:InheritedClassnameNameTag[@name tag].
 Also it does not break comments that enclose tag parameters in
 parenthesis.
 

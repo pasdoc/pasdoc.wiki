@@ -1,7 +1,7 @@
 Pasdoc extracts documentation from the comments that you place in your
 source code. Basically, you just place a description of each item in the
 comment right before this item's declaration. See
-link:../WhereToPlaceComments[WhereToPlaceComments] for more detailed
+link:WhereToPlaceComments[WhereToPlaceComments] for more detailed
 explanation. Below you can find a detailed overview how pasdoc
 interprets some special things in your comments.
 
@@ -12,7 +12,7 @@ interprets some special things in your comments.
 
 [[expanding--tags]] Expanding @-tags ~~~~~~~~~~~~~~~~
 
-See link:../SupportedTags[SupportedTags].
+See link:SupportedTags[SupportedTags].
 
 [[whitespace]] Whitespace ~~~~~~~~~~
 
@@ -70,15 +70,15 @@ Pasdoc automatically recognizes URLs (like
 http://pasdoc.sourceforge.net/) in your comments and appropriately
 presents them in the output format, so that user reading generated
 documentation is able to easily navigate to given URL. E.g. in case of
-link:../HtmlOutput[HtmlOutput] URLs will be converted to links
-<a href="...">...</a>. In case of link:../LatexOutput[LatexOutput] URLs
+link:HtmlOutput[HtmlOutput] URLs will be converted to links
+<a href="...">...</a>. In case of link:LatexOutput[LatexOutput] URLs
 will be presented with \html command.
 
 '''''
 
 [[help-insight-comments]] Help Insight comments ---------------------
 
-link:../PasDoc[PasDoc] also recognizes Help Insight comments, that start
+link:PasDoc[PasDoc] also recognizes Help Insight comments, that start
 with three slashes and use HTML-like tags. See
 http://delphi.wikia.com/wiki/Help_insight. An example straight from that
 page:
@@ -97,16 +97,16 @@ handles this.</param> procedure Parse(const _CmdLine: string); ....
 
 Note that even undocumented items (that you did not annotate with any
 comment pasdoc could use) should be visible in every output format.
-Previously link:../LatexOutput[LatexOutput] omitted such undocumented
+Previously link:LatexOutput[LatexOutput] omitted such undocumented
 things, but now it doesn't. Here's some reasoning why every output
 format should show everything:
 
 * I want to see documentation at least stating that some item exists, if
 there is no description for it. So all items should be documented, even
 those without any description attached. If I want to exclude some item I
-can always use link:../ExcludeTag[@exclude tag]. * It makes links
+can always use link:ExcludeTag[@exclude tag]. * It makes links
 broken, since I can link from some item's description using
-link:../LinkTag[@link()] to an item that has no description. And I want
+link:LinkTag[@link()] to an item that has no description. And I want
 to be able to make such links, to show user how some item is declared
 and in case I will attach some comment to it in the future. * When both
 an overview and a detailed view is shown (in the same HTML page), the

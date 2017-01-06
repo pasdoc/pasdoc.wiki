@@ -1,7 +1,7 @@
-link:../PasDoc[PasDoc] uses the tag @longcode to mark example code which
+link:PasDoc[PasDoc] uses the tag @longcode to mark example code which
 is preformatted so the layout should not be changed in the output. In
-addition link:../PasDoc[PasDoc] will add code highlighting like in the
-Delphi IDE (see also link:../CodeTag[@code]).
+addition link:PasDoc[PasDoc] will add code highlighting like in the
+Delphi IDE (see also link:CodeTag[@code]).
 
 For compatibility with older pasdoc behaviour, you must specify an extra
 "marker" character at the beginning and at the end of text that will be
@@ -24,7 +24,7 @@ this line. // It will be formatted as if it were meaningful pascal code.
 end; end; #) } ....
 
 Note that this tag does not expand its parameter (see
-link:../TagsParameters[TagsParameters]), which means that @-tags are
+link:TagsParameters[TagsParameters]), which means that @-tags are
 _not_ expanded inside the parameter of this tag, paragraphs are _not_
 inserted, and you can simply write @ char to get it in the output (no
 need to double it, like @@).

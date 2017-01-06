@@ -1,17 +1,17 @@
-You can try the current development version of link:../PasDoc[PasDoc] by
+You can try the current development version of link:PasDoc[PasDoc] by
 downloading snapshot from here:
 
 [[httpmichalis.ii.uni.wroc.plpasdoc-snapshots]]
 http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
 ------------------------------------------------
 
-These snapshots look like regular link:../PasDoc[PasDoc] releases, but
+These snapshots look like regular link:PasDoc[PasDoc] releases, but
 are actually compiled (every night) from current SVN code.
 
 Don't be confused by their version numbers. As version, they show the
-number of last released link:../PasDoc[PasDoc] version, but in fact they
+number of last released link:PasDoc[PasDoc] version, but in fact they
 are just snapshots. When reporting bugs for them, please mention that
 you used the snapshots, and mention their date (or SVN revision).
 
 Remember that you can always download and compile current pasdoc sources
-yourself. See https://sourceforge.net/svn/?group_id=4213[SourceForge SVN instructions] and link:../CompilingPasDoc[CompilingPasDoc].
+yourself. See https://sourceforge.net/svn/?group_id=4213[SourceForge SVN instructions] and link:CompilingPasDoc[CompilingPasDoc].

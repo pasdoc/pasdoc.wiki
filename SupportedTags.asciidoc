@@ -1,34 +1,34 @@
-You can use tags inside the comments to have link:../PasDoc[PasDoc]
+You can use tags inside the comments to have link:PasDoc[PasDoc]
 automatically add some information or have it treat some text in a
 special manner. A tag is always prefixed with the "@" character. Some
 tags require an argument which must be enclosed in braces (see also
-link:../TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]),
-others do not, see link:../TagsParameters[TagsParameters].
+link:TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]),
+others do not, see link:TagsParameters[TagsParameters].
 
 Alphabetical list of supported tags:
 
 * @@: Insert the @ character literally
 
-* link:../AbstractTag[@abstract]: Specify a short abstract of the
+* link:AbstractTag[@abstract]: Specify a short abstract of the
 description * ..%20_@section:[@anchor]: Set up an invisible anchor
-inside introduction/conclusion * link:../AuthorTag[@author]: Specify an
+inside introduction/conclusion * link:AuthorTag[@author]: Specify an
 author's name (and email address etc.) *
 ..%20_@italic:%20../BoldAndItalicTags[@bold]: Format text using bold
-font * link:../BrTag[@br]: Force line break * ..%20_@row:[@cell]: Create
+font * link:BrTag[@br]: Force line break * ..%20_@row:[@cell]: Create
 a cell in a table * ..%20_@inherited:[@classname]: Insert the class name
 * ..%20_CodeTag:%20../CodeTag[@code]: Format argument as code example
 (see also ..%20_@longcode:%20../LongcodeTag[LongcodeTag]) *
 ..%20_@lastmod:%20../CreatedLastmodTag[@created]: Specify creation date
-of this item * link:../CvsTag[@cvs]: Obtain last modification time or
+of this item * link:CvsTag[@cvs]: Obtain last modification time or
 author name from cvs $Date and $Author keywords *
 ..%20_@item:[@definitionList]: Create definition list *
-link:../DeprecatedTag[@deprecated]: Mark this item as deprecated *
-link:../ExcludeTag[@exclude]: Exclude this item from documentation *
+link:DeprecatedTag[@deprecated]: Mark this item as deprecated *
+link:ExcludeTag[@exclude]: Exclude this item from documentation *
 ..%20_@nil:[@false]: Insert the specially formatted text "false" *
-link:../HtmlTag[@html]: Insert the direct HTML code into HTML output *
-link:../ImageTag[@image]: Include image file *
-link:../IncludeTag[@include]: Include description from file *
-link:../IncludeCodeTag[@includeCode]: Include Pascal code (like a longer
+link:HtmlTag[@html]: Insert the direct HTML code into HTML output *
+link:ImageTag[@image]: Include image file *
+link:IncludeTag[@include]: Include description from file *
+link:IncludeCodeTag[@includeCode]: Include Pascal code (like a longer
 code example) from file * @inherited_: Insert the name of the ancestor
 class or member *
 ..%20_@name:%20../InheritedClassnameNameTag[@inheritedClass]: Insert the
@@ -38,8 +38,8 @@ label for next item within definition list * @itemSetNumber_: Change the
 number of next item inside ordered list *
 ..%20_@orderedList:[@itemSpacing]: Control the vertical spacing between
 items of a list * @lastmod_: Specify last modification date of this item
-* link:../LatexTag[@latex]: Insert direct LaTeX code into LaTeX output *
-link:../LinkTag[@link]: Insert a link to another item * @longcode_:
+* link:LatexTag[@latex]: Insert direct LaTeX code into LaTeX output *
+link:LinkTag[@link]: Insert a link to another item * @longcode_:
 Format argument as multiline Pascal code example (see also CodeTag_) *
 ..%20_@value:%20../MemberValueTag[@member]: Specify description for a
 member (field, method, property) of a structure in description of this
@@ -49,20 +49,20 @@ specially formatted text "nil" here *
 parameter of this tag auto-linking is never used * @noAutoLinkHere_:
 Never auto-link to this item * @orderedList_: Create ordered list *
 ..%20_@raises:[@param]: Describe the parameter of this method (or
-procedure/function) * link:../PreformattedTag[@preformatted]: Insert
+procedure/function) * link:PreformattedTag[@preformatted]: Insert
 text using fixed-width font and preserving whitespace * @raises_:
 Describe the exception which may be raised by this method *
-link:../ParamReturnsRaisesTag[@return, @returns]: Describe function's
+link:ParamReturnsRaisesTag[@return, @returns]: Describe function's
 return value * @row_: Create a row in a table *
 ..%20_@table:%20../TableTags[@rowHead]: Create a heading row in a table
 * @section_: Start new section inside introduction/conclusion *
-link:../SeeAlsoTag[@seealso]: Create "See also" section for given item *
+link:SeeAlsoTag[@seealso]: Create "See also" section for given item *
 ..%20_@title:%20../IntroductionAndConclusion[@shorttitle]: Short title
 of introduction/conclusion * @table_: Create a table *
-link:../TableOfContentsTag[@tableOfContents]: Insert table of contents
+link:TableOfContentsTag[@tableOfContents]: Insert table of contents
 into introduction/conclusion * @title_: Title of introduction/conclusion
-* link:../TrueFalseNilTag[@true]: Insert the specially formatted text
-"true" * link:../ListTags[@unorderedList]: Create unordered list *
+* link:TrueFalseNilTag[@true]: Insert the specially formatted text
+"true" * link:ListTags[@unorderedList]: Create unordered list *
 @value_: Description for enumerated value in description of it's
 enumerated type
 
@@ -71,11 +71,11 @@ Some other special @-constructs:
 * @-: Insert short dash. Usually you can simply write "-", no need to
 precede it with %22@%22, but in some special cases it's needed if you
 want to avoid creating en-dash or em-dash in the output. See
-link:../WritingDocumentation[WritingDocumentation] for notes about
+link:WritingDocumentation[WritingDocumentation] for notes about
 en-dashes and em-dashes. * @(: Insert the opening parenthesis character.
 Usually you can simply write "(", no need to precede it with %22@%22,
 but in some special cases it's needed --- see
-link:../TagsParametersMatching[TagsParametersMatching]. * @): Insert the
+link:TagsParametersMatching[TagsParametersMatching]. * @): Insert the
 closing parenthesis character. Usually you can simply write ")", no need
 to precede it with %22@%22, but in some special cases it's needed ---
-see link:../TagsParametersMatching[TagsParametersMatching].
+see link:TagsParametersMatching[TagsParametersMatching].

@@ -13,7 +13,7 @@ allowed, and all other pasdoc features (like paragraphs) work. In
 particular, you can use @orderedList and @unorderedList tags within
 @item tag, thus creating nested lists. Nested lists may be of any depth,
 but you should be aware that some output formats like
-link:../LatexOutput[LatexOutput] have their own constrains on maximum
+link:LatexOutput[LatexOutput] have their own constrains on maximum
 nesting depth.
 
 [[simple-example]] Simple example ~~~~~~~~~~~~~~
@@ -90,7 +90,7 @@ multiple times within the same list --- only the last occurence of
 procedure EatFruit(Fruit: Integer); ....
 
 Actually, we could use
-link:../TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]
+link:TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]
 feature and just omit some parenthesis from example above:
 
 .... \{ You can eat various fruits: @unorderedList( @itemSpacing Compact

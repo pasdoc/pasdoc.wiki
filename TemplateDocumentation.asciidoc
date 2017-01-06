@@ -11,7 +11,7 @@ TObject > TTemplateUser
 
 so that the templating is invisible in the documentation.
 
-link:../JohannesBerg[JohannesBerg]: I propose to introduce a new tag
+link:JohannesBerg[JohannesBerg]: I propose to introduce a new tag
 @template specifically for this (after all, the people writing the
 program should decide whats in |;)| ). The @template tag on a class
 would cause the class to be skipped when creating documentation, but

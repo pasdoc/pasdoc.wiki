@@ -1,6 +1,6 @@
 [[wanted-features]] Wanted features ---------------
 
-If you are missing anything from link:../PasDoc[PasDoc], add it to this
+If you are missing anything from link:PasDoc[PasDoc], add it to this
 list. Alternatively, you can submit your requests to
 http://sourceforge.net/tracker/?group_id=4213&atid=354213[PasDoc feature requests tracker].
 
@@ -12,10 +12,10 @@ ________________________________________________________________________________
 deprecated, which will give a warning when used. The ampersand operator
 can be used to distinguish between keywords and identifiers
 
-link:../MichalisKamburelis[MichalisKamburelis] answer: handling the
+link:MichalisKamburelis[MichalisKamburelis] answer: handling the
 @deprecated tag, as well as recognizing "deprecated" directive in the
 source code, are already implemented since a long time (see
-link:../DeprecatedTag[DeprecatedTag]). Patches for ampersand operator
+link:DeprecatedTag[DeprecatedTag]). Patches for ampersand operator
 are welcome |:)| — it should be easy by modifying only PasDoc_Tokenizer
 sources.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -24,12 +24,12 @@ ________________________________________________________________________________
 * Additional special tags and more +
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I'm using a wide range of several documents processors
-(link:../JavaDoc[JavaDoc], link:../CppDoc[CppDoc], Doxygen ect.) for
+(link:JavaDoc[JavaDoc], link:CppDoc[CppDoc], Doxygen ect.) for
 different languages. One common thing uniting these programs is their
 ability to describe more informations about the document, its
 relationship to the whole API ect. To make it short: I'm missing special
 tags like @version and @since. Both tags are commonly in use and should
-be introduced to link:../PasDoc[PasDoc]. It's very hard to find out when
+be introduced to link:PasDoc[PasDoc]. It's very hard to find out when
 a unit ect. had been introduced to the API or had been changed in depth
 without such tags. Such informations including @author should appear at
 the top of the page and not at the bottom. Last but not least there
@@ -40,7 +40,7 @@ ________________________________________________________________________________
 * Comment grouping +
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --Would it be possible to set a command line option for
-link:../PasDoc[PasDoc] to group related identifiers that are documented
+link:PasDoc[PasDoc] to group related identifiers that are documented
 by one comment:
 
 .... //Similar Procedures procedure ProcA1; procedure ProcA2; procedure
@@ -56,9 +56,9 @@ here:
 http://pasdoc.sipsolutions.net/MichalisKamburelis#head-37b668d7adfade5942c8c734e62a83100e67327f
 . I don't think that we can do it without any @-tags (like your
 example), because this would tend to group too many things. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 
-I [link:../DoDi[DoDi]] agree2, and suggest a more flexible system for
+I [link:DoDi[DoDi]] agree2, and suggest a more flexible system for
 grouping and nesting related items together. It should extend the
 currently fixed item classification, in e.g. classes with
 fields/methods/properties, or units with constants/variables/procedures.
@@ -88,7 +88,7 @@ return code and all following words are the description.
 
 Seems like a good idea. But for backward compatibility, new tag should
 be named different, like @returnsValue. Old @returns with old behavior
-should stay. – link:../MichalisKamburelis[MichalisKamburelis]
+should stay. – link:MichalisKamburelis[MichalisKamburelis]
 
 No problem, when the Result is treated like a parameter or any other
 (local) variable. The parser can provide all required (type)
@@ -125,10 +125,10 @@ option, like --assign-comments-rigorously. But
 should stay without documentation 2. In the good documentation most
 items _have_ some documentation comment 3. There is other method to
 prevent pasdoc from using unwanted comment: see
-link:../CommentMarker[CommentMarker]
+link:CommentMarker[CommentMarker]
 
 So I would say that there is no real need to implement this. Any
-arguments anyone ? – link:../MichalisKamburelis[MichalisKamburelis]
+arguments anyone ? – link:MichalisKamburelis[MichalisKamburelis]
 
 --I think, that above mentioned cases can be easily distinguished by the
 type of the comment: is it placed after code or on the separate line. It
@@ -145,10 +145,10 @@ this page (in "Duplicate requests" section) – I like the idea of inline
 comments, but I prefer to recognize them by the special character "<".
 So in that case I also don't want to introduce a difference between a
 comment "after code on the same line" and "on separate line". –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-link:../DoDi[DoDi]: Many source files consistently follow different
+link:DoDi[DoDi]: Many source files consistently follow different
 rules. It would be a nice feature to default multi-line "\{ }" comments
 to forward, and single-line "//" comments to back comments. Apart from
 such defaults, every comment should be markable as a ">" forward or "<"
@@ -160,27 +160,27 @@ back comment. Likewise "-" could be used to suppress meaningless
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* link:../DocBook[DocBook] output ? * use a Delphi project (.dpr) file
+* link:DocBook[DocBook] output ? * use a Delphi project (.dpr) file
 as input and process all files listed there +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 This depends on doing
-link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
+link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
 (at least partially, just to parse the "program" keyword + program name
 + ";" + the uses clause (with the unit names optionally followed by "in"
 + (string) filename). It's quite easy actually |:)| –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Delphi IDE-Plugin to build documentation for the current editor window
 on the fly and display it (should work great using the caching
 algorithm) * Delphi IDE-Plugin to show the documentation of a unit on a
 separate tab page of the editor window with clickable links to the
 actual implementation. (Yes, I am dreaming |;-)| ) * support for
-link:../EnvironmentVariables[EnvironmentVariables] in addition to
-link:../CommandLine[CommandLine] options, e.g. INCLUDE * allow excluding
+link:EnvironmentVariables[EnvironmentVariables] in addition to
+link:CommandLine[CommandLine] options, e.g. INCLUDE * allow excluding
 classes from the documentation (or maybe make them invisible, e.g. make
 their members appear to belong to all descendant classes, this would be
 convenient with
-http://www.dummzeuch.de/delphi/object_pascal_templates/english.html[pseudo templates] (link:../TemplateDocumentation[TemplateDocumentation]) *
+http://www.dummzeuch.de/delphi/object_pascal_templates/english.html[pseudo templates] (link:TemplateDocumentation[TemplateDocumentation]) *
 optionally calculate correct line numbers and put those into the output
 * make caching work properly by putting the unit file's timestamp into
 the cache file and comparing it with the current on-disk timestamp. This
@@ -208,22 +208,22 @@ documentation to keep it up-to-date with new compiler versions!). That
 said: if someone really wants to take a shot at preparing such files, go
 on, you are welcome to add them to this wiki. If you will do it well, we
 will include them in pasdoc. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * ability to deal with files that have the same name but are in
 different directories. How does one distinguish those without having
 search paths? * ability to link external documentation that was created
-by link:../PasDoc[PasDoc] (some mapping file class/function -> html file
-must exist for this) * a link:../CommandLine[CommandLine] options
+by link:PasDoc[PasDoc] (some mapping file class/function -> html file
+must exist for this) * a link:CommandLine[CommandLine] options
 --file AFilename where AFilename is a config file that contains all
 parameters to use in addition to the command line. This is usefull if
-link:../CommandLine[CommandLine] options are very long and/or to
+link:CommandLine[CommandLine] options are very long and/or to
 distribute them with the project. +
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I don't see much reason for this. If you want such thing then you should
 use some script (like bash, sh (or even bat if you must)). Otherwise,
 pretty much every command-line program in the whole world would need
-such option. link:../MichalisKamburelis[MichalisKamburelis].
+such option. link:MichalisKamburelis[MichalisKamburelis].
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Generating doc as XML format. After that you can use a XSLT processor
 to generate the final format. The code is parsed one time and it's
@@ -244,10 +244,10 @@ XML output would be similar to fpdoc's XML output. Oh, and fpdoc _input_
 format is also XML. So this is another version of XML that I'd like to
 implement, and actually right now this is the most important output
 format for me to implement one day – see my homepage on this wiki for
-more info about this. – link:../MichalisKamburelis[MichalisKamburelis]
+more info about this. – link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *
-link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
+link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
 * Generating Labels and URL in Graphviz files to link images classes
 files in HTML (or HTML Help).
 http://home.so-net.net.tw/oodtsen/wingraphviz/index.htm[Look How to do in Clinet-side image map]. With this feature, it's possible to navigate
@@ -264,37 +264,37 @@ maps assigned to graphviz images. This would require automatically
 calling dot program – this indeed should be done, I'll have to
 investigate how to implement it nicely, so that pasdoc will not fail if
 dot can't be executed. This should also remove some mess with four
-link:../CommandLine[CommandLine] required to use graphviz – only two
-link:../CommandLine[CommandLine] options shoud be needed for this. Also,
+link:CommandLine[CommandLine] required to use graphviz – only two
+link:CommandLine[CommandLine] options shoud be needed for this. Also,
 you can process files to svg format, then you will have links included
 directly in svg file, and then we don't have to make client-side maps in
 HTML at all. Unfortunately, I don't know of any WWW browser that fully
 supports svg (allowing user to follow URLs from nodes) at this time...
 But pasdoc should not lose the possibility of using svg instead of some
 pixel-based format of images. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * It would be nice to be able to skip "n" characters from the begining
 of the comment at least for those making their documentation in
-link:../ModelMaker[ModelMaker] that adds a special signature to the
+link:ModelMaker[ModelMaker] that adds a special signature to the
 begining of the comment. +
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 Can you describe in more detail what "special signature" is added by
-link:../ModelMaker[ModelMaker] (bear in my mind that I never used
-link:../ModelMaker[ModelMaker] and I'm completely alien to it) ? Maybe
+link:ModelMaker[ModelMaker] (bear in my mind that I never used
+link:ModelMaker[ModelMaker] and I'm completely alien to it) ? Maybe
 what you want is already possible via --marker <marker>
-link:../CommandLine[CommandLine] option, see
-link:../CommentMarker[CommentMarker] page ? It would be easy to add some
-link:../CommandLine[CommandLine] option like --skip=n, but this is
+link:CommandLine[CommandLine] option, see
+link:CommentMarker[CommentMarker] page ? It would be easy to add some
+link:CommandLine[CommandLine] option like --skip=n, but this is
 rather "brutal" feature, so I would like first to make sure that it's
 really needed in some practical case. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * It would be nice to have an Include directive able to include ASCI
 text, images or html in a point of a code comment. It would be very nice
 if this include directive also could build the name of the file to
 include by some kind of rule to the name of the class (include
-link:../ModelMaker[ModelMaker] exported diagrams). +
+link:ModelMaker[ModelMaker] exported diagrams). +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 For me, this splits to a couple of sensible requests:
 
@@ -305,13 +305,13 @@ point of description, it could be useful to create a tag like
 written using normal pasdoc descriptions syntax (@-tags are interpreted,
 empty line means a paragraph, user can always use @html / @latex tags to
 force direct markup etc. – just like
-link:../IntroductionAndConclusion[IntroductionAndConclusion] content).
+link:IntroductionAndConclusion[IntroductionAndConclusion] content).
 ** Then we can allow user to use @classname, @name and similar tags as
 part of filename. E.g. @include(@classname.txt) before a class TStream
 would be equivalent to @include(TStream.txt).
 
 [[link..michaliskamburelismichaliskamburelis]]
-– link:../MichalisKamburelis[MichalisKamburelis]
+– link:MichalisKamburelis[MichalisKamburelis]
 ------------------------------------------------
 
 * Block "exclude tag" which allow exclude block of variables, constants,
@@ -324,10 +324,10 @@ and @excludeend (because begin/end pair is familiar to Pascal
 programmers, and we shouldn't use _ in the middle of the tag because 1.
 currently we don't allow _ in the middle of tag, so e.g. @name_some
 works 2. we have @classname instead of @class_name 3. in general Pascal
-programmers don't use _, they rather use link:../CamelCase[CamelCase],
+programmers don't use _, they rather use link:CamelCase[CamelCase],
 so people would be more comfortable to write @excludeBegin and
 @excludeEnd than @exclude_begin and @exclude_end). –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Allow tag expansion in another tag. For expamle: Parent for this class
 is @link(@inherited) +
@@ -340,11 +340,11 @@ and @name and such wouldn't be suitable for @link tag (because
 @inherited and @name add some presentational tags around returned name).
 As for your example, @link(@inherited) is not needed, you can already
 write just @inherited, this already produces a linked name. But indeed
-writing things like @link(@inherited.link:../MethodName[MethodName])
+writing things like @link(@inherited.link:MethodName[MethodName])
 would be a nice feature to have. So I agree with this request, this
 should be made possible. Moreover, some request above (see @image and
 @include tag) also could use of this feature. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Make multi-line //< comments glob together like // coments do. Or even
 a //< line followed by multiple // lines. +
@@ -357,19 +357,19 @@ procedure Item2; ....
 
 must be parsed correctly. That said, glueing multiple adjacent //< lines
 is sensible. Patches to implement this are welcome. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 _______________________________________________________________________________________________________________________________________________________________________________
-* One item which would add a lot of value to link:../PasDoc[PasDoc]
+* One item which would add a lot of value to link:PasDoc[PasDoc]
 would be to include a means of documenting the functions/procedures that
-can be called on a particular class. atm, link:../PasDoc[PasDoc] will
+can be called on a particular class. atm, link:PasDoc[PasDoc] will
 list all functions/procedures that a particular class _introduces_ - but
 there's no way of finding out what it's really capable of. For example,
 if you have: + .... type TClassOne = class(TComponent) public function
 MethodBase(): integer; end; TClassTwo = class(TClassOne) public function
 MethodSubclass(): integer; end; .... + The page for TClassTwo will list
-"link:../MethodSubclass[MethodSubclass]", but give no indication that
-"link:../MethodBase[MethodBase]" can also be called on this subclass.
-This makes working with link:../PasDoc[PasDoc]'s output a lot more
+"link:MethodSubclass[MethodSubclass]", but give no indication that
+"link:MethodBase[MethodBase]" can also be called on this subclass.
+This makes working with link:PasDoc[PasDoc]'s output a lot more
 difficult than it needs to be; in order to find out what methods you can
 call on a particular class involves looking at the documentation for
 that class, then the parent class, then that parent's class... It would
@@ -394,14 +394,14 @@ would be nice. +
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 This would also close
 http://sourceforge.net/tracker/index.php?func=detail&aid=964800&group_id=4213&atid=354213[RFE 964800]. This is implemented now, see
-link:../IntroductionAndConclusion[IntroductionAndConclusion]. RFE 964800
+link:IntroductionAndConclusion[IntroductionAndConclusion]. RFE 964800
 closed.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Wanted *@see(Name) tag*, which generate "See also" section and link to
 Name. +
 ________________________________________________________________________________________________
-Implemented as link:../SeeAlsoTag[@seealso tag] –
-link:../MichalisKamburelis[MichalisKamburelis]
+Implemented as link:SeeAlsoTag[@seealso tag] –
+link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________
 * "preformatted comments" command-line switch +
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -411,8 +411,8 @@ original formatting (where each linebreak is treated like it is). Blank
 lines in such cases are consuming too much space sometimes.
 
 --**Probably already done**: It seems that what you need is already
-implemented: see link:../PreformattedTag[PreformattedTag]. Also see
-link:../LongcodeTag[LongcodeTag] (specifically for Pascal code). You can
+implemented: see link:PreformattedTag[PreformattedTag]. Also see
+link:LongcodeTag[LongcodeTag] (specifically for Pascal code). You can
 also always use ..%20_@br%20tag%20in%20pasdoc:[BrTag] to force line
 break at some place. I don't think that introducing command-line option
 to treat all comments like preformatted would be good. After all, WWW
@@ -420,10 +420,10 @@ browser or LaTeX page width should usually determine page width. In
 other words, @preformatted and @br tags should be used _seldom_ if you
 want your documentation to look good. So command-line option that makes
 _all_ comments treated like preformatted would do no good. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 
 No answer from submitter within a month, so I'm moving this to **Done**.
-– link:../MichalisKamburelis[MichalisKamburelis]
+– link:MichalisKamburelis[MichalisKamburelis]
 _________________________________________________________________________________________________________________________
 
 --_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -431,9 +431,9 @@ ________________________________________________________________________________
 --_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * delete the first and/or last charater of each line in bloc comment.
 Usefull if you want your doc in source code look better.
-link:../WantedDeleteFirstChar[Look Here for more description] +
+link:WantedDeleteFirstChar[Look Here for more description] +
 _________________________________________________________ Done by
-link:../IgnoreLeadingOption[IgnoreLeadingOption].
+link:IgnoreLeadingOption[IgnoreLeadingOption].
 _________________________________________________________
 
 '''''
@@ -445,41 +445,41 @@ some other place) are moved to this section.
 
 * It would be very nice if you have the option to get method description
 from the Implementation part as most of the times Interface part has
-only a link:../OneLiner[OneLiner] description and the real Description
+only a link:OneLiner[OneLiner] description and the real Description
 is on the header of the implementation of the method. +
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I would argue with "most of the times" statement... It heavily depends
 on one coding style, and many programmers, including myself, tend to put
 comments in the interface section. Anyway, I don't say that this
 shouldn't be implemented. It's already requested on page
-link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation],
+link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation],
 so I'm moving this request to _Duplicate requests_ section. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * include a Delphi project file (__.dpr) to the files to parse (useful
 for instance for library interfaces) +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________
 This is also mentioned at
-link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation].
+link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation].
 I'm moving this to _Duplicate requests_ section. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 _______________________________________________________________________________________________________________________________________________________________________________________________________________
 extracting of comments located in implementation section +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --The one may prefer to include brief comments in interface declarations
 and more detailed in implementation. It would be good if they were
-merged by link:../PasDoc[PasDoc]. It's also the case when I need to
+merged by link:PasDoc[PasDoc]. It's also the case when I need to
 document functions's some local vars, procs, etc. It simply can't be
 done in interface.
 
 **Duplicate**. This was already requested in
-link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation].
-Patches are welcome. – link:../MichalisKamburelis[MichalisKamburelis]
+link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation].
+Patches are welcome. – link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________
 
 --_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * support for inline comments (like the ones in
-link:../JavaDoc[JavaDoc]) +
+link:JavaDoc[JavaDoc]) +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --now I have to comment out vars like this:
 
@@ -517,12 +517,12 @@ long, multiline, because I often put a lot of general comments about the
 unit here. } interface ... ....
 
 Patches to implement this are welcome. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 
 This is implemented now, see
-link:../WhereToPlaceComments[WhereToPlaceComments] section about
+link:WhereToPlaceComments[WhereToPlaceComments] section about
 "Placing comments after the item" –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________________________________________________________________________________________
 
 --____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -536,12 +536,12 @@ prevent parsing mixups. +
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 **Duplicate**: In general, "wiki markup parsing" is already a wanted
 feature. See
-http://sourceforge.net/tracker/index.php?func=detail&aid=730930&group_id=4213&atid=354213[this RFE] and comments on link:../MichalisKamburelis[MichalisKamburelis]
+http://sourceforge.net/tracker/index.php?func=detail&aid=730930&group_id=4213&atid=354213[this RFE] and comments on link:MichalisKamburelis[MichalisKamburelis]
 homepage about "More wiki-like syntax for pasdoc descriptions". That
 said, if we're talking about the @link tag: There already is a solution
 that allows you to avoid writing @link tags, see
-link:../AutoLinkOption[AutoLinkOption]. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:AutoLinkOption[AutoLinkOption]. –
+link:MichalisKamburelis[MichalisKamburelis]
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 '''''
@@ -565,18 +565,18 @@ used often anyway, so there is no reason to make them more comfortable
 to the user. Human, writing documentation, should force newlines only
 when they have some real meaning: e.g. when you want to do new
 paragraph. And this is easily possible in pasdoc: just write an empty
-line (see link:../WritingDocumentation[WritingDocumentation]). This not
+line (see link:WritingDocumentation[WritingDocumentation]). This not
 only makes line break, but this also produces additional vertical space
-between paragraphs. Summary: you can use link:../BrTag[@br tag] to get
+between paragraphs. Summary: you can use link:BrTag[@br tag] to get
 line ending. But you shouldn't ever need to use this tag too often. So
 there is no good reason to make it more comfortable, by making some
 option to treat line endings in pasdoc like @br. –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * it would be nice to have a AllowHTML switch that would permit HTML
 tags like <strong>xxx</strong> in the middle of the comments. +
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-You can use link:../HtmlTag[@html tag] to directly insert HTML tags into
+You can use link:HtmlTag[@html tag] to directly insert HTML tags into
 your documentation. You can't write directly HTML content inside pasdoc
 descriptions, because this can't be really nicely implemented. Even if
 pasdoc would only want to generate HTML documentation output, this would
@@ -592,13 +592,13 @@ HTML tags inside your documentation, then we would have to remove them
 later when generating LaTeX documentation (or try to interpret them,
 like replace <b> with \\textbf\{ for LaTeX – this is not really a
 reliable thing to do). As for <strong>xxx</strong>: you can use
-link:../BoldAndItalicTags[@bold tag] that I just implemented to have
+link:BoldAndItalicTags[@bold tag] that I just implemented to have
 some text formatted in bold (in HTML and LaTeX). In general, this is the
 way to go – in the perfect future world, you shouldn't need to use @html
 tag too often, because every sensible functionality will be available
-using pasdoc @-tags. – link:../MichalisKamburelis[MichalisKamburelis]
+using pasdoc @-tags. – link:MichalisKamburelis[MichalisKamburelis]
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* define (by default) things like LINUX if link:../PasDoc[PasDoc] was
+* define (by default) things like LINUX if link:PasDoc[PasDoc] was
 compiled on Linux, or MSWINDOWS if it was compiled on windows etc? +
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I don't think that such behavior would be a good one. After all, if I'm
@@ -625,7 +625,7 @@ future, it will be configurable for user what default compilation
 options pasdoc_gui should propose when creating new project (none (like
 console pasdoc) ? the ones that were defined at compilation of
 pasdoc_gui (like it does currently) ? some user-defined set ?) –
-link:../MichalisKamburelis[MichalisKamburelis]
+link:MichalisKamburelis[MichalisKamburelis]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * "compatibility with older pasdoc versions" +
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -640,17 +640,17 @@ because of this blanc.
 --__Probably rejected:__ AFAIK it was never officially allowed to put
 spaces between tags and brackets. I never knew that it was possible. So
 it worked by accident. I guess that it stopped working during 0.9.0
-release, when link:../TagManager[TagManager] was implemented. This
+release, when link:TagManager[TagManager] was implemented. This
 behavior is safer, so this is going to stay. It's a pity that we broke
 compatibility, and I'm sort of sorry about that, but this will not be
 changed now. You can't put spaces between tags and brackets. Side note:
 you may be interested in
-link:../TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]
+link:TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]
 feature, then you may be able to sometimes avoid writing parenthesis at
-all. – link:../MichalisKamburelis[MichalisKamburelis]
+all. – link:MichalisKamburelis[MichalisKamburelis]
 
 No answer from submitter within a month, so I'm moving this to
-**Rejected**. – link:../MichalisKamburelis[MichalisKamburelis]
+**Rejected**. – link:MichalisKamburelis[MichalisKamburelis]
 _____________________________________________________________________________________________________________________________
 
 --_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -665,11 +665,11 @@ the comments that won't be instead of use markers to mark every comment
 that should be -//*< on the end of every line can get excessive. +
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 **Rejected**: Similar idea was discussed recently on pasdoc-main
-link:../MailingList[MailingList], see this thread:
+link:MailingList[MailingList], see this thread:
 http://sourceforge.net/mailarchive/forum.php?thread_id=9166433&forum_id=4647
 and, in particular, my answer
 http://sourceforge.net/mailarchive/message.php?msg_id=14107333. In
 short, inserting \{ } before an item that should stay undocumented is
 better and not more troublesome than some "exclude marker" like ! in
-your examples above. – link:../MichalisKamburelis[MichalisKamburelis]
+your examples above. – link:MichalisKamburelis[MichalisKamburelis]
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________

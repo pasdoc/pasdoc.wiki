@@ -1,7 +1,7 @@
-Things that need to be done in link:../PasDoc[PasDoc]:
+Things that need to be done in link:PasDoc[PasDoc]:
 
-* Add link:../OtherTools[OtherTools] to pasdoc releases?
-link:../MichalisKamburelis[MichalisKamburelis] is after this, as the
+* Add link:OtherTools[OtherTools] to pasdoc releases?
+link:MichalisKamburelis[MichalisKamburelis] is after this, as the
 tools are IMO useful in general (not only for internal pasdoc
 development). Comments welcome. * _(Partially fixed)_
 link:/ImageAndIncludeTagRelativeFileNames[ToDo/ImageAndIncludeTagRelativeFileNames]
@@ -13,9 +13,9 @@ that are outdated. +
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I think that most comments are correct now. The remaining things must be
 handled on a case-by-case basis. Everyone: feel free to submit bug
-reports (using our link:../MailingList[MailingList] or sourceforge's bug
+reports (using our link:MailingList[MailingList] or sourceforge's bug
 tracker) about unclean and/or outdated pasdoc source documentation.
---link:../MichalisKamburelis[MichalisKamburelis]
+--link:MichalisKamburelis[MichalisKamburelis]
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * _(Done, but not really correctly yet)_ Properties do not show read and
 write directives. +
@@ -27,30 +27,30 @@ field or method, it is shown. But it shouldn't because names of private
 specifiers are, well, private, unless you requested them using
 --visible-members. This will be fixed later, for now you will have to
 live with too much private information shown in documentation. See also
-my mail of pasdoc-main link:../MailingList[MailingList] "Full
+my mail of pasdoc-main link:MailingList[MailingList] "Full
 declaration of properties is now shown" on 2005-05-29.
---link:../MichalisKamburelis[MichalisKamburelis]
+--link:MichalisKamburelis[MichalisKamburelis]
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* link:../ToDoParser[ToDoParser] * link:../ToDoSearch[ToDoSearch] *
-link:../ToDoSpellChecking[ToDoSpellChecking] *
-link:../ToDoOfflineDocs[ToDoOfflineDocs] *
+* link:ToDoParser[ToDoParser] * link:ToDoSearch[ToDoSearch] *
+link:ToDoSpellChecking[ToDoSpellChecking] *
+link:ToDoOfflineDocs[ToDoOfflineDocs] *
 http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/tests/todo/[tests/todo/ directory of pasdoc sources] contains some ready test cases of known
 problems that should be fixed. * When using overloading, you have the
 same names for some routines within the same unit and the same class.
 This still has to be fixed: different versions of overloaded routine
 should have different anchors in documentation, and
-link:../LinkTag[LinkTag] should allow to specify to which overloaded
+link:LinkTag[LinkTag] should allow to specify to which overloaded
 version you're linking to (e.g. @link(Create(Integer, Integer)) or
 @link(Create(String)). + Some comments about it are also at the bottom
-of link:../LatexOutput[LatexOutput] page. + Note that this requires
+of link:LatexOutput[LatexOutput] page. + Note that this requires
 first to have more intelligent parser, that understands procedure
-parameters names and types, see link:../ToDoParser[ToDoParser]. +
+parameters names and types, see link:ToDoParser[ToDoParser]. +
 RichardBWinston submitted a patch
 attachment:OverloadPatch.patch_OverloadPatch.patch%60attachment:None%60_
 that solves the first part of the problem in a simpler manner (without
 messing with the parser). I noone will manage to make the full fix, we
 will apply Richard's patch with small modifications to fix some issues
-(see "Patch for linking to overloaded methods in link:../PasDoc[PasDoc]"
+(see "Patch for linking to overloaded methods in link:PasDoc[PasDoc]"
 thread on pasdoc-main around 2006-09-23). * $if <boolean-condition> and
 $ifend directives are handled, but evaluating <boolean-condition> is
 not. PasDoc currently simply assumes that <boolean-condition> is true. *
@@ -71,8 +71,8 @@ not familiar with concept of "global properties".
 Done:
 
 * _(Done)_ properly parse duplicate names in different units or
-different classes, see link:../DuplicateNames[DuplicateNames] * _(Done)_
-link:../RegressionTesting[RegressionTesting] * _(Done)_ Someone should
+different classes, see link:DuplicateNames[DuplicateNames] * _(Done)_
+link:RegressionTesting[RegressionTesting] * _(Done)_ Someone should
 take care of TPasDoc.SearchDescrFileTags and fix it, or remove it. +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 Removed in revision 1.12 of source/component/PasDoc_Base.pas. Reasons:
@@ -86,5 +86,5 @@ that it was disabled in PasDoc 0.9.0 and 0.10.0. So I guess that noone
 needs it.
 
 In summary, existing code of SearchDescrFileTags was useless, so it's
-removed. -- link:../MichalisKamburelis[MichalisKamburelis]
+removed. -- link:MichalisKamburelis[MichalisKamburelis]
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________

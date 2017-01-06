@@ -10,7 +10,7 @@ So if the same identifier is declared in different units (or different
 classes, maybe within the same unit) everything works OK.
 
 Note that there is a separate problem, not mentioned on this page, when
-you use overloaded routines, see link:../ToDo[ToDo] page.
+you use overloaded routines, see link:ToDo[ToDo] page.
 
 [[problem]] Problem -------
 

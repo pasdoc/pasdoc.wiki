@@ -1,5 +1,5 @@
-link:../CommandLine[CommandLine] option --no-macro tells pasdoc to _not_
-handle macros. In link:../PasDocGui[PasDocGui] you can uncheck the box
+link:CommandLine[CommandLine] option --no-macro tells pasdoc to _not_
+handle macros. In link:PasDocGui[PasDocGui] you can uncheck the box
 __Recognize FPC macros syntax when parsing__.
 
 Macros are supported by FPC and look like

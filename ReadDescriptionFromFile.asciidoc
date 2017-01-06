@@ -1,6 +1,6 @@
-In addition to comments in source files link:../PasDoc[PasDoc] uses
+In addition to comments in source files link:PasDoc[PasDoc] uses
 external files specified by the --description (short form -R) option on
-the link:../CommandLine[CommandLine].
+the link:CommandLine[CommandLine].
 
 Example:
 

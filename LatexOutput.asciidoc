@@ -1,9 +1,9 @@
-link:../CommandLine[CommandLine] option --format latex (or -O latex for
+link:CommandLine[CommandLine] option --format latex (or -O latex for
 short) makes pasdoc write output that can be interpreted using LaTeX.
 This is the preferred output format for printing the documentation.
 
 A single output file, either having the name specified with the
-link:../NameOption[--name option], or the default name docs.tex will be
+link:NameOption[--name option], or the default name docs.tex will be
 created.
 
 With latex you will be able to create a dvi file that can then be
@@ -39,7 +39,7 @@ or within the same class. Currently pasdoc does not handle this
 situation absolutely correctly, and labels and references to every
 version of overloaded routine will look the same. Also, note that
 currently there is no way in pasdoc to specify within
-link:../LinkTag[@link tag] to which one of the overloaded versions you
+link:LinkTag[@link tag] to which one of the overloaded versions you
 want to link. So, yes, this is a problem in pasdoc, but not specific to
 LaTeX output, and requires more general treatment. So far noone
 implemented this.

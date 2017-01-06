@@ -1,22 +1,22 @@
 Summary of the most important non-obvious PasDoc features:
 
 * The documentation can be localized to many languages, see --language_
-link:../CommandLine[CommandLine] option. * Support for arbitrary (even
+link:CommandLine[CommandLine] option. * Support for arbitrary (even
 optional) CommentMarker_s. * You can write entire pages using pasdoc
 syntax (like @-tags, see
-link:../WritingDocumentation[WritingDocumentation]). This way you can
+link:WritingDocumentation[WritingDocumentation]). This way you can
 use pasdoc like a simple document creation tool. See
-link:../IntroductionAndConclusion[IntroductionAndConclusion]. * You can
+link:IntroductionAndConclusion[IntroductionAndConclusion]. * You can
 easily add search box to your documentation, just pass
---use-tipue-search_ link:../CommandLine[CommandLine] option. *
-link:../GraphVizSupport[GraphVizSupport] allows PasDoc to easily
+--use-tipue-search_ link:CommandLine[CommandLine] option. *
+link:GraphVizSupport[GraphVizSupport] allows PasDoc to easily
 incorporate classes inheritance and unit dependency graphs in the
-documentation. * --auto-link_ link:../CommandLine[CommandLine] option
+documentation. * --auto-link_ link:CommandLine[CommandLine] option
 allows you to avoid writing @link tags everywhere. * --auto-abstract_
-link:../CommandLine[CommandLine] option allows you to avoid writing
-@abstract tags everywhere. * link:../SpellChecking[Spell checking]. *
-link:../CacheOption[Caching for faster generation of documentation].
+link:CommandLine[CommandLine] option allows you to avoid writing
+@abstract tags everywhere. * link:SpellChecking[Spell checking]. *
+link:CacheOption[Caching for faster generation of documentation].
 
-If you want to compare link:../PasDoc[PasDoc] to FpDoc (another
+If you want to compare link:PasDoc[PasDoc] to FpDoc (another
 open-source Pascal documentation tool), see
-link:../PasDocFpDocComparison[PasDocFpDocComparison] .
+link:PasDocFpDocComparison[PasDocFpDocComparison] .

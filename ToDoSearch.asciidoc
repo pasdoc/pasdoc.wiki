@@ -1,7 +1,7 @@
 Things to do related to searching.
 
 In general: overcome the inherent disadvantage that tipue is client-side
-search engine (see link:../UseTipueSearchOption[UseTipueSearchOption]).
+search engine (see link:UseTipueSearchOption[UseTipueSearchOption]).
 
 * We may add some option like
 --use-google-search=URL-WHERE-YOUR-DOCS-ARE to add a search box to your

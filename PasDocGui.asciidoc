@@ -1,4 +1,4 @@
-pasdoc_gui is a GUI interface to the whole link:../PasDoc[PasDoc]
+pasdoc_gui is a GUI interface to the whole link:PasDoc[PasDoc]
 functionality. You can find it inside pasdoc releases in the bin/
 subdirectory, along the traditional command-line pasdoc utility.
 
@@ -8,7 +8,7 @@ The way to work with pasdoc_gui is simple:
 process on the "Source Files" tab. 2. Save your options as "pasdoc
 settings" (*.pds) file, this will allow you to load them back later. 3.
 Generate documentation by the big fat "Generate" button, or menu item
-(shortcut F9). For link:../HtmlOutput[HtmlOutput], we will automatically
+(shortcut F9). For link:HtmlOutput[HtmlOutput], we will automatically
 run WWW browser to view newly made documentation.
 
 You can always press F1 when you work with pasdoc_gui, this will open

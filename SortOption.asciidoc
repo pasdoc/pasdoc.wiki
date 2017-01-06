@@ -6,7 +6,7 @@ order in the documentation makes sense.
 
 However, if you want, pasdoc can sort items when generating
 documentation, i.e. always show them in alphabetical order. This is
-controlled by --sort link:../CommandLine[CommandLine] option. As an
+controlled by --sort link:CommandLine[CommandLine] option. As an
 argument, this options takes the list of things that should be sorted in
 the final documentation (separated by commas):
 
@@ -24,7 +24,7 @@ sort (and what not). To get this behavior, run pasdoc like this:
 
 Note that there is no way to control sorting of some index-like pages,
 like the listings of all units and all identifiers in
-link:../HtmlOutput[HtmlOutput]. Such listings are always presented in
+link:HtmlOutput[HtmlOutput]. Such listings are always presented in
 alphabetical order, because there is no "natural" order for these
 things.
 

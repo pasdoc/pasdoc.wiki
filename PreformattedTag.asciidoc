@@ -2,7 +2,7 @@
 @preformatted tag will be copied to documentation, preserving all
 whitespaces and newlines and using fixed-width font.
 
-This means that link:../WritingDocumentation[usual rules of pasdoc] do
+This means that link:WritingDocumentation[usual rules of pasdoc] do
 _not_ apply within @preformatted. Within @preformatted tag amount of
 whitespace _does_ matter, empty line is _not_ converted to new
 paragraph, @-tags are not expanded etc.
@@ -19,5 +19,5 @@ Example:
 .______ ________. / / / / | _ / | / / / / ^ | |_> || (-----` / / /_ | /
  / / / _____ | | ---> | __/ __/ /__/ __|__| `._______/ ) ....
 
-Sorry, but now that link:../TableTags[TableTags] are implemented, I
+Sorry, but now that link:TableTags[TableTags] are implemented, I
 can't imagine a better example for @preformatted tag |:)|

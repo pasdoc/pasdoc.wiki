@@ -44,9 +44,9 @@ writing documentation. For now, this is implemented only in case of
 there are some assumptions about the cache that you must be aware of
 when using cache: 1. You can't rely on cache to work properly if you
 call pasdoc with different parsing options. E.g. if you generated the
-cache while _not_ using link:../CommentMarker[--staronly option] and
+cache while _not_ using link:CommentMarker[--staronly option] and
 then you remake your documentation _with_
-link:../CommentMarker[--staronly option], then cache will be mistakenly
+link:CommentMarker[--staronly option], then cache will be mistakenly
 used (but it shouldn't). 2. pasdoc compares last modification time of
 unit source file with last modification time of cache file for this
 unit. This means that if you use include files ($I directive of all
@@ -67,7 +67,7 @@ created) (TODO: well, this can be easily fixed)
 independent from output format): + pasdoc cache files contain
 information specific to a documentation output format. This means that
 you cannot use the same cache files e.g. when generating html output_
-and link:../LatexOutput[LaTeX output]. That's the reason why I used
+and link:LatexOutput[LaTeX output]. That's the reason why I used
 directory pasdoc-cache/html/ in my example above. If I would do a latex
 documentation now, I would use command-line + .... pasdoc --format latex
 --cache-dir pasdoc-cache/latex/ ... .... + Actually, I'm using a bash

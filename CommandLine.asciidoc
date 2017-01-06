@@ -1,4 +1,4 @@
-link:../PasDoc[PasDoc] is called like
+link:PasDoc[PasDoc] is called like
 
 .... pasdoc <options> <parameters> ....
 
@@ -22,9 +22,9 @@ _____________________________ *
 __________________ Define conditional __________________ * -d,
 --conditionals_ + ________________________________ Read conditionals
 from this file ________________________________ *
-link:../ReadDescriptionFromFile[-R, --description] +
+link:ReadDescriptionFromFile[-R, --description] +
 _______________________________ Read description from this file
-_______________________________ * link:../IncludeInSearchPath[-I,
+_______________________________ * link:IncludeInSearchPath[-I,
 --include] + ___________________ Include search path ___________________
 * -S, --source +
 ________________________________________________________________________
@@ -34,27 +34,27 @@ ________________________________________________________________________
 ____________________________________________________________________
 Read Contents for ..%20_HtmlHelp:%20../HtmlHelp[HTML-Help] from file
 ____________________________________________________________________ *
-link:../NameOption[-N, --name] +
+link:NameOption[-N, --name] +
 ______________________________________________________________________________________________________
 Project name, this determines output documentation filename (only if
 documentation format is not HTML)
 ______________________________________________________________________________________________________
-* link:../DocumentationTitle[-T, --title] + ___________________
+* link:DocumentationTitle[-T, --title] + ___________________
 Documentation title ___________________ *
 ..%20_-H,%20--header:%20../FileAsHeaderOrFooter[-F, --footer] +
 ______________________ Include file as footer ______________________ *
 -H, --header_ + ______________________ Include file as header
 ______________________ * -O, --format + ______________ Output format:
-______________ __* html (see link:../HtmlOutput[HtmlOutput])__* htmlhelp
-(see HtmlHelp_) __* latex (see link:../LatexOutput[LatexOutput])__*
-latex2rtf (see link:../Latex2RtfOutput[Latex2RtfOutput]) _* simplexml
+______________ __* html (see link:HtmlOutput[HtmlOutput])__* htmlhelp
+(see HtmlHelp_) __* latex (see link:LatexOutput[LatexOutput])__*
+latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput]) _* simplexml
 (in development version only, will be included in next release)_
-link:../OutputOption[-E, --output] + ___________________ Specify output
-path ___________________ * link:../ExcludeGeneratorOption[-X,
+link:OutputOption[-E, --output] + ___________________ Specify output
+path ___________________ * link:ExcludeGeneratorOption[-X,
 --exclude-generator] + _____________________________ Exclude generator
 information _____________________________ * --include-creation-time_ +
 ________________________________ Show creation time in the output
-________________________________ * link:../OutputLanguage[-L,
+________________________________ * link:OutputLanguage[-L,
 --language] + ___________________ Set output language
 ___________________ * --staronly_ +
 _____________________________________________ Parse only \{**, (*** and
@@ -73,7 +73,7 @@ ________________________________________________________________________________
 _____________________________________________________ Causes the html
 generator to create numeric filenames
 _____________________________________________________ *
-link:../IncludeByVisibility[-M, --visible-members] +
+link:IncludeByVisibility[-M, --visible-members] +
 ____________________________________________ Include / Exclude class
 Members by visiblity ____________________________________________ *
 --write-uses-list_ + _____________________________________ Write uses
@@ -81,14 +81,14 @@ list of a unit into output _____________________________________ *
 --graphviz-uses_ +
 __________________________________________________________________________________________________________________________________
 Write a GVUses.dot file that can be used for the dot program from
-link:../GraphViz[GraphViz] to generate a unit dependency graph
+link:GraphViz[GraphViz] to generate a unit dependency graph
 __________________________________________________________________________________________________________________________________
 * --link-gv-uses_ + ______________________________________________ Add a
 link to the GVUses to the overview frame
 ______________________________________________ * --graphviz-classes_ +
 _____________________________________________________________________________________________________________________________________
 Write a GVClasses.dot file that can be used for the dot program from
-link:../GraphViz[GraphViz] to generate a class hierarchy graph
+link:GraphViz[GraphViz] to generate a class hierarchy graph
 _____________________________________________________________________________________________________________________________________
 * --link-gv-classes_ + _____________________________________________ Add
 a link to GVClasses to the overview frame
@@ -166,4 +166,4 @@ Define hierarchy of classes not included in your source code, for more
 complete class tree diagrams.
 ____________________________________________________________________________________________________
 
-Confused? Maybe some link:../CommandlineExamples[Examples] can help.
+Confused? Maybe some link:CommandlineExamples[Examples] can help.

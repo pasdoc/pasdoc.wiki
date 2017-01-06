@@ -1,11 +1,11 @@
 [[overview]] Overview --------
 
-link:../CommandLine[CommandLine] option --auto-link tells pasdoc to
+link:CommandLine[CommandLine] option --auto-link tells pasdoc to
 automatically turn identifiers into links inside your descriptions. In
-link:../PasDocGui[PasDocGui] you can check the box __Automatically turn
+link:PasDocGui[PasDocGui] you can check the box __Automatically turn
 identifiers into
 link:____________________________________________________________________________[links].
-The goal is that you will not have to use link:../LinkTag[@link tag]
+The goal is that you will not have to use link:LinkTag[@link tag]
 (well, in rare cases @link tag can still be useful if you want e.g. to
 change display name of a link).
 
@@ -30,7 +30,7 @@ of this item.
 This is useful if the name of given item is a common "normal" word. In
 such cases you may prefer to not turn this word into a link
 automatically. You will have to always use explicit
-link:../LinkTag[@link tag] to link to this item.
+link:LinkTag[@link tag] to link to this item.
 
 Example:
 
@@ -89,7 +89,7 @@ anything), but you have to very often use @link tag.
 
 [[auto-linking-messages]] Auto-linking messages ~~~~~~~~~~~~~~~~~~~~~
 
-When you request verbosity >= 3 (by link:../CommandLine[CommandLine]
+When you request verbosity >= 3 (by link:CommandLine[CommandLine]
 option --verbosity) you will see informational messages from pasdoc
 about what identifiers were auto-linked. They will look like this:
 

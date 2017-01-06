@@ -5,7 +5,7 @@ indentation cannot play a role) +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I put some comments about wiki syntax on my personal page, see
 http://pasdoc.sipsolutions.net/MichalisKamburelis#head-21febe80a72e61b8689d526113c961ee39d59c0a[Michalis' comments about wiki-like syntax].
---link:../MichalisKamburelis[MichalisKamburelis]
+--link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * new parser (using Martin Waldenburg's excellent Lexer) * plugins for
 tags instead of hard-coding them +
@@ -20,8 +20,8 @@ and implement TagHandlerProc. So it seems that allowing user to specify
 via command-line some so/dll/dylib with a hook like RegisterTagHandlers
 that is called from TDocGenerator.ExpandDescription is not a big deal.
 If anyone has a usable idea for using such plugin-system, please speak
-up on link:../MailingList[MailingList], and we can see into this
---link:../MichalisKamburelis[MichalisKamburelis].
+up on link:MailingList[MailingList], and we can see into this
+--link:MichalisKamburelis[MichalisKamburelis].
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * parse units in dependency order, ie. when a unit is encountered that
 uses another unit, then try parsing that other unit first. If it cannot
@@ -32,6 +32,6 @@ ________________________________________________________________________________
 _(Done)_ I just treated TPasItem tree (with RawDescription values
 attached) as the proper "intermediate format" for cache. No need to
 invent anything new here.
---link:../MichalisKamburelis[MichalisKamburelis].
+--link:MichalisKamburelis[MichalisKamburelis].
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________
 * more ideas here...

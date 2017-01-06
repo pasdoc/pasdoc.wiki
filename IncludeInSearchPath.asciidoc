@@ -1,7 +1,7 @@
-Just like a Pascal compiler, link:../PasDoc[PasDoc] understands $include
+Just like a Pascal compiler, link:PasDoc[PasDoc] understands $include
 compiler directive and reads include files. It searches for include
 files in the current directory and in all directories given with the
---include link:../CommandLine[CommandLine] option. Examples:
+--include link:CommandLine[CommandLine] option. Examples:
 
 .... pasdoc --include c:mysourcesinclude --include
 c:3rdpartysomelibinclude

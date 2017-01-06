@@ -1,6 +1,6 @@
 You can use @seealso tag to show a list of related items in description
 of a given item. Allowed parameters for @seealso tag and their meaning
-are the same as for link:../LinkTag[@link tag]:
+are the same as for link:LinkTag[@link tag]:
 
 .... @seealso(PossiblyQualified.ItemName [and optional link display
 name]) ....
@@ -11,7 +11,7 @@ multiple items that are related to this item.
 In output documentation, this will result in "See also" section created
 in description of this item. This section will list all items specified
 by @seealso tags. Abstract descriptions (the one created e.g. by
-link:../AbstractTag[@abstract tag]) of each related item will also be
+link:AbstractTag[@abstract tag]) of each related item will also be
 shown.
 
 [[simple-example]] Simple example --------------

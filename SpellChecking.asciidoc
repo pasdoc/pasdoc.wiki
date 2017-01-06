@@ -1,8 +1,8 @@
 Pasdoc can use ..%20_aspell:%20http://aspell.sourceforge.net/[Aspell] to
 check the spelling of your descriptions. Just run pasdoc with the
-link:../CommandLine[CommandLine] option --spell-check. The
+link:CommandLine[CommandLine] option --spell-check. The
 spell-checking will be done using the same language that you specified
-by link:../OutputLanguage[--language command-line option] (default:
+by link:OutputLanguage[--language command-line option] (default:
 English).
 
 Then pasdoc will
@@ -11,13 +11,13 @@ Then pasdoc will
 warnings like + .... Warning[2]: Word mispelled "foo" .... 2. In
 addition, in your generated documentation all your mispelled words will
 be displayed in some special way and you will be able to see suggestions
-for them. E.g. in link:../HtmlOutput[HtmlOutput] each mispelled word
+for them. E.g. in link:HtmlOutput[HtmlOutput] each mispelled word
 will be displayed using some special color, and when you move your mouse
 over this word, you will see a hint like "suggestions: ...". + For now
-it's not done in link:../LatexOutput[LatexOutput], see
-link:../ToDoSpellChecking[ToDoSpellChecking].
+it's not done in link:LatexOutput[LatexOutput], see
+link:ToDoSpellChecking[ToDoSpellChecking].
 
-You can also use the link:../CommandLine[CommandLine] option
+You can also use the link:CommandLine[CommandLine] option
 --spell-check-ignore-words=IGNORE-WORDS-FILE-NAME where
 IGNORE-WORDS-FILE-NAME is a file that contains words (one word per line)
 that should be ignored (i.e. not checked).
@@ -26,7 +26,7 @@ that should be ignored (i.e. not checked).
 and available in the search $PATH. Windows users can install aspell as
 part of http://www.cygwin.com/%5Bcygwin%5D, there is also a http://aspell.net/win32/[native Win32 version].
 
-See also: link:../ToDoSpellChecking[ToDoSpellChecking].
+See also: link:ToDoSpellChecking[ToDoSpellChecking].
 
 [[deprecated---aspell-command-line-option]] Deprecated: --aspell
 command-line option ----------------------------------------

@@ -34,7 +34,7 @@ generate documentation for the WIN32 code part, you must explicitly tell
 pasdoc that you want WIN32 directive defined.
 
 You can do so using the --define and --conditionals
-link:../CommandLine[CommandLine] options described below. It's perfectly
+link:CommandLine[CommandLine] options described below. It's perfectly
 valid to specify multiple --define or --condtional options.
 
 [[define-option]] --define option ---------------

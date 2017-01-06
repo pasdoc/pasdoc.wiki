@@ -1,4 +1,4 @@
-link:../SupportedTags[Tag] @name inserts the name of current item.
+link:SupportedTags[Tag] @name inserts the name of current item.
 
 The following three tags may be used only within a class, i.e. when
 current item is either a class or a member of some class. (__Class__

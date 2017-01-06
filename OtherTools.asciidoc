@@ -1,4 +1,4 @@
-Subdirectory source/tools/ inside link:../PasDoc[PasDoc] sources
+Subdirectory source/tools/ inside link:PasDoc[PasDoc] sources
 contains some useful programs related to PasDoc. They are either small
 programs helpful for development of PasDoc, or tools that use PasDoc
 units to do other tasks.
@@ -25,7 +25,7 @@ Features (all inherited from pasdoc tokenizer and scanner):
 using macros in Delphi) * Handles $include * Preserves whitespace
 
 The preprocessor behavior can be configured by a couple of command-line
-options, a subset of link:../CommandLine[PasDoc command line options].
+options, a subset of link:CommandLine[PasDoc command line options].
 Run pascal_pre_proc --help to get a list of supported options. Examples
 of use:
 

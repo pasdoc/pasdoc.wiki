@@ -1,5 +1,6 @@
 User homepages (personal notes) on the wiki:
 
+* link:DoDi[DoDi]
 * link:JohannesBerg[JohannesBerg]
 * link:GarfieldFr[GarfieldFr]
 * link:ThomasMueller[ThomasMueller]

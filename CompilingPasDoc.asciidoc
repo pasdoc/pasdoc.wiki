@@ -1,4 +1,4 @@
-How to compile link:../PasDoc[PasDoc]?
+How to compile link:PasDoc[PasDoc]?
 
 [[fpc]] FPC ---
 
@@ -30,7 +30,7 @@ pasdoc_gui from Lazarus by compiling source/gui/pasdoc_gui.lpi.
 Compatibility with FPC 1.0.10 was dropped after pasdoc 0.9.0 release. If
 you must compile with FPC 1.0.10, you should use pasdoc 0.9.0 sources,
 later sources will not compile with FPC 1.0.10. For reasoning, browse
-link:../MailingList[MailingList] archives for a thread "Drop
+link:MailingList[MailingList] archives for a thread "Drop
 compatibility with Delphi 5 and FPC 1.0.10 ?" around 2005-06-12.
 
 Compatibility with FPC 1.9.x was dropped at some point too.
@@ -96,4 +96,4 @@ USE_FASTMM when compiling.
 ------------------------
 
 Compiling, testing and other things related to release making are
-described on this page: link:../ReleaseMaking[ReleaseMaking].
+described on this page: link:ReleaseMaking[ReleaseMaking].

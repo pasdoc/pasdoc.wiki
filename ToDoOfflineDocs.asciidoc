@@ -9,12 +9,12 @@ versions using pdflatex and htlatex. This was provided with older (<
 0.9.0) versions of pasdoc. + With pasdoc 0.9.0 the decision is to drop
 it because it is too outdated and lacks too many things (see
 https://sourceforge.net/mailarchive/message.php?msg_id=12114871[mail about this]). * Approach that we're currently at is using page
-link:../OfflinePages[OfflinePages] that includes all the relevant wiki
+link:OfflinePages[OfflinePages] that includes all the relevant wiki
 pages, in the correct order, using [[Include()]] macro. BTW: Some wiki
 pages are _meant_ to be omitted from offline documentation (e.g.
-moinmoin system pages, and also some pages like link:../ToDo[ToDo]) so
+moinmoin system pages, and also some pages like link:ToDo[ToDo]) so
 actually it's _good_ that we have to explicitly mention each page on
-link:../OfflinePages[OfflinePages]. + link:../JohannesBerg[JohannesBerg]
+link:OfflinePages[OfflinePages]. + link:JohannesBerg[JohannesBerg]
 published improved moinmoin text/latex converter to generate offline
 LaTeX version from the wiki, see
 http://moinmoin.wikiwikiweb.de/FormatterMarket/text_latex.py.

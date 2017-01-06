@@ -3,11 +3,11 @@ We need to have regression testing that is somehow automated.
 All the bugs that were reported should be stripped down to simple test
 units which should then be made regression tests.
 
-link:../MichalisKamburelis[MichalisKamburelis]: Well, this is
+link:MichalisKamburelis[MichalisKamburelis]: Well, this is
 implemented now. We have tests (both conformance tests and regression
 tests) implemented, see tests/ subdirectory in sources. Also see
 "correct tests output" on
-link:../ProjectsUsingPasDoc[ProjectsUsingPasDoc] page. Errors fixed
+link:ProjectsUsingPasDoc[ProjectsUsingPasDoc] page. Errors fixed
 before March 2005 were not separated into test units, but all errors
 fixed later _are_ separated into test units.
 

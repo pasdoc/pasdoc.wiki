@@ -1,6 +1,6 @@
 [[overview]] Overview --------
 
-If you run pasdoc with --auto-abstract link:../CommandLine[CommandLine]
+If you run pasdoc with --auto-abstract link:CommandLine[CommandLine]
 option, pasdoc will automatically deduce the abstract description of
 every item from the first sentence of it's description. This means that
 you can write

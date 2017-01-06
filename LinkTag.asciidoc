@@ -1,5 +1,5 @@
 Inside a description of one item you can place a link to another item
-using @link link:../SupportedTags[tag]. Depending on the type of output,
+using @link link:SupportedTags[tag]. Depending on the type of output,
 these links could be hyperlinks (in HTML) or page references (in LaTeX).
 
 Example:
@@ -58,4 +58,4 @@ ___
 
 If no explicit display name was specified, then what multipart links
 will look like depends on the --link-look_
-link:../CommandLine[CommandLine] option.
+link:CommandLine[CommandLine] option.

@@ -17,4 +17,4 @@ and will also appear as the first paragraph of the item full
 documentation.
 
 Note that can avoid writing explicit @abstract tag if you use
-link:../AutoAbstractOption[--auto-abstract command-line option].
+link:AutoAbstractOption[--auto-abstract command-line option].
