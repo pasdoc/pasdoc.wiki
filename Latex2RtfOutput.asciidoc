@@ -1,6 +1,6 @@
 When you run pasdoc with link:../CommandLine[CommandLine] option
 --format=latex2rtf you will get docs.tex file suitable for processing
-with http://latex2rtf.sourceforge.net/%5Blatex2rtf%5D.
+with http://latex2rtf.sourceforge.net/[latex2rtf].
 
 This is very similar to normal link:../LatexOutput[LatexOutput] but a
 little simplified (because latex2rtf can't handle many advanced features

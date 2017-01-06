@@ -1,5 +1,5 @@
 I'm one of pasdoc's developers. I use pasdoc most of all to document my
-http://castle-engine.sourceforge.net/%5BCastle Game Engine], an
+http://castle-engine.sourceforge.net/[Castle Game Engine], an
 open-source 3D and 2D game engine for Object Pascal. My webpage is
 http://michalis.ii.uni.wroc.pl/~michalis/
 
@@ -138,14 +138,13 @@ Output to fpdoc input format. Text below will be moved to
 link:../FpdocOutput[FpdocOutput] page when this will be implemented.
 
 Free Pascal code documenter, fpdoc, is a program distributed and
-developed as part of http://www.freepascal.org/%5BFreePascal%5D. It's
+developed as part of http://www.freepascal.org/[FreePascal]. It's
 goal is similar to pasdoc: parse Pascal units and generate documentation
 for them. But, unlike pasdoc, fpdoc does not read descriptions of items
 from the comments placed in unit's source file. Instead you put your
 descriptions in a separate XML file. fpdoc reads both the unit's source
 file and the XML file with descriptions and generates documentation from
-them. See http://www.freepascal.org/docs-html/fpdoc/fpdoc.html%5Bfpdoc
-reference manual online] for more information.
+them. See http://www.freepascal.org/docs-html/fpdoc/fpdoc.html[fpdoc reference manual online] for more information.
 
 When you tell pasdoc to use fpdoc output then pasdoc will write
 documentation in fpdoc's XML format. This means that after running
@@ -430,7 +429,7 @@ uncomfortable with viewing source files that have too long lines. This
 may seem like a small thing, but actually this means that many other
 rules of wiki engines must be different than pasdoc wiki-like syntax. *
 Note that we can't diectly borrow ideas from
-http://www.maplefish.com/todd/aft.html%5Baft%5D because aft uses tab
+http://www.maplefish.com/todd/aft.html[aft] because aft uses tab
 character to mark various things. But people are often uncomfortable
 with using tab characters in Pascal source files. So for pasdoc, tab
 character must always mean "just some whitespace". *
@@ -438,12 +437,12 @@ link:../AutoLinkOption[Auto-linking] may be treated as some form of
 wiki-like syntax (shortcut for @link). But it is activated by different
 command-line option, --auto-link, and can be locally deactivated by
 @noLink tag. * Programs that we could borrow some ideas from: __*
-http://txt2tags.sourceforge.net/%5Btxt2tags%5D. My favourite standalone
+http://txt2tags.sourceforge.net/[txt2tags]. My favourite standalone
 text formatter. I practically stopped using LaTeX right now, I prefer
 writing in txt2tags markup. It's also better than aft because it doesn't
 make problems when you don't write in ISO-8859-1 character set (but e.g.
 in ISO-8859-2 set that includes Polish chars).__*
-http://www.lrde.epita.fr/people/theo/html/ocaml_ref/manual029.html%5Bocamldoc%5D.
+http://www.lrde.epita.fr/people/theo/html/ocaml_ref/manual029.html[ocamldoc].
 pasdoc equivalent for ocaml. ocamldoc has some nice bits of wiki-like
 syntax for some things, e.g. for lists.
 

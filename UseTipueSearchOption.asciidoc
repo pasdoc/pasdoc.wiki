@@ -6,7 +6,7 @@ link:../HtmlOutput[HtmlOutput]. These things will provide a "Search" box
 on the navigation frame that allows full text search on the generated
 documentation.
 
-The search engine used is http://www.tipue.com/%5Btipue%5D. It is a
+The search engine used is http://www.tipue.com/[tipue]. It is a
 lightweight JavaScript search engine. But you don't have to know how it
 works -- including this search engine in pasdoc is a matter of _only_
 passing --use-tipue-search option to pasdoc, everything else is done by
@@ -52,7 +52,7 @@ index data with Endsheet ----------------------------------------------
 
 At the beginning, when this option was implemented for the first time,
 users had to manually generate the index data using some external
-program, like http://www.tipue.com/endsheet/%5BEndsheet%5D. This is no
+program, like http://www.tipue.com/endsheet/[Endsheet]. This is no
 longer needed, not even advised, since pasdoc generates really good
 index data. But you _can_ do this, if you really want. Here are
 instructions how:
@@ -61,7 +61,7 @@ After generating your documentation with pasdoc:
 
 * Switch temporarily to Windows |:(|
 
-* Run http://www.tipue.com/endsheet/%5BEndsheet%5D, open navigation.html
+* Run http://www.tipue.com/endsheet/[Endsheet], open navigation.html
 of generated documentation (don't open index.html -- Endsheet can't
 follow links from a frameset). * Run indexing in Endsheet, save the
 index to the tip_data.js file (remember to select "Tipue data file" as

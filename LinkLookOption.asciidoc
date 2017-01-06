@@ -29,9 +29,7 @@ still links to UnitName.Identifier, but UnitName is not shown. This was
 the old behavior of pasdoc (before 2005-05-11) and is kept here for
 compatibility. It is useful to do some dirty tricks with the way
 documentation is displayed, see e.g.
-http://sourceforge.net/mailarchive/message.php?msg_id=11698494%5BRichard
-B Winston's mail in pasdoc-main archives where he describes how he
-utilizes this]. + Now these dirty tricks should be rather done by
+http://sourceforge.net/mailarchive/message.php?msg_id=11698494[Richard B Winston's mail in pasdoc-main archives where he describes how he utilizes this]. + Now these dirty tricks should be rather done by
 specifying explicit display name for a link, like : + ....
 @link(UnitName.Identifier Some human description of UnitName.Identifier)
 .... + See link:../LinkTag[@link tag]. This has the big advantage over

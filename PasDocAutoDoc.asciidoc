@@ -3,39 +3,17 @@ Of course PasDoc sources can be processed by PasDoc itself.
 Browse documentation that pasdoc generated for itself (we call it
 "autodoc") in various formats:
 
-* http://pasdoc.sourceforge.net/autodoc/html/index.html%5BHTML%5D
-* http://pasdoc.sourceforge.net/autodoc/latex/docs.pdf%5BPDF%5D
+* http://pasdoc.sourceforge.net/autodoc/html/index.html[HTML]
+* http://pasdoc.sourceforge.net/autodoc/latex/docs.pdf[PDF]
 
-* http://pasdoc.sourceforge.net/autodoc/latex/docs.tex%5BLaTeX sources
-of PDF docs]
+* http://pasdoc.sourceforge.net/autodoc/latex/docs.tex[LaTeX sources of PDF docs]
 
 You can also browse pasdoc's output generated for test cases that is
 currently considered "correct" (read more about this in
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/README%5Btests/README
-file in PasDoc sources]):
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/README[tests/README file in PasDoc sources]):
 
-* http://pasdoc.sourceforge.net/correct_tests_output/html/%5BHTML%5D
-(http://pasdoc.sourceforge.net/correct_tests_output/html.tar.gz%5BDownload
-tar.gz'ted archive]) (see
-http://pasdoc.sourceforge.net/correct_tests_output/html.timestamp%5Bwho
-and when uploaded this]) *
-http://pasdoc.sourceforge.net/correct_tests_output/latex/%5BLaTeX%5D
-(http://pasdoc.sourceforge.net/correct_tests_output/latex.tar.gz%5BDownload
-tar.gz'ted archive]) (see
-http://pasdoc.sourceforge.net/correct_tests_output/latex.timestamp%5Bwho
-and when uploaded this]) *
-http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp/%5BHTMLHelp%5D
-(http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp.tar.gz%5BDownload
-tar.gz'ted archive]) (see
-http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp.timestamp%5Bwho
-and when uploaded this]) *
-http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf/%5Blatex2rtf%5D
-(http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf.tar.gz%5BDownload
-tar.gz'ted archive]) (see
-http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf.timestamp%5Bwho
-and when uploaded this]) *
-http://pasdoc.sourceforge.net/correct_tests_output/simplexml/%5Bsimplexml%5D
-(http://pasdoc.sourceforge.net/correct_tests_output/simplexml.tar.gz%5BDownload
-tar.gz'ted archive]) (see
-http://pasdoc.sourceforge.net/correct_tests_output/simplexml.timestamp%5Bwho
-and when uploaded this])
+* http://pasdoc.sourceforge.net/correct_tests_output/html/[HTML] (http://pasdoc.sourceforge.net/correct_tests_output/html.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/html.timestamp[who and when uploaded this]) 
+* http://pasdoc.sourceforge.net/correct_tests_output/latex/[LaTeX] (http://pasdoc.sourceforge.net/correct_tests_output/latex.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/latex.timestamp[who and when uploaded this]) 
+* http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp/[HTMLHelp] (http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/htmlhelp.timestamp[who and when uploaded this]) 
+* http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf/[latex2rtf] (http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/latex2rtf.timestamp[who and when uploaded this]) 
+* http://pasdoc.sourceforge.net/correct_tests_output/simplexml/[simplexml] (http://pasdoc.sourceforge.net/correct_tests_output/simplexml.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/simplexml.timestamp[who and when uploaded this])

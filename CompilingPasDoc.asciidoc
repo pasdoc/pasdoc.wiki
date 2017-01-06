@@ -2,7 +2,7 @@ How to compile link:../PasDoc[PasDoc]?
 
 [[fpc]] FPC ---
 
-The preferred http://www.freepascal.org/%5BFreePascal%5D version should
+The preferred http://www.freepascal.org/[FreePascal] version should
 always be the latest stable FPC release. Any FPC >= 2.6.0 is supported,
 although compilation with older versions is less extensively tested.
 Using the latest stable FPC is always the best option.
@@ -11,7 +11,7 @@ Compile by simple make in top level sources directory.
 
 You must use GNU make. Under Linux this is the standard make, under
 Windows it is included with FPC installation (you can also get it with
-http://www.mingw.org/%5BMinGW%5D or http://www.cygwin.com/%5BCygwin%5D),
+http://www.mingw.org/[MinGW] or http://www.cygwin.com/[Cygwin]),
 under FreeBSD it's called gmake.
 
 [[lazarus]] Lazarus ~~~~~~~
@@ -88,7 +88,7 @@ You must do one specific thing to compile pasdoc with Delphi 5:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You can speed up pasdoc a little (about 17%) by using
-http://sourceforge.net/projects/fastmm%5BFastMM memory manager]. Just
+http://sourceforge.net/projects/fastmm[FastMM memory manager]. Just
 download FastMM, add it to your Delphi units path, and define symbol
 USE_FASTMM when compiling.
 

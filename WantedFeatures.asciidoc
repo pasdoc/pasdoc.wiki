@@ -2,8 +2,7 @@
 
 If you are missing anything from link:../PasDoc[PasDoc], add it to this
 list. Alternatively, you can submit your requests to
-http://sourceforge.net/tracker/?group_id=4213&atid=354213%5BPasDoc
-feature requests tracker].
+http://sourceforge.net/tracker/?group_id=4213&atid=354213[PasDoc feature requests tracker].
 
 * Parse TODO items and save them in a table in a separate file similar
 to AllVariables.html, AllTypes.html, etc. * Support for the ampersand
@@ -181,8 +180,7 @@ link:../CommandLine[CommandLine] options, e.g. INCLUDE * allow excluding
 classes from the documentation (or maybe make them invisible, e.g. make
 their members appear to belong to all descendant classes, this would be
 convenient with
-http://www.dummzeuch.de/delphi/object_pascal_templates/english.html%5Bpseudo
-templates] (link:../TemplateDocumentation[TemplateDocumentation]) *
+http://www.dummzeuch.de/delphi/object_pascal_templates/english.html[pseudo templates] (link:../TemplateDocumentation[TemplateDocumentation]) *
 optionally calculate correct line numbers and put those into the output
 * make caching work properly by putting the unit file's timestamp into
 the cache file and comparing it with the current on-disk timestamp. This
@@ -252,8 +250,7 @@ ________________________________________________________________________________
 link:../WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
 * Generating Labels and URL in Graphviz files to link images classes
 files in HTML (or HTML Help).
-http://home.so-net.net.tw/oodtsen/wingraphviz/index.htm%5BLook How to do
-in Clinet-side image map]. With this feature, it's possible to navigate
+http://home.so-net.net.tw/oodtsen/wingraphviz/index.htm[Look How to do in Clinet-side image map]. With this feature, it's possible to navigate
 in units/classes doc from graph! –GarfieldFr_ +
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I started doing this, now in GVClasses.dot and GVUses.dot graph nodes
@@ -396,8 +393,7 @@ it working, what is required to compile it, etc. of course, format tags
 would be nice. +
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 This would also close
-http://sourceforge.net/tracker/index.php?func=detail&aid=964800&group_id=4213&atid=354213%5BRFE
-964800]. This is implemented now, see
+http://sourceforge.net/tracker/index.php?func=detail&aid=964800&group_id=4213&atid=354213[RFE 964800]. This is implemented now, see
 link:../IntroductionAndConclusion[IntroductionAndConclusion]. RFE 964800
 closed.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -503,8 +499,7 @@ say, before declaration) and the ones that are placed after some code
 (let's say, after declaration).
 
 --**Duplicate**. This was already requested by
-http://sourceforge.net/tracker/index.php?func=detail&aid=803026&group_id=4213&atid=354213%5BRFE
-803026]. There the submitter suggested using "<" as the special
+http://sourceforge.net/tracker/index.php?func=detail&aid=803026&group_id=4213&atid=354213[RFE 803026]. There the submitter suggested using "<" as the special
 character (i.e. your example would be like
 
 .... var1: string; //<very important variable var2: integer; //<another
@@ -541,8 +536,7 @@ prevent parsing mixups. +
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 **Duplicate**: In general, "wiki markup parsing" is already a wanted
 feature. See
-http://sourceforge.net/tracker/index.php?func=detail&aid=730930&group_id=4213&atid=354213%5Bthis
-RFE] and comments on link:../MichalisKamburelis[MichalisKamburelis]
+http://sourceforge.net/tracker/index.php?func=detail&aid=730930&group_id=4213&atid=354213[this RFE] and comments on link:../MichalisKamburelis[MichalisKamburelis]
 homepage about "More wiki-like syntax for pasdoc descriptions". That
 said, if we're talking about the @link tag: There already is a solution
 that allows you to avoid writing @link tags, see

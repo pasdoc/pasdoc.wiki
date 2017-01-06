@@ -113,7 +113,5 @@ This will produce the list with four items "Blah" numbered 1, 2, 10, 11.
 ------------------------
 
 See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_lists.pas%5Btest
-unit of these tags] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_lists/ok_lists.html%5BHTML
-output for this test unit].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_lists.pas[test unit of these tags] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_lists/ok_lists.html[HTML output for this test unit].

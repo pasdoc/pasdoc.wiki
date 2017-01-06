@@ -16,10 +16,8 @@ write (using red font, configurable via CSS) "Warning: this symbol is
 deprecated."
 
 For more examples see
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_deprecated_tag.pas%5Btest
-unit tests/ok_deprecated_tag.pas] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_deprecated_tag.html%5Bhtml
-output for this test unit].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_deprecated_tag.pas[test unit tests/ok_deprecated_tag.pas] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_deprecated_tag.html[html output for this test unit].
 
 '''''
 
@@ -52,7 +50,5 @@ properties and any types.
 
 pasdoc generates appropriate "red warnings" for all hint directives in
 the final documentation. See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_hint_directives.pas%5Btest
-unit tests/ok_hint_directives.pas] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_hint_directives.html%5Bhtml
-output for this unit].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_hint_directives.pas[test unit tests/ok_hint_directives.pas] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_hint_directives.html[html output for this unit].

@@ -4,8 +4,7 @@ Here's what I'm dreaming of for PasDoc2:
 indentation cannot play a role) +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I put some comments about wiki syntax on my personal page, see
-http://pasdoc.sipsolutions.net/MichalisKamburelis#head-21febe80a72e61b8689d526113c961ee39d59c0a%5BMichalis'
-comments about wiki-like syntax].
+http://pasdoc.sipsolutions.net/MichalisKamburelis#head-21febe80a72e61b8689d526113c961ee39d59c0a[Michalis' comments about wiki-like syntax].
 --link:../MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * new parser (using Martin Waldenburg's excellent Lexer) * plugins for

@@ -38,7 +38,5 @@ Description for meTwo value. } meTwo); ....
 [[more-examples]] More examples -------------
 
 For more examples and tests of these tags see
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_value_member_tags.pas%5Btest
-unit ok_value_member_tags.pas] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_value_member_tags.html%5Bhtml
-output for this test unit].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_value_member_tags.pas[test unit ok_value_member_tags.pas] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_value_member_tags.html[html output for this test unit].

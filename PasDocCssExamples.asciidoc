@@ -11,7 +11,7 @@ into pasdoc code, to improve the default pasdoc.css style.
 
 Some legalese for people that add their CSS code here: be aware that
 what you write here must fall under
-http://www.gnu.org/licenses/gpl.html%5BGNU GPL license], since this is
+http://www.gnu.org/licenses/gpl.html[GNU GPL license], since this is
 the license used for all pasdoc code. And we want to be able to
 incorporate your CSS code into the pasdoc sources.
 
@@ -163,5 +163,4 @@ here, to not obfuscate this CSS code.
 
 [[thomas-muellers-css]] Thomas Mueller's CSS --------------------
 
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/source/component/cssfiles/ThomasMueller.css%5BThis
-example is in PasDoc SVN]
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc SVN]

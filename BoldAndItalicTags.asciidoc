@@ -23,7 +23,5 @@ Don't place paragraph breaks (i.e. empty lines) within @bold / @italic
 tags.
 
 See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_bold_italic.pas%5Btest
-unit of this feature] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_bold_italic/ok_bold_italic.html%5BHTML
-output for this test].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_bold_italic.pas[test unit of this feature] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_bold_italic/ok_bold_italic.html[HTML output for this test].

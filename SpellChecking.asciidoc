@@ -24,8 +24,7 @@ that should be ignored (i.e. not checked).
 
 ..%20_aspell:%20http://aspell.sourceforge.net/[aspell] must be installed
 and available in the search $PATH. Windows users can install aspell as
-part of http://www.cygwin.com/%5Bcygwin%5D, there is also a
-http://aspell.net/win32/%5Bnative Win32 version].
+part of http://www.cygwin.com/%5Bcygwin%5D, there is also a http://aspell.net/win32/[native Win32 version].
 
 See also: link:../ToDoSpellChecking[ToDoSpellChecking].
 
@@ -34,8 +33,7 @@ command-line option ----------------------------------------
 
 For backward compatibility, we also allow --aspell=LANGUAGE command-line
 option, where LANGUAGE is the
-http://aspell.net/man-html/Supported.html%5Baspell code of the language
-that you use in documentation]. This allows you to use a different
+http://aspell.net/man-html/Supported.html[aspell code of the language that you use in documentation]. This allows you to use a different
 language for spell-checking than the language you use for output
 strings... which is not really useful in normal situations.
 

@@ -57,7 +57,5 @@ of this class. } TMyClass = class ... ....
 [[example-unit]] Example unit ------------
 
 See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_auto_abstract.pas%5Btest
-unit of this feature] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_auto_abstract/%5Bpasdoc
-output for this test (with --auto-abstract option)].
+http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_auto_abstract.pas[test unit of this feature] and
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_auto_abstract/[pasdoc output for this test (with --auto-abstract option)].

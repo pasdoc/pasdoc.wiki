@@ -21,8 +21,7 @@ Default knowledge of link:../PasDoc[PasDoc] can be seen inside
 ..%20_Default%20PasDoc%20hierarchy%20(basic%20RTL%20classes%20from%20FPC):%20http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/source/component/external_class_hierarchy.txt[external_class_hierarchy.txt
 file in pasdoc sources]. This information comes from a couple of basic
 FPC units
-(http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/source/tools/fpc_sources_parse_for_external_class_hierarchy.sh%5Byou
-can take a look at this script for details]).
+(http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/source/tools/fpc_sources_parse_for_external_class_hierarchy.sh[you can take a look at this script for details]).
 
 [[provide-class-hierarchy-for-pasdoc]] Provide class hierarchy for
 PasDoc ----------------------------------

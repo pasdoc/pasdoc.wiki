@@ -48,9 +48,9 @@ __________________
 [[dashes]] Dashes ~~~~~~
 
 Three consecutive dashes, ---, in your comment produce
-http://en.wikipedia.org/wiki/Dash#Em_dash%5Bem dash] (a long dash used
+http://en.wikipedia.org/wiki/Dash#Em_dash[em dash] (a long dash used
 to separate sentence parts — like this). Two consecutive dashes, --,
-produce http://en.wikipedia.org/wiki/Dash#En_dash%5Ben dash] (a medium
+produce http://en.wikipedia.org/wiki/Dash#En_dash[en dash] (a medium
 dash used to separate ranges, like 10–20). A single dash character
 produces just a short dash (good for compound words, like in
 "variable-width font"). This is similar to LaTeX and Texinfo syntax (but

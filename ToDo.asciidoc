@@ -34,8 +34,7 @@ ________________________________________________________________________________
 * link:../ToDoParser[ToDoParser] * link:../ToDoSearch[ToDoSearch] *
 link:../ToDoSpellChecking[ToDoSpellChecking] *
 link:../ToDoOfflineDocs[ToDoOfflineDocs] *
-http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/tests/todo/%5Btests/todo/
-directory of pasdoc sources] contains some ready test cases of known
+http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/tests/todo/[tests/todo/ directory of pasdoc sources] contains some ready test cases of known
 problems that should be fixed. * When using overloading, you have the
 same names for some routines within the same unit and the same class.
 This still has to be fixed: different versions of overloaded routine

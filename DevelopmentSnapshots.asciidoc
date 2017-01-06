@@ -14,5 +14,4 @@ are just snapshots. When reporting bugs for them, please mention that
 you used the snapshots, and mention their date (or SVN revision).
 
 Remember that you can always download and compile current pasdoc sources
-yourself. See https://sourceforge.net/svn/?group_id=4213%5BSourceForge
-SVN instructions] and link:../CompilingPasDoc[CompilingPasDoc].
+yourself. See https://sourceforge.net/svn/?group_id=4213[SourceForge SVN instructions] and link:../CompilingPasDoc[CompilingPasDoc].

@@ -3,7 +3,7 @@ Release making process:
 [[write-changelog-entry]] Write ChangeLog entry ---------------------
 
 Make sure you have nice entry in
-http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog%5BChangeLog%5D file
+http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] file
 in pasdoc sources.
 
 After 0.9.0 release Michalis tries to write the ChangeLog entry _while_
@@ -63,8 +63,7 @@ ________________________________________________________________________________
 beginning of some pages. This is easily done by doing a full-text search
 in the wiki for the phrase __Note that this feature is not available in
 latest released pasdoc version__.
-http://pasdoc.sipsolutions.net/?action=fullsearch&context=180&value=Note+that+this+feature+is+not+available+in+latest+released+pasdoc+version&fullsearch=Tekst%5BLike
-this].
+http://pasdoc.sipsolutions.net/?action=fullsearch&context=180&value=Note+that+this+feature+is+not+available+in+latest+released+pasdoc+version&fullsearch=Tekst[Like this].
 
 [[change-version-number-and-svn-tagging]] Change version number and SVN
 tagging -------------------------------------
@@ -130,31 +129,33 @@ and check md5sums, to be absolutely sure they are Ok.
 
 [[final-things-to-do]] Final things to do ------------------
 
-* In our https://sourceforge.net/p/pasdoc/bugs/%5Bbugs tracker], add a
-group _x.y.z_ * It's a good idea to upload
-link:../PasDocAutoDoc[PasDocAutoDoc] at this time, like this: +
-_________________________________________________ .... cd
-pasdoc/source/autodoc/ make clean public upload SF_USERNAME=my_user_name
-.... _________________________________________________ * Send mail about
-release to our pasdoc-main mailing list. *
-https://sourceforge.net/p/pasdoc/news/%5BSubmit news item] _PasDoc x.y.z
-released_ * Announce new release on
-http://freshcode.club/projects/pasdoc. * Announce new release on
-http://lazarus.freepascal.org/%5BLazarus forum]. * Announce new release
-on FB, G+ * Send an update to
-http://directory.fsf.org/project/pasdoc/%5BFSF directory]. * Prepare for
-next release: ChangeLog file should start with line +
-____________________________________________________________________
-.... [Next release -- release date and new version number unknown
-yet...] ....
+* In our https://sourceforge.net/p/pasdoc/bugs/[bugs tracker], add a
+group _x.y.z_
+* It's a good idea to upload
+link:../PasDocAutoDoc[PasDocAutoDoc] at this time, like this:
++
+_________________________________________________
+....
+cd pasdoc/source/autodoc/
+make clean public upload SF_USERNAME=my_user_name
+....
+_________________________________________________
+* Send mail about release to our pasdoc-main mailing list.
+* https://sourceforge.net/p/pasdoc/news/[Submit news item] _PasDoc x.y.z released_
+* Announce new release on http://freshcode.club/projects/pasdoc.
+* Announce new release on http://lazarus.freepascal.org/[Lazarus forum].
+* Announce new release on FB, G+
+* Send an update to http://directory.fsf.org/project/pasdoc/[FSF directory].
+* Prepare for next release: ChangeLog file should start with line
++
+___________________________________________________________________
+.... [Next release -- release date and new version number unknown yet...] ....
 ____________________________________________________________________
 
 Really, really large and significant improvements may be signalled by
 changing the project's description:
 
-* on https://sourceforge.net/projects/pasdoc/%5BSF project page]
+* on https://sourceforge.net/projects/pasdoc/[SF project page]
 
-* on
-http://wiki.lazarus.freepascal.org/Projects_using_Lazarus#PasDoc%5BLazarus
-wiki "Projects Using Lazarus" page] * on
-https://www.ohloh.net/p/PasDoc%5Bohloh page]
+* on http://wiki.lazarus.freepascal.org/Projects_using_Lazarus#PasDoc[Lazarus wiki "Projects Using Lazarus" page]
+* on https://www.ohloh.net/p/PasDoc[ohloh page]

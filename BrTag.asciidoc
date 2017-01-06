@@ -8,8 +8,7 @@ Blah blah blah. 3rd paragraph. @br Second line of 3rd paragraph. }
 procedure TestLineBreak; ....
 
 See
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_line_break.html%5Bpasdoc
-output for this example].
+http://pasdoc.sourceforge.net/correct_tests_output/html/ok_line_break.html[pasdoc output for this example].
 
 Note that it's not adviced to use this tag too often, since it makes
 documentation ugly. In HTML, browser window should determine line width,

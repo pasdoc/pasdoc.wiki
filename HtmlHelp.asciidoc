@@ -21,8 +21,7 @@ example: An Item = MyPage.html 2. Generate htmlhelp documentation with
 pasdoc with --format=htmlhelp. In addition to normal html files, pasdoc
 will also output three files docs.hhc, docs.hhk and docs.hhp. You can
 change docs to something else with link:../NameOption[--name option]. 3.
-http://msdn.microsoft.com/library/default.asp?url=/library/en-us/htmlhelp/html/hwMicrosoftHTMLHelpDownloads.asp%5BDownload
-HTML Help Workshop] 4. Make docs.chm file: * Interactively: run
+http://msdn.microsoft.com/library/default.asp?url=/library/en-us/htmlhelp/html/hwMicrosoftHTMLHelpDownloads.asp[Download HTML Help Workshop] 4. Make docs.chm file: * Interactively: run
 installed Html Help Workshop, open generated docs.hhp file, run "Compile
 HTML file" from toolbar * Or in batch mode: run hhc docs.hhp 5. And you
 have docs.chm file, that can be viewed with Html Help viewer.
