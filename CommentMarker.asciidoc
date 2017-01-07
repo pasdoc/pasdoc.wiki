@@ -7,8 +7,7 @@ documentation.
 If you prefer to use some markers, you can control it with the following
 link:CommandLine[CommandLine] options:
 
-* --staronly
-+
+--staronly::
 Parse only `{\\**`, `(*\**` and `//*\*` style comments. This is a shortcut for `--marker=**`.
 +
 Example: :
@@ -19,8 +18,7 @@ Example: :
 procedure WriteLn(const s: string);
 ----
 
-* --marker <marker>
-+
+--marker <marker>::
 Parse only `{<marker>`, `(\*<marker>` and `//<marker>` comments. Overrides the `--staronly` option.
 +
 Example using `:` as marker: :
@@ -33,6 +31,5 @@ Example using `:` as marker: :
 function WriteLn(const s: string): boolean;
 ----
 
-* --marker-optional
-+
+--marker-optional::
 Do not require the markers given in --marker <marker> but remove them from the comment if they exist.
