@@ -19,11 +19,123 @@ The following languages are supported:
 
 ## [[sorted-by-abbreviation]] (sorted by abbreviation)
 
-[Table not converted]
+|===
+
+| ba | Bosnian | Codepage 1250
+
+| bg (SVN only) | Bulgarian | UTF-8
+
+| big5 | Chinese | Codepage 950
+
+| br | Brasilian | Codepage 1252 (Only in PasDoc <= 0.13.0)
+
+| br.1252 | Brasilian | Codepage 1252 (Only in PasDoc > 0.13.0)
+
+| br.utf8 | Brasilian | UTF-8 (Only in PasDoc > 0.13.0)
+
+| ct | Catalan |
+
+| de | German |
+
+| dk | Danish |
+
+| en | English |
+
+| es | Spanish (Spain) |
+
+| fr .2+| French | ISO-8859-15
+
+| fr.utf8          | UTF-8
+
+| hu.1250 | Hungarian | Codepage 1250
+
+| hr | Croatian | Codepage 1250
+
+| id | Indonesian |
+
+| it | Italian |
+
+| jv | Javanese |
+
+| nl | Dutch |
+
+| pl.cp1250 .2+| Polish | Codepage 1250
+
+| pl.iso-8859-2 |               ISO 8859-2
+
+| ru.1251 .4+| Russian | Codepage 1251
+
+| ru.866 | Codepage 866
+
+| ru.KOI8 | KOI-8
+
+| ru.utf8 | UTF-8
+
+| se | Swedish |
+
+| sk | Slovak |
+
+|===
 
 ## [[sorted-by-language]] (sorted by language)
 
-[Table not converted]
+|===
+
+| Bosnian | Codepage 1250 | ba
+
+.3+| Brasilian | Codepage 1252 (Only in PasDoc <= 0.13.0) | br
+
+|                  Codepage 1252 (Only in PasDoc > 0.13.0) | br.1252
+
+|                  UTF-8 (Only in PasDoc > 0.13.0) | br.utf8
+
+| Bulgarian (SVN only) | UTF-8 | bg
+
+| Catalan | | ct
+
+| Chinese | Codepage 950 | big5
+
+| Croatian | Codepage 1250 | hr
+
+| Danish | | dk
+
+| Dutch | | nl
+
+| English | | en
+
+.2+| French | ISO-8859-15 | fr
+
+|               UTF-8 | fr.utf8
+
+| German | | de
+
+| Hungarian | Codepage 1250 | hu.1250
+
+| Indonesian | | id
+
+| Italian | | it
+
+| Javanese | | jv
+
+.2+| Polish | Codepage 1250 | pl.cp1250
+
+|               ISO 8859-2 | pl.iso-8859-2
+
+.4+| Russian | Codepage 1251 | ru.1251
+
+|                Codepage 866 | ru.866
+
+|                KOI-8 | ru.KOI8
+
+|                UTF-8 | ru.utf8
+
+| Slovak | | sk
+
+| Spanish (Spain) | | es
+
+| Swedish | | se
+
+|===
 
 # [[notes-about-encoding]] Notes about encoding
 
