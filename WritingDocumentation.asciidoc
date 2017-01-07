@@ -109,4 +109,4 @@ Even undocumented items (not annotated with any comment) are visible in the outp
 
 * We want to show undocumented identifiers, since you can link to them from other item's using the link:LinkTag[@link tag].
 
-# * If  When both an overview and a detailed view is shown (in the same HTML page), the detailed view should be omitted for all items without any further descriptive information.
+// * If  When both an overview and a detailed view is shown (in the same HTML page), the detailed view should be omitted for all items without any further descriptive information.
