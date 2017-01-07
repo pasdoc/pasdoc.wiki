@@ -132,7 +132,7 @@ parameters.
 I want to use this for internal documentation, so I add protected
 members to the output using --visible-members=protected+. The `find
 source/ -iname '\*.pas'` part is a Linux command to find all
-files named '\*.pas'.
+files named '*.pas'.
 
 In my code, I use things like @author(johannes)` or @cvs($Author$) and
 therefore use an abbreviations file, it contains the following line:
@@ -142,7 +142,7 @@ johannes Johannes Berg <my@email.here>
 ----
 
 I imported some code into this project that used '\\**' as a marker, I do
-not use any marker, so I just want to ignore the \\** markers, and put it
+not use any marker, so I just want to ignore the ** markers, and put it
 as a marker together with `--marker-optional`.
 
 The title is in quotes completely because it contains spaces.
