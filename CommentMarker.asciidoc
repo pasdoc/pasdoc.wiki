@@ -9,7 +9,7 @@ link:CommandLine[CommandLine] options:
 
 * --staronly
 +
-Parse only `{**`, (*** and //** style comments. This is a shortcut for `--marker=**`.
+Parse only `{\*\*`, (\*\*\* and //\*\* style comments. This is a shortcut for `--marker=\*\*`.
 
 Example: :
 
@@ -21,7 +21,7 @@ procedure WriteLn(const s: string);
 
 * --marker <marker>
 +
-Parse only `{<marker>`, `(*<marker>` and `//<marker>` comments. Overrides the `--staronly` option.
+Parse only `{<marker>`, `(\*<marker>` and `//<marker>` comments. Overrides the `--staronly` option.
 
 Example using `:` as marker: :
 
