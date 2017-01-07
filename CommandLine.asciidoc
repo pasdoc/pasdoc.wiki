@@ -12,172 +12,146 @@ Defaults are in brackets.
 
 -?, --help::
 Show pasdoc help text: pasdoc version and short summary of available command-line options. Pretty much something like this wiki page you're reading now.
+
 --version::
 Show pasdoc version (and related info)
+
 -v, --verbosity::
 Set log verbosity (0-6) [2]
+
 link:ConditionalDefines[-D, --define]::
 Define conditional
+
 link:ConditionalDefines[-d, --conditionals]::
 Read conditionals from this file
 
- ________________________________ *
-link:ReadDescriptionFromFile[-R, --description] +
-_______________________________ Read description from this file
-_______________________________
-* link:IncludeInSearchPath[-I,
---include] + ___________________ Include search path ___________________
-* -S, --source +
-________________________________________________________________________
+link:ReadDescriptionFromFile[-R, --description]::
+Read description from this file
+
+link:IncludeInSearchPath[-I, --include]::
+Include search path
+
+-S, --source::
 Read source filenames from file, - (single dash) means standard input.
-________________________________________________________________________
-* --html-help-contents +
-____________________________________________________________________
-Read Contents for ..%20_HtmlHelp:%20../HtmlHelp[HTML-Help] from file
-____________________________________________________________________ *
-link:NameOption[-N, --name] +
-______________________________________________________________________________________________________
-Project name, this determines output documentation filename (only if
-documentation format is not HTML)
-______________________________________________________________________________________________________
-* link:DocumentationTitle[-T, --title] + ___________________
-Documentation title ___________________ *
-..%20_-H,%20--header:%20../FileAsHeaderOrFooter[-F, --footer] +
-______________________ Include file as footer ______________________ *
--H, --header_ + ______________________ Include file as header
-______________________
-* -O, --format + ______________ Output format:
-______________
+
+--html-help-contents::
+Read Contents for link:HtmlHelp[HtmlHelp] output format from file
+
+link:NameOption[-N, --name]::
+Project name. This determines output documentation filename (only if documentation format is not HTML)
+
+link:DocumentationTitle[-T, --title]::
+Documentation title
+
+link:FileAsHeaderOrFooter[-H, --header, -F, --footer]::
+Include file as a header or footer
+
+-O, --format::
+Output format:
 * html (see link:HtmlOutput[HtmlOutput])
-* htmlhelp
-(see HtmlHelp_)
+* htmlhelp (see link:HtmlHelp[HtmlHelp])
 * latex (see link:LatexOutput[LatexOutput])
 * latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput])
-* simplexml_
-link:OutputOption[-E, --output] + ___________________ Specify output
-path ___________________
-* link:ExcludeGeneratorOption[-X,
---exclude-generator] + _____________________________ Exclude generator
-information _____________________________
-* --include-creation-time_ +
-________________________________ Show creation time in the output
-________________________________
-* link:OutputLanguage[-L,
---language] + ___________________ Set output language
-___________________
-* --staronly_ +
-_____________________________________________ Parse only \{**, (*** and //** style comments _______________________________________________
---marker_ +
-_________________________________________________________________________________________________________________________________
-Parse only \{<marker>, (__<marker> and //<marker> comments. Overrides
-the staronly option, which is a shortcut for '--marker=____'
-___________________________________________________________________________________________________________________________________
---marker-optional_ +
-____________________________________________________________________________________________
-Do not require the markers given in --marker but remove them from the
-comment if they exist.
-____________________________________________________________________________________________
-* --numericfilenames +
-_____________________________________________________ Causes the html
-generator to create numeric filenames
-_____________________________________________________ *
-link:IncludeByVisibility[-M, --visible-members] +
-____________________________________________ Include / Exclude class
-Members by visiblity ____________________________________________ *
---write-uses-list_ + _____________________________________ Write uses
-list of a unit into output _____________________________________ *
---graphviz-uses_ +
-__________________________________________________________________________________________________________________________________
-Write a GVUses.dot file that can be used for the dot program from
-link:GraphViz[GraphViz] to generate a unit dependency graph
-__________________________________________________________________________________________________________________________________
-* --link-gv-uses_ + ______________________________________________ Add a
-link to the GVUses to the overview frame
-______________________________________________
-* --graphviz-classes_ +
-_____________________________________________________________________________________________________________________________________
-Write a GVClasses.dot file that can be used for the dot program from
-link:GraphViz[GraphViz] to generate a class hierarchy graph
-_____________________________________________________________________________________________________________________________________
-* --link-gv-classes_ + _____________________________________________ Add
-a link to GVClasses to the overview frame
-_____________________________________________
-* --abbreviations +
-_________________________________________________________________________________________________________________________________________
-Abbreviation file, format is "[name] value", value is trimmed, lines
-that do not start with [ (or whitespace before that) are ignored
-_________________________________________________________________________________________________________________________________________
-* --aspell_ + _________________________________________ Enable aspell,
-give language as parameter _________________________________________ *
---spell-check-ignore-words_ +
-__________________________________________________________________________________________________
-When spell-checking, ignore the words in that file. The file should
-contain one word on every line
-__________________________________________________________________________________________________
-* --cache-dir_ + __________________________________________________
+* simplexml
+
+link:OutputOption[-E, --output]::
+Specify output path
+
+link:ExcludeGeneratorOption[-X, --exclude-generator]::
+Exclude generator information
+
+link:IncludeCreationTimeOption[--include-creation-time]::
+Show creation time in the output
+
+link:OutputLanguage[-L, --language]::
+Set output language
+
+link:CommentMarker[--staronly]::
+Parse only `{**`, `(***` and `//**` style comments
+
+link:CommentMarker[--marker]::
+Parse only `{<marker>`, `(*<marker>` and `//<marker>` comments. Overrides the staronly option, which is a shortcut for `--marker=**`.
+
+link:CommentMarker[--marker-optional]::
+Do not require the markers given in `--marker` but remove them from the comment if they exist.
+
+--numericfilenames::
+Causes the html generator to create numeric filenames
+
+link:IncludeByVisibility[-M, --visible-members]::
+Include / Exclude class Members by visiblity
+
+link:WriteUsesList[--write-uses-list]::
+Write uses list of a unit into output
+
+link:GraphVizSupport[--graphviz-uses]::
+Write a GVUses.dot file that can be used for the dot program from link:GraphViz[GraphViz] to generate a unit dependency graph
+
+link:GraphVizSupport[--link-gv-uses]::
+Add a link to the GVUses to the overview frame
+
+link:GraphVizSupport[--graphviz-classes]::
+Write a GVClasses.dot file that can be used for the dot program from link:GraphViz[GraphViz] to generate a class hierarchy graph
+
+link:GraphVizSupport[--link-gv-classes]::
+Add a link to GVClasses to the overview frame
+
+--abbreviations::
+Abbreviation file, format is `"[name] value"`, value is trimmed, lines that do not start with [ (or whitespace before that) are ignored
+
+link:SpellChecking[--aspell]::
+Enable aspell, give language as parameter
+
+link:SpellChecking[--spell-check-ignore-words]::
+When spell-checking, ignore the words in that file. The file should contain one word on every line
+
+link:CacheOption[--cache-dir]::
 Cache directory for parsed files (default not set)
-__________________________________________________
-* --link-look_ +
-______________________________________________________________________
+
+link:LinkLookOption[--link-look]::
 How multipart links (like @link(Unit.Procedure)) look like in output
-______________________________________________________________________ *
---full-link_ + ____________________________________________ Obsolete
-name for --link-look=full option.
-____________________________________________
-* --auto-abstract_ +
-_____________________________________________________________________________________________
-Automatically deduce @abstract description of item from 1st sentence of
-it's full description
-_____________________________________________________________________________________________
-* --css_ +
-_________________________________________________________________________
-Use the code of your cascading style sheet in replacement of default
-one.
-_________________________________________________________________________
-* --use-tipue-search_ + _______________________________________ Use
-tipue search engine in HTML output.
-_______________________________________
-* --sort_ +
-__________________________________________ Specifies what groups of
-items are sorted. __________________________________________ *
---introduction_ +
-_____________________________________________________________________________
-Specify the name of a text file to use as introduction in your
-documentation.
-_____________________________________________________________________________
-* --conclusion_ +
-___________________________________________________________________________
-Specify the name of a text file to use as conclusion in your
-documentation.
-___________________________________________________________________________
-* --latex-head +
-__________________________________________________________________________________________
-Specify the name of a text file that should be inserted into the
-preamble of a LaTeX file.
-__________________________________________________________________________________________
-* --implicit-visibility_ +
-_______________________________________________________________________
+
+link:LinkLookOption[--full-link]::
+Obsolete name for --link-look=full option.
+
+link:AutoAbstractOption[--auto-abstract]::
+Automatically deduce @abstract description of item from 1st sentence of it's full description
+
+link:CssOption[--css]::
+Use the code of your cascading style sheet in replacement of default one.
+
+link:UseTipueSearchOption[--use-tipue-search]::
+Use tipue search engine in HTML output.
+
+link:SortOption[--sort]::
+Specifies what groups of items are sorted.
+
+link:IntroductionAndConclusion[--introduction]::
+Specify the name of a text file to use as introduction in your documentation.
+
+link:IntroductionAndConclusion[--conclusion]::
+Specify the name of a text file to use as conclusion in your documentation.
+
+--latex-head::
+Specify the name of a text file that should be inserted into the preamble of a LaTeX file.
+
+link:ImplicitVisibilityOption[--implicit-visibility]::
 How pasdoc should handle class members within default class visibility.
-_______________________________________________________________________
-* --no-macro_ + ___________________________ Turn FPC macro support off.
-___________________________
-* --auto-link_ +
-______________________________________________________________________________________________
-Automatically turn your identifiers into links, without the need to
-enclose them in @link tag.
-______________________________________________________________________________________________
-* --auto-link-exclude_ +
-______________________________________________________________________________________________
-Fine-tune the --auto-link behavior: Prevent automatic linking for the
-specified identifiers.
-______________________________________________________________________________________________
-* --ignore-leading_ + __________________________________________________
+
+link:NoMacroOption[--no-macro]::
+Turn FPC macro support off.
+
+link:AutoLinkOption[--auto-link]::
+Automatically turn your identifiers into links, without the need to enclose them in @link tag.
+
+link:AutoLinkOption[--auto-link-exclude]::
+Fine-tune the --auto-link behavior: Prevent automatic linking for the specified identifiers.
+
+link:IgnoreLeadingOption[--ignore-leading]::
 Ignore some leading characters from comment lines.
-__________________________________________________ *
---external-class-hierarchy_ +
-____________________________________________________________________________________________________
+
+link:ExternalClassHierarchy[--external-class-hierarchy]::
 Define hierarchy of classes not included in your source code, for more
 complete class tree diagrams.
-____________________________________________________________________________________________________
 
 Confused? Maybe some link:CommandlineExamples[Examples] can help.
