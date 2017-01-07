@@ -8,9 +8,9 @@ formats, otherwise it will be discarded. E.g.
 ----
 (* Text visible in every output format.
 
-@latex(Some \{bf test} text, visible only in LaTeX/latex2rtf output.)
+   @latex(Some \{bf test} text, visible only in LaTeX/latex2rtf output.)
 
-@html(Some <b>test</b> text, visible only in HTML output.)
+   @html(Some <b>test</b> text, visible only in HTML output.)
 *)
 ----
 

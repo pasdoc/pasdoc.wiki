@@ -1,4 +1,4 @@
-You can specify a text file which link:PasDoc[PasDoc] should use as
+You can specify a text file which link:PasDoc[Home] should use as
 header or footer for all pages.
 
 Use --header or -H on the link:CommandLine[CommandLine] to specify a
@@ -11,7 +11,7 @@ pasdoc --header myheader.html --footer myfooter.html
 ----
 
 You can specify this directive multiple times, but
-link:PasDoc[PasDoc] will only use the last one:
+link:PasDoc[Home] will only use the last one:
 
 ----
 pasdoc --header firstheader.html --header secondheader.html

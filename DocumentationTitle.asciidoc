@@ -1,5 +1,5 @@
 You can specify the title for the documentation using the --title or -T
-directive on the link:PasDoc[PasDoc]
+directive on the link:PasDoc[Home]
 link:CommandLine[CommandLine].
 
 Example:

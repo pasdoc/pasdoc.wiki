@@ -12,18 +12,7 @@ var
   MyVariable: Integer;
 ----
 
-Which will result in the following HTML output:
-
-''''
-
-This variable can have one of the following values:
-
-* SOME_CONSTANT
-* SOME_OTHER_CONSTANT
-
-'''''
-
-# [[notes]] Notes
+Notes:
 
 * This tag does not recursively expand its parameter (see link:TagsParameters[TagsParameters]), so @-tags are _not_ expanded inside the parameters of this tag, paragraphs are _not_ inserted, and you can simply write the @ char to get it in the output (no need to double it, like @@). Special html characters (like < or >) are _not_ escaped for HTML output. You have to write &lt; to get the < character in HTML output.
 +

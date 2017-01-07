@@ -1,7 +1,7 @@
 HTML Help (extension .chm for "compiled html") is the help format for
 recent versions of Windows.
 
-link:PasDoc[PasDoc] can generate the files that are needed in
+link:PasDoc[Home] can generate the files that are needed in
 addition to the HTML output to use the Microsoft HTML Workshop (free
 download) for creating HTML Help.
 

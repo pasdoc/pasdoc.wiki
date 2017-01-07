@@ -1,4 +1,4 @@
-link:PasDoc[PasDoc] uses the link:SupportedTags[tag] @code to mark
+link:PasDoc[Home] uses the link:SupportedTags[tag] @code to mark
 example code which is preformatted and should not be changed in the
 output.
 

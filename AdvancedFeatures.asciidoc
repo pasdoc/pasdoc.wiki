@@ -23,6 +23,6 @@ link:CommandLine[CommandLine] option allows you to avoid writing
 * link:SpellChecking[Spell checking]. *
 link:CacheOption[Caching for faster generation of documentation].
 
-If you want to compare link:PasDoc[PasDoc] to FpDoc (another
+If you want to compare link:PasDoc[Home] to FpDoc (another
 open-source Pascal documentation tool), see
 link:PasDocFpDocComparison[PasDocFpDocComparison] .

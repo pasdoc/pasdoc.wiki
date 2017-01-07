@@ -1,4 +1,4 @@
-How to compile link:PasDoc[PasDoc]?
+How to compile link:PasDoc[Home]?
 
 [[fpc]] FPC ---
 
