@@ -2,29 +2,17 @@ Release making process:
 
 # [[write-changelog-entry]] Write ChangeLog entry
 
-Make sure you have nice entry in
-http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] file
-in pasdoc sources.
+Make sure you have nice entry in http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] file in pasdoc sources.
 
-After 0.9.0 release Michalis tries to write the ChangeLog entry _while_
-developing PasDoc (each time someone does something significant, it's
-immediately added to the ChangeLog). So at this point, mainly __review
-and finalize (write new verion number and release date) ChangeLog
-link:________________________________________________________________________________________________________________________________________________________________________________________________________________[entry].
+We try to write the ChangeLog entry _while_ developing PasDoc (each time someone does something significant, it's immediately added to the ChangeLog). So at this point, mainly __review and finalize (write new verion number and release date) ChangeLog entry.
 
 # [[compile-and-test-all-releases]] Compile and test all releases
 
 Make sure you have the latest stable FPC and Lazarus versions.
 
-Use make clean build-fpc-default or make clean build-fpc-<os/arch> to
-compile a release version of pasdoc. Or you can just call
-make dist-<os/arch>, this will make clean and build-fpc-<os/arch> as the
-first steps. (Note that it's important to call clean before
-build-fpc-<os/arch>, otherwise you risk that some units were left as
-compiled with debug options).
+Use make clean build-fpc-default or make clean build-fpc-<os/arch> to compile a release version of pasdoc. Or you can just call make dist-<os/arch>, this will make clean and build-fpc-<os/arch> as the first steps. (Note that it's important to call clean before build-fpc-<os/arch>, otherwise you risk that some units were left as compiled with debug options).
 
-All automatic tests should pass, under all targets. The full commands to
-execute all tests go like this:
+All automatic tests should pass, under all targets. The full commands to execute all tests go like this:
 
 ----
 cd pasdoc/tests/
@@ -60,17 +48,9 @@ cd scripts/
 
 Remove from the documentation text
 
-_Note that this feature is not available in latest released pasdoc
-version, x.y.z. You must download and compile pasdoc yourself or use_
-link:DevelopmentSnapshots[DevelopmentSnapshots] _to use this
-feature._
-__________________________________________________________________________________________________________________________________________________________________________________________________________________
+_Note that this feature is not available in latest released pasdoc version, x.y.z. You must download and compile pasdoc yourself or use link:DevelopmentSnapshots[DevelopmentSnapshots] to use this feature._
 
-(where _x.y.z_ is version number of previous release) placed at the
-beginning of some pages. This is easily done by doing a full-text search
-in the wiki for the phrase __Note that this feature is not available in
-latest released pasdoc version__.
-(For GitHub wiki, you can clone it and then just grep locally.)
+(where _x.y.z_ is version number of previous release) placed at the beginning of some pages. This is easily done by doing a full-text search in the wiki for the phrase __Note that this feature is not available in latest released pasdoc version__. (For GitHub wiki, you can clone it and then just grep locally.)
 
 # [[change-version-number-and-svn-tagging]] Change version number and SVN tagging
 

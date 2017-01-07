@@ -1,7 +1,7 @@
 You can try the current development version of link:Home[PasDoc] by
 downloading snapshot from here:
 
-# [[httpmichalis.ii.uni.wroc.plpasdoc-snapshots]] http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
+http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
 
 These snapshots look like regular link:Home[PasDoc] releases, but
 are actually compiled (every night) from current SVN code.
@@ -12,4 +12,5 @@ are just snapshots. When reporting bugs for them, please mention that
 you used the snapshots, and mention their date (or SVN revision).
 
 Remember that you can always download and compile current pasdoc sources
-yourself. See https://sourceforge.net/svn/?group_id=4213[SourceForge SVN instructions] and link:CompilingPasDoc[CompilingPasDoc].
+yourself. See the GIT and SVN instructions link:Home[on the main page] and
+see link:CompilingPasDoc[CompilingPasDoc].

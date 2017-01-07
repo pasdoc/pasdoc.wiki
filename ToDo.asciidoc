@@ -25,11 +25,14 @@ They are parsed correctly since 2006-11-25. But for now they are added by parser
 * Wiki formatting for source code comments
 +
 Some comments about wiki syntax are on link:MichalisKamburelis[MichalisKamburelis]
-* New parser?
+* Use a new, external parser? Various choices available.
 +
-Old idea: Martin Waldenburg's excellent Lexer.
+Whatever we choose, we need first to make sure it compiles with both FPC and Delphi, and that it parses really all the source code we can currently handle (see our testcase in tests/). The huge advantage of the currrent parser is that it really works, for a variety of the code existing in the wild.
 +
-New idea: using fcl-passrc. We need first to improve fcl-passrc to really parse all difficult cases (see our testcases, see Michalis fcl-passrc test program on FPC wiki). Also, fcl-passrc must be compileable by Delphi, since pasdoc is compileable by Delphi.
+** JEDI CodeFormat has a very good parser implementation for Delphi.
+** Parser using Martin Waldenburg's excellent Lexer.
+** fcl-passrc from FPC. (See Michalis fcl-passrc test program on FPC wiki).
+
 * Plugins for tags instead of hard-coding them.
 +
 This is not so far away to implement now, that we have TagManager.
