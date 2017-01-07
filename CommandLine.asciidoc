@@ -70,7 +70,7 @@ link:CommentMarker[--staronly]::
 Parse only `{**`, `(***` and `//**` style comments
 
 link:CommentMarker[--marker]::
-Parse only `{<marker>`, `(*<marker>` and `//<marker>` comments. Overrides the staronly option, which is a shortcut for `--marker=**`.
+Parse only `{<marker>`, `(\*<marker>` and `//<marker>` comments. Overrides the staronly option, which is a shortcut for `--marker=**`.
 
 link:CommentMarker[--marker-optional]::
 Do not require the markers given in `--marker` but remove them from the comment if they exist.
