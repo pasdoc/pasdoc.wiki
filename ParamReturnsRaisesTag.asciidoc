@@ -7,19 +7,25 @@ describing functions: @param, @returns and @raises.
 
 Examples:
 
-.... \{ This does something with name and value. @param(Name is a string
-with the item's name) @param(Value is a string with the item's value)
-@returns(@true on success, @false otherwise) @raises(EUnknownItem if the
-name can not be found) } function DoSomething(const Name: string; const
-Value: string): boolean; ....
+[source,pascal]
+----
+{ Do something with name and value.
+  @param(Name is a string with the item's name)
+  @param(Value is a string with the item's value)
+  @returns(@true on success, @false otherwise)
+  @raises(EUnknownItem if the name can not be found) }
+function DoSomething(const Name: string; const Value: string): boolean;
+----
 
 link:PasDoc[PasDoc] (currently!) does not check whether the parameter
 names in the description match those of the function. This can be a
 feature if your coding guidelines require some special syntax for
 parameters like this
 
-.... function DoSomething(const _Name: string; const _Value: string):
-boolean; ....
+[source,pascal]
+----
+function DoSomething(const _Name: string; const _Value: string): boolean;
+----
 
 But you don't want to see those underscores in the description.
 

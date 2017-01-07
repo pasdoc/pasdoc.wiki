@@ -14,14 +14,28 @@ closing parenthesis (just like parameters for any other tag).
 
 Example:
 
-.... \{ Some example use of TForm.OnCreate :
+[source,pascal]
+----
+{ Some example use of TForm.OnCreate :
 
-@longCode(# procedure TForm1.FormCreate(Sender: TObject); var i:
-integer; begin // Note that your comments are formatted. \{$H+} // You
-can even include compiler directives. // reserved words are formatted in
-bold. for i := 1 to 10 do begin It is OK to include pseudo-code like
-this line. // It will be formatted as if it were meaningful pascal code.
-end; end; #) } ....
+  @longCode(#
+  procedure TForm1.FormCreate(Sender: TObject);
+  var
+    I: Integer;
+  begin
+    // Note that your comments are styled.
+    {$H+}
+    // You can even include compiler directives.
+    // reserved words are formatted in bold.
+    for I := 1 to 10 do
+    begin
+      It is OK to include pseudo-code like this line.
+      // It will be formatted as if it were meaningful pascal code.
+    end;
+  end;
+  #)
+}
+----
 
 Note that this tag does not expand its parameter (see
 link:TagsParameters[TagsParameters]), which means that @-tags are

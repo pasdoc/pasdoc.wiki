@@ -64,39 +64,30 @@ link:DevelopmentSnapshots[DevelopmentSnapshots].
 PasDoc source code:
 
 * PasDoc is licensed under the
-http://www.gnu.org/copyleft/gpl.html[GNU General Public License]. *
-You can get the latest PasDoc sources
+http://www.gnu.org/copyleft/gpl.html[GNU General Public License].
+* You can get the latest PasDoc sources
 https://github.com/michaliskambi/pasdoc[from our project on GitHub].
-In short, just call +
-____________________________________________________________________________________________________________________________________________________________________________________
-.... git clone https://github.com/michaliskambi/pasdoc.git ....
-
+In short, just call
++
+----
+git clone https://github.com/michaliskambi/pasdoc.git
+----
++
 Alternatively, you can get the same code from the SVN. You can use
 GitHub repository as an SVN URL, or you can use SourceForge SVN
 (automatically synchronized). In short, just call
++
+----
+svn co http://svn.code.sf.net/p/pasdoc/code/trunk
+----
+* See link:CompilingPasDoc[CompilingPasDoc] for instructions how to compile PasDoc.
+* See link:ReleaseMaking[ReleaseMaking] to know how we test and package PasDoc for final releases.
 
-.... svn co http://svn.code.sf.net/p/pasdoc/code/trunk ....
-____________________________________________________________________________________________________________________________________________________________________________________
-* See link:CompilingPasDoc[CompilingPasDoc] for instructions how to
-compile PasDoc.
-* See link:ReleaseMaking[ReleaseMaking] to know how
-we test and package PasDoc for final releases.
-
-While developing PasDoc we also developed some
-link:OtherTools[OtherTools] that you may find useful.
+While developing PasDoc we also developed some link:OtherTools[OtherTools] that you may find useful.
 
 About these web pages:
 
-* We are using https://moinmo.in/[MoinMoin wiki] to easily update
-these pages. You are welcome to contribute to the documentation!
-* All
-text within this wiki is licensed on terms of
-http://www.gnu.org/copyleft/gpl.html[GNU General Public License] (just
-like PasDoc sources).
-* A
-http://pasdoc.sipsolutions.net/snapshot.tar.bz2[snapshot] of this
-wiki (including all page history) is generated nightly at 3:10 UTC.
-
-All project services are provided by http://sf.net/[SourceForge].
+* We are using wiki to easily update these pages. You are welcome to contribute to the documentation!
+* All text within this wiki is licensed on terms of http://www.gnu.org/copyleft/gpl.html[GNU General Public License] (just like PasDoc sources).
 
 See also http://sourceforge.net/projects/pasdoc[PasDoc project page on SourceForge].

@@ -1,6 +1,8 @@
 link:PasDoc[PasDoc] is called like
 
-.... pasdoc <options> <parameters> ....
+----
+pasdoc <options> <parameters>
+----
 
 where <parameters> are the files to process and <options> is a
 combination of directives from the following list.

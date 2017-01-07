@@ -7,7 +7,9 @@ link:CommandLine[CommandLine]. The default language is English.
 
 Example:
 
-.... pasdoc --language=de ....
+----
+pasdoc --language=de
+----
 
 This will write documentation in German.
 
