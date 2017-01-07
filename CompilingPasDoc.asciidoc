@@ -1,6 +1,6 @@
 How to compile link:Home[PasDoc]?
 
-[[fpc]] FPC
+# [[fpc]] FPC
 
 The preferred http://www.freepascal.org/[FreePascal] version should always be the latest stable FPC release. Any FPC >= 2.6.0 is supported, although compilation with older versions is less extensively tested. Using the latest stable FPC is always the best option.
 
