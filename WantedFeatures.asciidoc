@@ -723,8 +723,8 @@ comments should be in the docs, so I would prefer to be able to exclude
 the comments that won't be instead of use markers to mark every comment
 that should be -//*< on the end of every line can get excessive. +
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-**Rejected**: Similar idea was discussed recently on pasdoc-main
-link:MailingList[MailingList], see this thread:
+**Rejected**: Similar idea was discussed on
+http://lists.sourceforge.net/lists/listinfo/pasdoc-main[our mailing list], see this thread:
 http://sourceforge.net/mailarchive/forum.php?thread_id=9166433&forum_id=4647
 and, in particular, my answer
 http://sourceforge.net/mailarchive/message.php?msg_id=14107333. In

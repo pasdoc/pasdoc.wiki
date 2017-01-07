@@ -34,5 +34,5 @@ Adding new tags to pasdoc code is trivial now, basically you just do
 TagManager.AddHandler('...', {$IFDEF FPC%7D@%7B$ENDIF} TagHandlerProc, [...], [...]);
 ----
 +
-and implement TagHandlerProc. So it seems that allowing user to specify via command-line some so/dll/dylib with a hook like RegisterTagHandlers that is called from TDocGenerator.ExpandDescription is not a big deal. If anyone has a usable idea for using such plugin-system, please speak up on link:MailingList[MailingList], and we can see into this --link:MichalisKamburelis[MichalisKamburelis].
+and implement TagHandlerProc. So it seems that allowing user to specify via command-line some so/dll/dylib with a hook like RegisterTagHandlers that is called from TDocGenerator.ExpandDescription is not a big deal. If anyone has a usable idea for using such plugin-system, please speak up on http://lists.sourceforge.net/lists/listinfo/pasdoc-main[mailing list], and we can see into this --link:MichalisKamburelis[MichalisKamburelis].
 * parse units in dependency order, ie. when a unit is encountered that uses another unit, then try parsing that other unit first. If it cannot be found, then write a warning. Allow giving a list of units that should not be warned about, and ship a default RTL list.

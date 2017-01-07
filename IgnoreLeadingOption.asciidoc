@@ -36,5 +36,5 @@ As --ignore-leading is a string-option you can even assign a string to
 it instead of a single character, e.g. --ignore-leading=*!. But this is
 not supported (meaning: the ability to pass more than 1 character to
 --ignore-leading may be removed at some point; you're welcome to send
-reports to our link:MailingList[MailingList] if you find a good
+reports to our http://lists.sourceforge.net/lists/listinfo/pasdoc-main[mailing list] if you find a good
 justification for this feature to be "stable").
