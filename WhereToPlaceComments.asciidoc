@@ -128,9 +128,7 @@ policy seem desirable. (To be discussed...)
 
 See also: link:ReadDescriptionFromFile[External descriptions]
 
-[[common-case-when-comments-are-not-meaningful-to-pasdoc]] Common case
-when comments are not meaningful to PasDoc
-------------------------------------------------------
+# [[common-case-when-comments-are-not-meaningful-to-pasdoc]] Common case when comments are not meaningful to PasDoc
 
 As long as we consider only multi-line comments (\{}-style or
 (____)-style), remember that link:PasDoc[PasDoc] takes into account

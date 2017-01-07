@@ -25,8 +25,7 @@ class / record etc., then within the current unit, then within the units
 in the uses clause. Only if that fails pasdoc will search globally in
 all known units.
 
-[[explicit-display-name-of-a-link]] Explicit display name of a link
--------------------------------
+# [[explicit-display-name-of-a-link]] Explicit display name of a link
 
 You can also specify an explicit display name for this link, simply by
 putting a space after your link target and then typing the link display

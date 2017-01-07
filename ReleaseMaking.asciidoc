@@ -117,9 +117,7 @@ sourceforge.
 Source archive is made by make dist-src. It works by checking out from
 pasdoc SVN by X.Y.Z tag.
 
-[[release-files-using-sourceforge-file-release-system]] Release files
-using sourceforge file release system
----------------------------------------------------
+# [[release-files-using-sourceforge-file-release-system]] Release files using sourceforge file release system
 
 Notes:
 
@@ -135,7 +133,7 @@ default, as 64-bit is more popular now.
 * Download the uploaded files
 and check md5sums, to be absolutely sure they are Ok.
 
-[[final-things-to-do]] Final things to do ------------------
+# [[final-things-to-do]] Final things to do
 
 * In our https://sourceforge.net/p/pasdoc/bugs/[bugs tracker], add a
 group _x.y.z_

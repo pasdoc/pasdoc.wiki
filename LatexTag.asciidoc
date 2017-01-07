@@ -14,9 +14,7 @@ formats, otherwise it will be discarded. E.g.
 *)
 ----
 
-[[example-how-to-include-graphics-in-latex-output]] Example how to
-include graphics in LaTeX output
------------------------------------------------
+# [[example-how-to-include-graphics-in-latex-output]] Example how to include graphics in LaTeX output
 
 The @latex tag together with the --latex-head
 link:CommandLine[CommandLine] option can be used to include graphics

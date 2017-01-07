@@ -1,6 +1,6 @@
 link:PasDoc[PasDoc] supports many output languages.
 
-[[selecting-language]] Selecting language ------------------
+# [[selecting-language]] Selecting language
 
 Select the language you want using the --language directive on the
 link:CommandLine[CommandLine]. The default language is English.
@@ -11,7 +11,7 @@ Example:
 
 This will write documentation in German.
 
-[[supported-languages]] Supported languages -------------------
+# [[supported-languages]] Supported languages
 
 The following languages are supported:
 
@@ -24,7 +24,7 @@ The following languages are supported:
 
 [Table not converted]
 
-[[notes-about-encoding]] Notes about encoding --------------------
+# [[notes-about-encoding]] Notes about encoding
 
 Some languages have several possible encodings. Although the translated
 strings should be the same, but it is important that you choose the same

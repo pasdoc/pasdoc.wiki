@@ -2,7 +2,7 @@ You can use the link:CommandLine[CommandLine] options
 --introduction=FILE-NAME and --conclusion=FILE-NAME to add additional
 special pages to your documentation.
 
-[[simple-example]] Simple example --------------
+# [[simple-example]] Simple example
 
 Create a file named introduction.txt with contents like
 
@@ -20,8 +20,7 @@ navigation frame you will have a link "Intro" to this page. In LaTeX
 output the introduction will be added as the first chapter of the
 documentation (conclusion will be added as the last chapter).
 
-[[format-of-introductionconclusion-files]] Format of
-introduction/conclusion files ---------------------------------------
+# [[format-of-introductionconclusion-files]] Format of introduction/conclusion files
 
 The text inside the introduction/conclusion files is treated very much
 like normal pasdoc descriptions. This means that all rules explained in
@@ -38,7 +37,7 @@ filename (without extension) as the link target, e.g.
 
 .... @link(introduction) ....
 
-[[special-tags]] Special tags ------------
+# [[special-tags]] Special tags
 
 Some special @-tags are allowed only in introduction/conclusion files:
 
@@ -68,7 +67,7 @@ you can link to them with a LinkTag_. *
 link:TableOfContentsTag[@tableOfContents]: inserts table of contents
 into introduction or conclusion
 
-[[more-examples]] More examples -------------
+# [[more-examples]] More examples
 
 * See the
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_introduction_conclusion.pas[test unit of this feature] and the

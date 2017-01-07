@@ -4,8 +4,7 @@ for generating simple unit uses and class inheritance graphs.
 There are four link:CommandLine[CommandLine] options that can be
 used:
 
-[[options-to-create-graph-files]] Options to create graph files
------------------------------
+# [[options-to-create-graph-files]] Options to create graph files
 
 --graphviz-uses and --graphviz-classes will generate GVUses.dot and
 GVClasses.dot files that can be used as input for the dot program from
@@ -26,8 +25,7 @@ resulting in a much more convenient format:
 
 .... dot -Grankdir=LR -T png GVUses.dot > GVUses.png ....
 
-[[options-to-link-to-graphs-in-documentation]] Options to link to graphs
-in documentation ------------------------------------------
+# [[options-to-link-to-graphs-in-documentation]] Options to link to graphs in documentation
 
 --link-gv-uses and --link-gv-classes will add a link to the overview
 frame pointing to the pictures generated with dot. You must pass the

@@ -1,9 +1,7 @@
 You can try the current development version of link:PasDoc[PasDoc] by
 downloading snapshot from here:
 
-[[httpmichalis.ii.uni.wroc.plpasdoc-snapshots]]
-http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
-------------------------------------------------
+# [[httpmichalis.ii.uni.wroc.plpasdoc-snapshots]] http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
 
 These snapshots look like regular link:PasDoc[PasDoc] releases, but
 are actually compiled (every night) from current SVN code.

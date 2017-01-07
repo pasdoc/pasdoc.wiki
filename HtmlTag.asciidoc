@@ -1,7 +1,7 @@
 Parameters of the @html link:SupportedTags[tag] are passed verbatim
 to the HTML output format.
 
-[[simple-example]] Simple example --------------
+# [[simple-example]] Simple example --------------
 
 .... var \{ This variable can have one of the following values: @html(
 <ul> <li>SOME_CONSTANT</li> <li>SOME_OTHER_CONSTANT</li> </ul>) }
@@ -9,18 +9,16 @@ MyVariable: Integer; ....
 
 Which will result in the following HTML output:
 
-'''''
+''''
 
-[[this-variable-can-have-one-of-the-following-values]]
 This variable can have one of the following values:
----------------------------------------------------
 
 * SOME_CONSTANT
 * SOME_OTHER_CONSTANT
 
 '''''
 
-[[notes]] Notes -----
+# [[notes]] Notes
 
 * This tag does not recursively expand its parameter (see
 link:TagsParameters[TagsParameters]), so @-tags are _not_ expanded

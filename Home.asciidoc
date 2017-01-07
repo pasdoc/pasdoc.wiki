@@ -26,12 +26,12 @@ some programs that use PasDoc's code.
 You may also be interested in the list of
 link:AdvancedFeatures[AdvancedFeatures] of PasDoc.
 
-[[download]] Download --------
+# [[download]] Download
 
 Download stable PasDoc releases at
 https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
 
-[[send-feedback]] Send feedback -------------
+# [[send-feedback]] Send feedback
 
 If you are missing anything, add it to the
 link:WantedFeatures[WantedFeatures] list, alternatively see the
@@ -51,7 +51,7 @@ http://sourceforge.net/mailarchive/forum.php?forum_name=pasdoc-main[list archive
 
 You can also watch our https://sourceforge.net/p/pasdoc/news/[news page].
 
-[[development]] Development -----------
+# [[development]] Development
 
 See the
 http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] for

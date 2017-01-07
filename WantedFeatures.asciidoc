@@ -304,7 +304,7 @@ if this include directive also could build the name of the file to
 include by some kind of rule to the name of the class (include
 link:ModelMaker[ModelMaker] exported diagrams). +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-For me, this splits to a couple of sensible requests:
+link:MichalisKamburelis[MichalisKamburelis]: For me, this splits to a couple of sensible requests:
 
 __* _Done_ I think that for including images, we should create new
 pasdoc tag, like @image(filename).__* _Done_ For including text at the
@@ -317,10 +317,6 @@ link:IntroductionAndConclusion[IntroductionAndConclusion] content).
 ** Then we can allow user to use @classname, @name and similar tags as
 part of filename. E.g. @include(@classname.txt) before a class TStream
 would be equivalent to @include(TStream.txt).
-
-[[link..michaliskamburelismichaliskamburelis]]
-– link:MichalisKamburelis[MichalisKamburelis]
-------------------------------------------------
 
 * Block "exclude tag" which allow exclude block of variables, constants,
 procedures from documentation. In some case is hard to write @exclude

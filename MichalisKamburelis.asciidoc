@@ -17,10 +17,7 @@ When adding new end-user visible feature, remember to always
 
 '''''
 
-[[should-documentation-be-placed-inside-units-interface-or-in-separate-files]]
-Should documentation be placed inside units interface, or in separate
-files ?
------------------------------------------------------------------------------
+# [[should-documentation-be-placed-inside-units-interface-or-in-separate-files]] Should documentation be placed inside units interface, or in separate files ?
 
 Stating it differently, which way is better:
 
@@ -459,10 +456,7 @@ syntax for some things, e.g. for lists.
 
 '''''
 
-[[how-did-i-convert-pages-from-old-pasdoc-wiki-using-phpwiki-to-this-wiki-using-moinmoin]]
-How did I convert pages from old pasdoc wiki (using phpwiki) to this
-wiki (using moinmoin) ?
---------------------------------------------------------------------------------------------
+# [[how-did-i-convert-pages-from-old-pasdoc-wiki-using-phpwiki-to-this-wiki-using-moinmoin]] How did I convert pages from old pasdoc wiki (using phpwiki) to this wiki (using moinmoin) ?
 
 I use my EmacsLisp functions to automatically convert with regexps as
 much as I can. These functions are far from perfect, but usually they

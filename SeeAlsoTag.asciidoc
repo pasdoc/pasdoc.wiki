@@ -14,14 +14,14 @@ by @seealso tags. Abstract descriptions (the one created e.g. by
 link:AbstractTag[@abstract tag]) of each related item will also be
 shown.
 
-[[simple-example]] Simple example --------------
+# [[simple-example]] Simple example
 
 .... \{ @abstract(Converts an integer to a string.) @seealso(StrToInt)
 @seealso(Format) } function IntToStr(const Value: Int64): string; \{
 @abstract(Converts a string to an integer.) @seealso(IntToStr) }
 function StrToInt(const Value: string): Int64; ....
 
-[[more-advanced-example]] More advanced example ---------------------
+# [[more-advanced-example]] More advanced example
 
 See
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_see_also.pas[test unit of this feature] and
