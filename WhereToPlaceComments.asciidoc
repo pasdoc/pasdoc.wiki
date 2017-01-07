@@ -228,8 +228,8 @@ See also: link:ReadDescriptionFromFile[External descriptions]
 
 # [[common-case-when-comments-are-not-meaningful-to-pasdoc]] Common case when comments are not meaningful to PasDoc
 
-As long as we consider only multi-line comments (\{}-style or
-(____)-style), remember that link:Home[PasDoc] takes into account
+As long as we consider only multi-line comments (`{ ... }` or
+`(* ... *)`), remember that link:Home[PasDoc] takes into account
 only the__last__ comment before given item. For example, in the code
 below, comment _Ignored comment_ is ignored by link:Home[PasDoc].
 Description consists only of _Description of Foo_ comment.
