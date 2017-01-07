@@ -56,9 +56,8 @@ individual documentation and it would be helpful if one comment caused
 them to be grouped together in the HTML output. Just a thought.
 +
 link:MichalisKamburelis[MichalisKamburelis]: I fully agree and I plan to do this by @groupBegin, @groupEnd tags. See
-here:
-http://pasdoc.sipsolutions.net/MichalisKamburelis#head-37b668d7adfade5942c8c734e62a83100e67327f
-. I don't think that we can do it without any @-tags (like your
+the preliminary ideas on my homepage: link:MichalisKamburelis[MichalisKamburelis] .
+I don't think that we can do it without any @-tags (like your
 example), because this would tend to group too many things.
 +
 I [link:DoDi[DoDi]] agree2, and suggest a more flexible system for
@@ -69,7 +68,7 @@ Every "container" (unit, CIO, enum) should have one complete list of all
 members (for link resolution), and any number of sub-lists, which can be
 built by the parser, "linker", or by the generators, based on tags or
 kind of scripts.
-
++
 I think that an empty line can be assumed as the end of grouped of
 identifiers to avoid implementing a any new tag. This is a common way of
 groupping related/overrided identifiers. Also if a comment precedes a
@@ -160,7 +159,7 @@ must exist for this)
 * Generating Labels and URL in Graphviz files to link images classes
 files in HTML (or HTML Help).
 http://home.so-net.net.tw/oodtsen/wingraphviz/index.htm[Look How to do in Clinet-side image map]. With this feature, it's possible to navigate
-in units/classes doc from graph! –GarfieldFr_ +
+in units/classes doc from graph! –link:GarfieldFr[GarfieldFr]
 +
 I started doing this, now in GVClasses.dot and GVUses.dot graph nodes
 have proper href= attribute. So we can process them with
@@ -192,6 +191,7 @@ include by some kind of rule to the name of the class (include
 link:ModelMaker[ModelMaker] exported diagrams).
 +
 link:MichalisKamburelis[MichalisKamburelis]: For me, this splits to a couple of sensible requests:
++
 ** _Done_ I think that for including images, we should create new
 pasdoc tag, like @image(filename).
 ** _Done_ For including text at the
@@ -241,7 +241,7 @@ link:MichalisKamburelis[MichalisKamburelis]
 a //< line followed by multiple // lines.
 +
 +
-//< followed by // lines cannot be glued together – lines // are
+The //< followed by // lines cannot be glued together – lines // are
 supposed to be attached to the next item. So
 +
 [source,pascal]

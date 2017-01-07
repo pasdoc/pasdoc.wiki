@@ -7,23 +7,25 @@ write some general information about the project, including how to get
 it working, what is required to compile it, etc. of course, format tags
 would be nice. +
 This would also close
-http://sourceforge.net/tracker/index.php?func=detail&aid=964800&group_id=4213&atid=354213[RFE 964800]. This is implemented now, see
+http://sourceforge.net/tracker/index.php?func=detail&aid=964800&group_id=4213&atid=354213[RFE 964800].
++
+**Done**: This is implemented now, see
 link:IntroductionAndConclusion[IntroductionAndConclusion]. RFE 964800
 closed.
 
 * Wanted *@see(Name) tag*, which generate "See also" section and link to
 Name. +
-Implemented as link:SeeAlsoTag[@seealso tag] –
+**Done**: Implemented as link:SeeAlsoTag[@seealso tag] –
 link:MichalisKamburelis[MichalisKamburelis]
 
 * "preformatted comments" command-line switch +
 +
---While HTML conventions are good if one wants to place a long continuos
+While HTML conventions are good if one wants to place a long continuos
 text in a comment, but it's not so good when it is needed to retain
 original formatting (where each linebreak is treated like it is). Blank
 lines in such cases are consuming too much space sometimes.
 +
---**Probably already done**: It seems that what you need is already
+**Probably already done**: It seems that what you need is already
 implemented: see link:PreformattedTag[PreformattedTag]. Also see
 link:LongcodeTag[LongcodeTag] (specifically for Pascal code). You can
 also always use link:BrTag[@br tag in pasdoc] to force line
@@ -42,25 +44,26 @@ No answer from submitter within a month, so I'm moving this to **Done**.
 Usefull if you want your doc in source code look better.
 link:WantedFeaturesDeleteFirstChar[Look Here for more description]
 +
-Done by
-link:IgnoreLeadingOption[IgnoreLeadingOption].
+**Done**: link:IgnoreLeadingOption[IgnoreLeadingOption].
 
 * It would be very nice if you have the option to get method description
 from the Implementation part as most of the times Interface part has
 only a link:OneLiner[OneLiner] description and the real Description
-is on the header of the implementation of the method. +
+is on the header of the implementation of the method.
++
+**Duplicate**:
 I would argue with "most of the times" statement... It heavily depends
 on one coding style, and many programmers, including myself, tend to put
 comments in the interface section. Anyway, I don't say that this
 shouldn't be implemented. It's already requested on page
 link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation],
-so I'm moving this request to _Duplicate requests_ section. –
+so I'm moving this request to *Duplicate requests* section. –
 link:MichalisKamburelis[MichalisKamburelis]
 
 * include a Delphi project file (__.dpr) to the files to parse (useful
 for instance for library interfaces)
 +
-This is also mentioned at
+**Duplicate**: This is also mentioned at
 link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation].
 I'm moving this to _Duplicate requests_ section. –
 link:MichalisKamburelis[MichalisKamburelis]
@@ -103,7 +106,7 @@ can better do it by distinguishing comments taking the whole line (let's
 say, before declaration) and the ones that are placed after some code
 (let's say, after declaration).
 +
---**Duplicate**. This was already requested by
+**Duplicate**. This was already requested by
 http://sourceforge.net/tracker/index.php?func=detail&aid=803026&group_id=4213&atid=354213[RFE 803026]. There the submitter suggested using "<" as the special
 character (i.e. your example would be like
 +
@@ -254,7 +257,7 @@ No answer from submitter within a month, so I'm moving this to
 **Rejected**. – link:MichalisKamburelis[MichalisKamburelis]
 
 * The ability to exclude comments from the pasdoc parsing, for example
-//! comment or \{! comment}. Currently a \{} on a blank line is needed
+//! comment or {! comment}. Currently a { } on a blank line is needed
 to be inserted anywhere comments are not relevent to the documentation,
 otherwise they bind with whatever code is below them. I feel most
 comments should be in the docs, so I would prefer to be able to exclude
@@ -266,7 +269,7 @@ http://lists.sourceforge.net/lists/listinfo/pasdoc-main[our mailing list], see t
 http://sourceforge.net/mailarchive/forum.php?thread_id=9166433&forum_id=4647
 and, in particular, my answer
 http://sourceforge.net/mailarchive/message.php?msg_id=14107333. In
-short, inserting \{ } before an item that should stay undocumented is
+short, inserting { } before an item that should stay undocumented is
 better and not more troublesome than some "exclude marker" like ! in
 your examples above. – link:MichalisKamburelis[MichalisKamburelis]
 
