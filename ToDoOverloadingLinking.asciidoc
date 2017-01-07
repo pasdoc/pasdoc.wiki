@@ -11,7 +11,7 @@ Note that this requires first to have more intelligent parser, that understands 
 RichardBWinston submitted a patch below. It solves the first part of the problem in a simpler manner (without messing with the parser). I noone will manage to make the full fix, we can apply Richard's patch with small modifications to fix some issues (see "Patch for linking to overloaded methods in link:Home[PasDoc]" thread on pasdoc-main around 2006-09-23).
 
 [source,patch]
-~~~~
+----
 Index: PasDoc_Gen.pas
 ===================================================================
 RCS file: /cvsroot/pasdoc/pasdoc/source/component/PasDoc_Gen.pas,v
@@ -218,4 +218,4 @@ diff -u -w -b -r1.124 PasDoc_Items.pas
      
      { Contains '' or string with date of last modification.
        This string is already in the form suitable for final output
-~~~~
+----
