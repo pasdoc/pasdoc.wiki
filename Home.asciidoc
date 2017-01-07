@@ -1,10 +1,19 @@
-# [[overview]] Overview
+PasDoc is a documentation tool for the Object Pascal
+(as implemented by http://www.freepascal.org/[FreePascal] and
+http://www.embarcadero.com/products/delphi[Delphi]) code.
+Documentation is generated from comments found in the source code
+and from external files.
 
-PasDoc is a documentation tool for ObjectPascal
-(http://www.freepascal.org/[FreePascal] and
-http://www.embarcadero.com/products/delphi[Delphi]) source code.
-Documentation is generated from comments found in source code. See
-link:WhereToPlaceComments[WhereToPlaceComments],
+# Download
+
+Download stable PasDoc releases at
+https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
+
+You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
+
+# Documentation
+
+See link:WhereToPlaceComments[WhereToPlaceComments],
 link:WritingDocumentation[WritingDocumentation] and
 link:SupportedTags[SupportedTags] for information on how to document
 your source code.
@@ -26,14 +35,7 @@ some programs that use PasDoc's code.
 You may also be interested in the list of
 link:AdvancedFeatures[AdvancedFeatures] of PasDoc.
 
-# [[download]] Download
-
-Download stable PasDoc releases at
-https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
-
-You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
-
-# [[send-feedback]] Send feedback
+# Get involved
 
 http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc. All the developers are listening there:)
 
@@ -41,7 +43,7 @@ You can also use the SourceForge ticket system to report https://sourceforge.net
 
 We have also collected some older "wanted features" on the link:WantedFeatures[WantedFeatures] list. And there is a link:ToDo[ToDo] list.
 
-# [[development]] Development
+# Development
 
 See the
 http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] for
