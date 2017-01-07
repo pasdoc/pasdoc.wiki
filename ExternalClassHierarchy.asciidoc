@@ -10,7 +10,7 @@ standard ObjectPascal RTL to generate perfect class hierarchy diagrams.
 
 By default, we include in link:PasDoc[PasDoc] a knowledge of the
 basic RTL classes. So things actually work out-of-the-box in simple
-cases, and you just enjoy nice class hierarchy diagrams |:)| But in more
+cases, and you just enjoy nice class hierarchy diagrams :) But in more
 demanding cases, you may want to provide the hierarchy of external
 classes explicitly.
 

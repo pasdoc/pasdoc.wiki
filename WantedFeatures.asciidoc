@@ -17,7 +17,7 @@ link:MichalisKamburelis[MichalisKamburelis] answer: handling the
 @deprecated tag, as well as recognizing "deprecated" directive in the
 source code, are already implemented since a long time (see
 link:DeprecatedTag[DeprecatedTag]). Patches for ampersand operator
-are welcome |:)| — it should be easy by modifying only PasDoc_Tokenizer
+are welcome :) — it should be easy by modifying only PasDoc_Tokenizer
 sources.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
@@ -169,7 +169,7 @@ This depends on doing
 link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
 (at least partially, just to parse the "program" keyword + program name
 + ";" + the uses clause (with the unit names optionally followed by "in"
-+ (string) filename). It's quite easy actually |:)| –
++ (string) filename). It's quite easy actually :) –
 link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Delphi IDE-Plugin to build documentation for the current editor window
@@ -206,7 +206,7 @@ wrote a source code using such-and-such compiler defines, this
 programmer already knows about these defines... So these files would
 only be useful as a __comfortable
 link:____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________[data],
-for people too lazy to grep their own sources for $ifdef |:)| On the
+for people too lazy to grep their own sources for $ifdef :) On the
 practical side: making such files complete is almost impossible, because
 each compiler/compiler mode/OS/processor/etc. results in a different set
 of defines, and it's tiresome to document them all (and maintain such

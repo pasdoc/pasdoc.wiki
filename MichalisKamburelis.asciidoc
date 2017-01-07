@@ -171,16 +171,16 @@ you want to switch for whatever reason to fpdoc, then you can do it:
 just run pasdoc once with output format set to fpdoc and you'll get all
 your documentation converted to fpdoc. Of course, remember that the page
 you're reading right now is part of pasdoc's documentation. This means
-that people who wrote it may consider pasdoc better than fpdoc |:)| This
+that people who wrote it may consider pasdoc better than fpdoc :) This
 is something about your freedom: we are so generous that we even let you
 to easily switch from pasdoc to other documentation generator program
-|:)| Seriously: I don't think that pasdoc is ultimately better (or
+:) Seriously: I don't think that pasdoc is ultimately better (or
 worse) than fpdoc, and this output format allows you to combine some of
 pasdoc's and fpdoc's strengths.
 
 ### [[texinfo-output]] Texinfo output
 
-Just because I like it |:)|
+Just because I like it :)
 
 ## [[support-for-groups-of-items]] Support for groups of items
 

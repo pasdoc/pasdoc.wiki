@@ -37,12 +37,13 @@ MyString: ShortString); deprecated; ....
 
 Using _deprecated_ hint directive has the same meaning (for pasdoc) as
 using @deprecated tag in symbol's description (i.e. in both cases pasdoc
-will print this red warning "Warning: this symbol is deprecated."). But
-@deprecated tag is still useful, bacause
+will print this red warning "Warning: this symbol is deprecated.").
+Where possible, you should probably use the _deprecated_ hint directive,
+so that both compiler and pasdoc know abuot the deprecation.
+Both FPC and Delphi support it.
 
-\1. FPC does not parse Delphi hint directives. So FPC users (like me
-|:)| must use pasdoc's @deprecated tag instead of _deprecated_ hint
-directive. 2. Moreover, Delphi doesn't allow hint directives for
+@deprecated tag may be useful because (at least old versions of)
+Delphi doesn't allow hint directives for
 properties and non-structural types (although Kylix 3 help says that
 hint directives for any types are allowed). But pasdoc's @deprecated tag
 may be freely specified for _any_ item in your unit, including

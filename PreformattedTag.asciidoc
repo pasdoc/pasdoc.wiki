@@ -31,4 +31,4 @@ Example:
 ----
 
 Sorry, but now that link:TableTags[TableTags] are implemented, I
-can't imagine a better example for @preformatted tag |:)|
+can't imagine a better example for @preformatted tag :)
