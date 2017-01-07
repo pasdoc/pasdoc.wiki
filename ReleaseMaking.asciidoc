@@ -70,7 +70,7 @@ ________________________________________________________________________________
 beginning of some pages. This is easily done by doing a full-text search
 in the wiki for the phrase __Note that this feature is not available in
 latest released pasdoc version__.
-http://pasdoc.sipsolutions.net/?action=fullsearch&context=180&value=Note+that+this+feature+is+not+available+in+latest+released+pasdoc+version&fullsearch=Tekst[Like this].
+(For GitHub wiki, you can clone it and then just grep locally.)
 
 # [[change-version-number-and-svn-tagging]] Change version number and SVN tagging
 
