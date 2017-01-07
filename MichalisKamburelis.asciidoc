@@ -385,7 +385,7 @@ Also LaTeX-like @subsection and @subsubsection could be nice ? Or
 ----
 @section(1 Main section title)
 @section(2 Sub section title)
----
+----
 
 is used instead of
 
