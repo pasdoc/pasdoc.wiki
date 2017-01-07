@@ -48,11 +48,11 @@ Include file as a header or footer
 
 -O, --format::
 Output format:
-* html (see link:HtmlOutput[HtmlOutput])
-* htmlhelp (see link:HtmlHelp[HtmlHelp])
-* latex (see link:LatexOutput[LatexOutput])
-* latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput])
-* simplexml
+* link:HtmlOutput[html]
+* link:HtmlHelp[htmlhelp]
+* link:LatexOutput[latex]
+* link:Latex2RtfOutput[latex2rtf]
+* link:SimpleXmlOutput[simplexml]
 
 link:OutputOption[-E, --output]::
 Specify output path

@@ -26,10 +26,13 @@ link:Home[PasDoc] are listed on
 http://pasdoc.sipsolutions.net/AdvancedFeatures . They are not available
 in fpdoc as far as I know.
 * Both programs support many output formats
-including HTML and LaTeX. + link:Home[PasDoc] has an output called
+including HTML and LaTeX.
++
+link:Home[PasDoc] has an output called
 htmlhelp, while fpdoc has chm output, although I didn't compare them
-personally. link:Home[PasDoc] also has simplexml output, and
-latex2rtf output. + You can see sample output of pasdoc e.g. here
+personally. link:Home[PasDoc] also has link:SimpleXmlOutput[simplexml] output, and
+latex2rtf output.
++ You can see sample output of pasdoc e.g. here
 http://pasdoc.sipsolutions.net/PasDocAutoDoc . Sample fpdoc output is
 the FPC reference.
 * link:Home[PasDoc] has a simple cross-platform

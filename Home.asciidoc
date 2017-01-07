@@ -1,6 +1,6 @@
-PasDoc is a documentation tool for the Object Pascal
+PasDoc is a documentation tool for the Object Pascal code
 (as implemented by http://www.freepascal.org/[FreePascal] and
-http://www.embarcadero.com/products/delphi[Delphi]) code.
+http://www.embarcadero.com/products/delphi[Delphi]).
 Documentation is generated from comments found in the source code
 and from external files.
 
@@ -11,7 +11,7 @@ https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
 
 You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
 
-# Documentation
+# Usage
 
 See link:WhereToPlaceComments[WhereToPlaceComments],
 link:WritingDocumentation[WritingDocumentation] and
@@ -20,7 +20,7 @@ your source code.
 
 Available output formats are link:HtmlOutput[HTML],
 link:HtmlHelp[HtmlHelp], link:LatexOutput[LaTeX],
-link:Latex2RtfOutput[latex2rtf], link:SimpleXmlOutput[simplexml].
+link:Latex2RtfOutput[Latex2rtf], link:SimpleXmlOutput[SimpleXml].
 More output formats may be added in the future.
 
 Check out the link:CommandLine[CommandLine] to get a better feeling
