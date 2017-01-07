@@ -1,4 +1,4 @@
-[[overview]] Overview --------
+# [[overview]] Overview
 
 link:CommandLine[CommandLine] option --auto-link tells pasdoc to
 automatically turn identifiers into links inside your descriptions. In
@@ -21,7 +21,7 @@ like procedure Foo. } procedure Bar; ....
 
 Identifiers Bar and Foo will be automatically turned into links.
 
-[[noautolinkhere-tag]] @noAutoLinkHere tag -------------------
+# [[noautolinkhere-tag]] @noAutoLinkHere tag
 
 If you use auto-linking, you can prevent pasdoc from automatically
 linking to given item by placing @noAutoLinkHere tag within description
@@ -39,8 +39,7 @@ of Foo. The word "this" is not automatically turned into a link, because
 of @@noAutoLinkHere tag in the description of @link(This) item. }
 procedure Foo; ....
 
-[[auto-link-exclude-option]] --auto-link-exclude option
---------------------------
+# [[auto-link-exclude-option]] --auto-link-exclude option
 
 Use like --auto-link-exclude=FILENAME, where FILENAME is an existing
 file that contains one identifier name per line. For example,
@@ -65,7 +64,7 @@ English words on your exclusion list by using
 installed).
 ______________________________________________________________________________
 
-[[noautolink-tag]] @noAutoLink tag ---------------
+# [[noautolink-tag]] @noAutoLink tag
 
 If you use auto-linking, you can locally prevent pasdoc from
 automatically turning your words into a link by using @noAutoLink tag.
@@ -85,9 +84,9 @@ almost never have to use @link tag. Without auto-linking, there's no
 need to ever use @noAutoLink or @noAutoLinkHere tags (they don't change
 anything), but you have to very often use @link tag.
 
-[[details]] Details -------
+# [[details]] Details
 
-[[auto-linking-messages]] Auto-linking messages ~~~~~~~~~~~~~~~~~~~~~
+## [[auto-linking-messages]] Auto-linking messages
 
 When you request verbosity >= 3 (by link:CommandLine[CommandLine]
 option --verbosity) you will see informational messages from pasdoc
@@ -100,8 +99,7 @@ These messages may be useful to you when you want to make sure that you
 don't have to wrap any additional text inside @noAutoLink or put
 @noAutoLinkHere in description of some item.
 
-[[identifier-name-inside-its-own-description]] Identifier name inside
-its own description ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[identifier-name-inside-its-own-description]] Identifier name inside its own description
 
 When you write the name of your current item, then (with auto-linking
 turned on) it will be treated like you used @name tag. Consider this
@@ -117,7 +115,7 @@ With auto-linking turned on, this example is equivalent to
 So the text "MyProcedure" will be specially formatted in the output
 (usually using some fixed-width font).
 
-[[other-details]] Other details ~~~~~~~~~~~~~
+## [[other-details]] Other details
 
 * Note that actually whole _qualified identifiers_ are subject to
 auto-linking. This means that you can e.g. write TMyClass.MyField and it

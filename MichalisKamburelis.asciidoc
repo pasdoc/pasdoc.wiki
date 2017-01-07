@@ -5,8 +5,7 @@ http://michalis.ii.uni.wroc.pl/~michalis/
 
 '''''
 
-[[adding-new-feature-to-pasdoc]] Adding new feature to pasdoc
-----------------------------
+# [[adding-new-feature-to-pasdoc]] Adding new feature to pasdoc
 
 When adding new end-user visible feature, remember to always
 
@@ -103,15 +102,15 @@ different sources/places.
 
 '''''
 
-[[some-todo-things]] Some TODO things ----------------
+# [[some-todo-things]] Some TODO things
 
 Some larger things that I want to implement in pasdoc. No, I'm not
 currently working at them, I have many smaller to-dos now. Features
 below are on my long-term plan.
 
-[[new-output-formats]] New output formats ~~~~~~~~~~~~~~~~~~
+## [[new-output-formats]] New output formats
 
-[[plain-text-output]] Plain text output ^^^^^^^^^^^^^^^^^
+### [[plain-text-output]] Plain text output
 
 This has two purposes:
 
@@ -130,7 +129,7 @@ index entry will be as AbstractDescription in plain text, long
 description will be DetailedDescription + Params + etc. also in plain
 text.
 
-[[fpdoc-output]] Fpdoc output ^^^^^^^^^^^^
+### [[fpdoc-output]] Fpdoc output
 
 Output to fpdoc input format. Text below will be moved to
 link:FpdocOutput[FpdocOutput] page when this will be implemented.
@@ -179,12 +178,11 @@ to easily switch from pasdoc to other documentation generator program
 worse) than fpdoc, and this output format allows you to combine some of
 pasdoc's and fpdoc's strengths.
 
-[[texinfo-output]] Texinfo output ^^^^^^^^^^^^^^
+### [[texinfo-output]] Texinfo output
 
 Just because I like it |:)|
 
-[[support-for-groups-of-items]] Support for groups of items
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[support-for-groups-of-items]] Support for groups of items
 
 Group of items are items that share a common documentation string.
 
@@ -315,7 +313,7 @@ listings (e.g. when items are overloaded versions of the same proc, and
 they are wrapped in one group) then we can squish them and present them
 as one table row (because all these items have the same description).
 
-[[sections]] Sections ~~~~~~~~
+## [[sections]] Sections
 
 Support for sections, that divide unit into a couple of separate blocks
 but are not tied to any particular item (something in the spirit of
@@ -377,8 +375,7 @@ section has it's own specific documentation.
 In summary, this feature is like splitting a large unit to many
 "sub-units" in documentation.
 
-[[more-wiki-like-syntax-for-pasdoc-descriptions]] More wiki-like syntax
-for pasdoc descriptions ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[more-wiki-like-syntax-for-pasdoc-descriptions]] More wiki-like syntax for pasdoc descriptions
 
 Wiki-like syntax means that you can achieve some (formatting) effect
 without using any @-tag. Some existing features of pasdoc descriptions

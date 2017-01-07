@@ -1,4 +1,4 @@
-[[parser-improvements]] Parser improvements -------------------
+# [[parser-improvements]] Parser improvements
 
 Some things that must be improved in pasdoc parser (PasDoc_Parser.pas),
 to make it better understand the source code it's reading:

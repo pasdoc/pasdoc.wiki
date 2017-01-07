@@ -7,14 +7,13 @@ interprets some special things in your comments.
 
 '''''
 
-[[special-features-in-your-comments]] Special features in your comments
----------------------------------
+# [[special-features-in-your-comments]] Special features in your comments
 
-[[expanding--tags]] Expanding @-tags ~~~~~~~~~~~~~~~~
+## [[expanding--tags]] Expanding @-tags
 
 See link:SupportedTags[SupportedTags].
 
-[[whitespace]] Whitespace ~~~~~~~~~~
+## [[whitespace]] Whitespace
 
 Like in HTML or LaTeX, amount of whitespace you put between words
 (spaces , tabs, newlines) does not matter. In all output formats text
@@ -32,7 +31,7 @@ and :
 whitespace. } TMyClass = class ... ....
 ______________________________________________________________________
 
-[[paragraphs]] Paragraphs ~~~~~~~~~~
+## [[paragraphs]] Paragraphs
 
 Like in LaTeX: The only exception to the rule above is that an empty
 line (i.e. newline + some whitespace + newline) means "start new
@@ -45,7 +44,7 @@ Example:
 .... \{ 1st paragraph. 2nd paragraph. } TMyClass = class ... ....
 __________________
 
-[[dashes]] Dashes ~~~~~~
+## [[dashes]] Dashes
 
 Three consecutive dashes, ---, in your comment produce
 http://en.wikipedia.org/wiki/Dash#Em_dash[em dash] (a long dash used
@@ -63,8 +62,7 @@ you can just write @-- (because this way you force the first dash to
 just produce the short dash in the output, and so the 2nd dash is a
 "single dash", so it will also produce a short dash).
 
-[[automatic-recognition-of-urls]] Automatic recognition of URLs
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[automatic-recognition-of-urls]] Automatic recognition of URLs
 
 Pasdoc automatically recognizes URLs (like
 http://pasdoc.sourceforge.net/) in your comments and appropriately
@@ -76,7 +74,7 @@ will be presented with \html command.
 
 '''''
 
-[[help-insight-comments]] Help Insight comments ---------------------
+# [[help-insight-comments]] Help Insight comments
 
 link:PasDoc[PasDoc] also recognizes Help Insight comments, that start
 with three slashes and use HTML-like tags. See
@@ -92,8 +90,7 @@ handles this.</param> procedure Parse(const _CmdLine: string); ....
 
 '''''
 
-[[items-without-documentation]] Items without documentation
----------------------------
+# [[items-without-documentation]] Items without documentation
 
 Note that even undocumented items (that you did not annotate with any
 comment pasdoc could use) should be visible in every output format.

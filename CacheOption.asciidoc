@@ -12,7 +12,7 @@ store the processed information about this unit in the cache.
 This means that pasdoc will not have to parse all units that you gave it
 on command line, so pasdoc will work faster.
 
-[[example]] Example: --------
+# [[example]] Example
 
 I'm doing a large documentation for my 77 units. I'm generating
 documentation for them using command like
@@ -31,7 +31,7 @@ process one unit, and information about the rest of 76 units is obtained
 from the cache. And generating documentation takes only 3 seconds. 3
 seconds is of course a lot faster than 43 seconds.
 
-[[some-notes]] Some notes: -----------
+# [[some-notes]] Some notes
 
 * In case of some output formats, additional speedup may be obtained
 from the cache: When pasdoc realizes that some unit info was obtained
@@ -63,7 +63,7 @@ pasdoc will create the cache directory if it doesn't exist (but the
 creation is not recursive, i.e. multiple levels of directories are not
 created) (TODO: well, this can be easily fixed)
 
-[[old-issues]] Old issues: -----------
+# [[old-issues]] Old issues
 
 * This information was valid only before 2005-05-16 (now cache format is
 independent from output format): + pasdoc cache files contain

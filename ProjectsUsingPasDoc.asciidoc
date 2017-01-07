@@ -1,4 +1,4 @@
-[[projects-using-pasdoc]] Projects using PasDoc ---------------------
+# [[projects-using-pasdoc]] Projects using PasDoc
 
 If you use link:PasDoc[PasDoc], your are most welcome to add your
 project to this page. Or you can send a mail about your project to our

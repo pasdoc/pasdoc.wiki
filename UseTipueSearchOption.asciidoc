@@ -13,8 +13,7 @@ passing --use-tipue-search option to pasdoc, everything else is done by
 pasdoc automatically and you get a working search engine in your
 documentation.
 
-[[tipue-is-client-side-engine]] Tipue is client-side engine
----------------------------
+# [[tipue-is-client-side-engine]] Tipue is client-side engine
 
 You must be aware that tipue is a client-side engine (since it uses
 JavaScript). This means that the whole work is done on the client-side,
@@ -46,8 +45,7 @@ Pages like AllUnits, AllIdentifiers etc. are _not_ put in index at all
 (they only confuse the search engine, since they contain only some mixed
 parts from all other pages).
 
-[[old-issue-generating-index-data-with-endsheet]] Old issue: Generating
-index data with Endsheet ----------------------------------------------
+# [[old-issue-generating-index-data-with-endsheet]] Old issue: Generating index data with Endsheet
 
 At the beginning, when this option was implemented for the first time,
 users had to manually generate the index data using some external

@@ -14,7 +14,7 @@ begin and end,
 "(that is also italic)") are normal parentheses and will be simply
 copied to the output documentation.
 
-[[and-constructs]] @( and @) constructs --------------------
+# [[and-constructs]] @( and @) constructs
 
 So basically things just work as expected, and you don't have to worry
 about this. However, there are rare situations when you would really

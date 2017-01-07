@@ -19,8 +19,7 @@ http://www.w3.org/Style/CSS/[W3C resources about CSS]. See also
 link:PasDocCssExamples[example alternative CSS styles for pasdoc]
 that you can use.
 
-[[html-standard-conformance]] HTML standard conformance
--------------------------
+# [[html-standard-conformance]] HTML standard conformance
 
 Html output produced by pasdoc is completely valid HTML 4.01
 Transitional format. See http://www.w3.org/TR/html401/[W3C HTML 4.01 Specification].

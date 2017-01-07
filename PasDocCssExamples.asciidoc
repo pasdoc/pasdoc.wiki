@@ -22,7 +22,7 @@ comments like __"I just like how it looks"__. As I said, the best CSS
 might be incorporated into the default pasdoc.css contents, so your
 feedback is important here.
 
-[[ascanio-pressato-css]] Ascanio Pressato CSS --------------------
+# [[ascanio-pressato-css]] Ascanio Pressato CSS
 
 .... /* **** BEGIN LICENSE BLOCK****
 * Version: MPL 1.1/GPL 2.0/LGPL 2.1
@@ -162,6 +162,6 @@ background-repeat: repeat; background-attachment: scroll;
 Note that initial license block included in this CSS was mostly removed
 here, to not obfuscate this CSS code.
 
-[[thomas-muellers-css]] Thomas Mueller's CSS --------------------
+# [[thomas-muellers-css]] Thomas Mueller's CSS
 
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc SVN]

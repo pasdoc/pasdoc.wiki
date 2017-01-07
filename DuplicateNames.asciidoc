@@ -1,4 +1,4 @@
-[[foreword]] Foreword --------
+# [[foreword]] Foreword
 
 Problem described on this page is fixed since a long time. Now every
 identifier is searched roughly according to the usual Pascal identifier
@@ -12,7 +12,7 @@ classes, maybe within the same unit) everything works OK.
 Note that there is a separate problem, not mentioned on this page, when
 you use overloaded routines, see link:ToDo[ToDo] page.
 
-[[problem]] Problem -------
+# [[problem]] Problem
 
 Duplicate names occur when two units define - for example - the same
 class. Lets take this example:

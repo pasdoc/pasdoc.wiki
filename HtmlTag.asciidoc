@@ -1,7 +1,7 @@
 Parameters of the @html link:SupportedTags[tag] are passed verbatim
 to the HTML output format.
 
-# [[simple-example]] Simple example --------------
+# [[simple-example]] Simple example
 
 .... var \{ This variable can have one of the following values: @html(
 <ul> <li>SOME_CONSTANT</li> <li>SOME_OTHER_CONSTANT</li> </ul>) }
@@ -33,9 +33,7 @@ generates documentation in a format, that can not use HTML markup, the
 @html() tag is ignored.
 * See also the link:LatexTag[@latex tag]
 
-[[example-how-to-include-graphics-in-html-output]] Example how to
-include graphics in HTML output
-----------------------------------------------
+# [[example-how-to-include-graphics-in-html-output]] Example how to include graphics in HTML output
 
 The @html tag can be used to include graphics with the html output. For
 example, the following puts a figure in the top row of an (invisible)

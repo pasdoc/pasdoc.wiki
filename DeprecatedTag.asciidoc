@@ -1,6 +1,6 @@
 This page describes two closely related pasdoc features:
 
-[[deprecated-tag]] @deprecated tag ---------------
+# [[deprecated-tag]] @deprecated tag
 
 This tag marks given item as a deprecated. Example:
 
@@ -21,7 +21,7 @@ http://pasdoc.sourceforge.net/correct_tests_output/html/ok_deprecated_tag.html[h
 
 '''''
 
-[[hint-directives]] Hint directives ---------------
+# [[hint-directives]] Hint directives
 
 Closely related to @deprecated tag are also Delphi "hint directives" :
 __deprecated__, __platform__, __library__. pasdoc correctly parses and

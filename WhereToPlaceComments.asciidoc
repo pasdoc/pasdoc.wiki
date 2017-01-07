@@ -1,4 +1,4 @@
-[[basic-rule]] Basic rule ----------
+# [[basic-rule]] Basic rule
 
 If you want to assign some description to your item (where _item_ means
 either a unit, a class, a field, a method, a variable, a type, a
@@ -26,17 +26,15 @@ and pasdoc will generate the documentation for MyUnit (in the default
 link:HtmlOutput[HTML format]). All the "Description of ..." comments
 are nicely shown in the resulting documentation.
 
-[[more-detailed-rules]] More detailed rules -------------------
+# [[more-detailed-rules]] More detailed rules
 
-[[comment-markers]] Comment markers ~~~~~~~~~~~~~~~
+## [[comment-markers]] Comment markers
 
 You can use ..%20_CommentMarker:%20../CommentMarker[--marker option] if
 you want link:PasDoc[PasDoc] to recognize only comments designated by
 some special markers.
 
-[[multiple-fieldsvariables-in-one-declaration]] Multiple
-fields/variables in one declaration
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[multiple-fieldsvariables-in-one-declaration]] Multiple fields/variables in one declaration
 
 The case when you declare multiple fields/variables with the same type
 in one declaration deserves some detailed explanation. This concerns
@@ -61,8 +59,7 @@ Field4: Integer; end; var \{ This comment documents Variable1 }
 Variable1, \{ This comment documents Variable2 } Variable2: Integer;
 ....
 
-[[placing-comments-after-the-item]] Placing comments after the item
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[placing-comments-after-the-item]] Placing comments after the item
 
 Sometimes it is more convenient to place your documentation comment
 _after_ the documented item, instead of __before__. You can freely do so
@@ -88,8 +85,7 @@ implementation ... end. ....
 If you use a CommentMarker_, the "<" character must be placed _right
 after_ your chosen marker.
 
-[[glueing-single-line-comments]] Glueing single-line comments
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[glueing-single-line-comments]] Glueing single-line comments
 
 Subsequent //-style comments are "glued" by link:PasDoc[PasDoc] into
 one comment. If comment markers are required, every single comment must
@@ -101,9 +97,7 @@ procedure Foo are equivalent:
 is // description of // procedure Foo. procedure Foo; procedure Foo; //<
 This is // description of // procedure Foo. ....
 
-[[multiple-comments-on-an-identifier-or-declaration]] Multiple comments
-on an identifier or declaration
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## [[multiple-comments-on-an-identifier-or-declaration]] Multiple comments on an identifier or declaration
 
 When one or more comments precede an identifier, and possibly another
 back-comment follows it, link:PasDoc[PasDoc] (currently) ignores any

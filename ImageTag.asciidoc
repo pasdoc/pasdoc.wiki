@@ -1,4 +1,4 @@
-[[basic-usage]] Basic usage -----------
+# [[basic-usage]] Basic usage
 
 You can use @image link:SupportedTags[tag] to include in the output a
 given image file. For example:
@@ -14,8 +14,7 @@ pasdoc. So make sure that your included image is in the format
 understood by WWW browsers (for html output), or latex or pdflatex (for
 latex output).
 
-[[specifying-multiple-image-formats]] Specifying multiple image formats
----------------------------------
+# [[specifying-multiple-image-formats]] Specifying multiple image formats
 
 Be aware that various documentation formats require various image
 formats:
@@ -38,7 +37,7 @@ tag (each filename in a separate line). It is then understood that you
 have multiple versions of the same image, and pasdoc is free to use the
 best image format for each output.
 
-[[example]] Example ~~~~~~~
+## [[example]] Example
 
 For example you can write
 
@@ -55,7 +54,7 @@ link:LatexOutput[LatexOutput].
 * diagram.png will be used in pasdoc's
 link:HtmlOutput[HtmlOutput].
 
-[[detailed-rules]] Detailed rules ~~~~~~~~~~~~~~
+## [[detailed-rules]] Detailed rules
 
 The precise rules when choosing image for each output format are as
 follows:

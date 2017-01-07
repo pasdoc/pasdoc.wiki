@@ -1,4 +1,4 @@
-[[overview]] Overview --------
+# [[overview]] Overview
 
 As you may know, Pascal allows for _directives_ in the source code.
 These are comments that contain commands for the compiler introduced by
@@ -37,7 +37,7 @@ You can do so using the --define and --conditionals
 link:CommandLine[CommandLine] options described below. It's perfectly
 valid to specify multiple --define or --condtional options.
 
-[[define-option]] --define option ---------------
+# [[define-option]] --define option
 
 --define DIRECTIVES option (short form is -D DIRECTIVES) adds DIRECTIVES
 to the list of conditional directives that are present whenever parsing
@@ -48,7 +48,7 @@ comma, as shown in the following example:
 
 This defines three conditionals: DEBUG, FPC and WIN32.
 
-[[conditionals-option]] --conditionals option ---------------------
+# [[conditionals-option]] --conditionals option
 
 --conditionals CONDITIONALS-FILE option (short form is
 -d CONDITIONALS-FILE) adds the defines specified in a file

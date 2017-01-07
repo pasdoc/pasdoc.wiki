@@ -1,4 +1,4 @@
-[[overview]] Overview --------
+# [[overview]] Overview
 
 If you run pasdoc with --auto-abstract link:CommandLine[CommandLine]
 option, pasdoc will automatically deduce the abstract description of
@@ -33,8 +33,7 @@ this has priority over "the first sentence rule". Using explicit
 @abstract tag may be useful if e.g. you need to make the abstract
 description two-sentence long.
 
-[[small-difference-between-explicit-abstract]] Small difference between
-explicit @abstract -------------------------------------------
+# [[small-difference-between-explicit-abstract]] Small difference between explicit @abstract
 
 Note that there is actually a small difference between two examples
 given above. It occurs when pasdoc writes full description of a given
@@ -54,7 +53,7 @@ empty line between abstract description and the rest here):
 .... type \{ Short description of this class. More elaborate description
 of this class. } TMyClass = class ... ....
 
-[[example-unit]] Example unit ------------
+# [[example-unit]] Example unit
 
 See
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_auto_abstract.pas[test unit of this feature] and

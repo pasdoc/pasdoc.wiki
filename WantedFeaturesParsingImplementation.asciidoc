@@ -1,5 +1,4 @@
-[[parsing-implementation-section]] Parsing implementation section
-------------------------------
+# [[parsing-implementation-section]] Parsing implementation section
 
 Currently, link:PasDoc[PasDoc] only parses the interface section of a
 unit. Only the identifiers found in the interface section are

@@ -1,6 +1,6 @@
 Release making process:
 
-[[write-changelog-entry]] Write ChangeLog entry ---------------------
+# [[write-changelog-entry]] Write ChangeLog entry
 
 Make sure you have nice entry in
 http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] file
@@ -12,8 +12,7 @@ immediately added to the ChangeLog). So at this point, mainly __review
 and finalize (write new verion number and release date) ChangeLog
 link:________________________________________________________________________________________________________________________________________________________________________________________________________________[entry].
 
-[[compile-and-test-all-releases]] Compile and test all releases
------------------------------
+# [[compile-and-test-all-releases]] Compile and test all releases
 
 Make sure you have the latest stable FPC and Lazarus versions.
 
@@ -27,30 +26,37 @@ compiled with debug options).
 All automatic tests should pass, under all targets. The full commands to
 execute all tests go like this:
 
-.... cd pasdoc/tests/
+----
+cd pasdoc/tests/
 
 cd fpcunit/ make cd ../
 
 cd scripts/ ./download_correct_tests_output.sh html htmlhelp latex
 latex2rtf simplexml cd ../
 
-make clean html htmlhelp latex latex2rtf simplexml diff -wur
-correct_output/html html diff -wur correct_output/htmlhelp htmlhelp diff
--wur correct_output/latex latex diff -wur correct_output/latex2rtf
-latex2rtf diff -wur correct_output/simplexml simplexml
+make clean html htmlhelp latex latex2rtf simplexml
+diff -wur correct_output/html html
+diff -wur correct_output/htmlhelp htmlhelp
+diff -wur correct_output/latex latex
+diff -wur correct_output/latex2rtf latex2rtf
+diff -wur correct_output/simplexml simplexml
 
 make validate_html
 # requires onsgmls installed make validate_simplexml
 # requires xmllint installed
 
-cd scripts/ ./check_cache.sh html ./check_cache.sh htmlhelp
-./check_cache.sh latex ./check_cache.sh latex2rtf ./check_cache.sh
-simplexml
+cd scripts/
+./check_cache.sh html
+./check_cache.sh htmlhelp
+./check_cache.sh latex
+./check_cache.sh latex2rtf
+./check_cache.sh simplexml
 
 ./check_cache_format_independent.sh html latex
-./check_cache_format_independent.sh latex2rtf htmlhelp ....
+./check_cache_format_independent.sh latex2rtf htmlhelp
+----
 
-[[update-docs]] Update docs -----------
+# [[update-docs]] Update docs
 
 Remove from the documentation text
 
@@ -66,8 +72,7 @@ in the wiki for the phrase __Note that this feature is not available in
 latest released pasdoc version__.
 http://pasdoc.sipsolutions.net/?action=fullsearch&context=180&value=Note+that+this+feature+is+not+available+in+latest+released+pasdoc+version&fullsearch=Tekst[Like this].
 
-[[change-version-number-and-svn-tagging]] Change version number and SVN
-tagging -------------------------------------
+# [[change-version-number-and-svn-tagging]] Change version number and SVN tagging
 
 * change version of all packages in pasdoc/source/packages/ dir. Right
 now this means changing __* .../packages/lazarus/pasdoc_package.lpk__*
@@ -84,8 +89,7 @@ copy https://svn.code.sf.net/p/pasdoc/code/trunk
  -m "Tagging the X.Y.Z release" ....
 ___________________________________________________________
 
-[[compile-and-test-pasdoc_gui]] Compile and test pasdoc_gui
----------------------------
+# [[compile-and-test-pasdoc_gui]] Compile and test pasdoc_gui
 
 * Get latest stable FPC.
 * Get latest stable Lazarus.
@@ -106,8 +110,7 @@ means Linux-x86, Darwin-x86, Win32) the make dist-... will automatically
 compile and include pasdoc_gui binary (using lazbuild to compile Lazarus
 package and project in batch mode).
 
-[[recompile-and-archive-all-releases]] Recompile and archive all
-releases ----------------------------------
+# [[recompile-and-archive-all-releases]] Recompile and archive all releases
 
 Use make dist-<os/arch>. This will do clean, then appropriate
 build-<compiler>-<os/arch>, then will produce archive named like

@@ -1,4 +1,4 @@
-[[wanted-features]] Wanted features ---------------
+# [[wanted-features]] Wanted features
 
 If you are missing anything from link:PasDoc[PasDoc], add it to this
 list. Alternatively, you can submit your requests to
@@ -383,9 +383,9 @@ at-a-glace view of what any given class offers.
 
 '''''
 
-[[requests-closed]] Requests closed ---------------
+# [[requests-closed]] Requests closed
 
-[[features-done]] Features done ~~~~~~~~~~~~~
+## [[features-done]] Features done
 
 Requests that will be done will be added to this section.
 
@@ -442,7 +442,7 @@ _________________________________________________________
 
 '''''
 
-[[duplicate-requests]] Duplicate requests ~~~~~~~~~~~~~~~~~~
+## [[duplicate-requests]] Duplicate requests
 
 Duplicate requests (that request something that was already requested in
 some other place) are moved to this section.
@@ -550,7 +550,7 @@ ________________________________________________________________________________
 
 '''''
 
-[[rejected-requests]] Rejected requests ~~~~~~~~~~~~~~~~~
+## [[rejected-requests]] Rejected requests
 
 Requests that are rejected for any reason are moved here. Of course, a
 reasoning why a given request was rejected should also be given here.

@@ -1,4 +1,4 @@
-[[overview]] Overview --------
+# [[overview]] Overview
 
 PasDoc is a documentation tool for ObjectPascal
 (http://www.freepascal.org/[FreePascal] and

@@ -94,7 +94,7 @@ pasdoc --include /usr/local/include --include ~/include someunit.pas
 link:PasDoc[PasDoc] will in this case search for include files in all
 directories in the order they are specified.
 
-## [[include-debug-code]] Include debug code ~~~~~~~~~~~~~~~~~~
+## [[include-debug-code]] Include debug code
 
 ----
 pasdoc --define debug someunit.pas

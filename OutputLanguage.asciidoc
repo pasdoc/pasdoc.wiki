@@ -15,12 +15,11 @@ This will write documentation in German.
 
 The following languages are supported:
 
-[[sorted-by-abbreviation]] (sorted by abbreviation)
-~~~~~~~~~~~~~~~~~~~~~~~~
+## [[sorted-by-abbreviation]] (sorted by abbreviation)
 
 [Table not converted]
 
-[[sorted-by-language]] (sorted by language) ~~~~~~~~~~~~~~~~~~~~
+## [[sorted-by-language]] (sorted by language)
 
 [Table not converted]
 

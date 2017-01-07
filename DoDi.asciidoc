@@ -1,9 +1,8 @@
-[[dr.-hans-peter-diettrich]] Dr. Hans-Peter Diettrich
-------------------------
+# [[dr.-hans-peter-diettrich]] Dr. Hans-Peter Diettrich
 
 Email: [[MailTo(DrDiettrich1@aol.com)]]_
 
-[[pasdoc-ideas]] PasDoc Ideas ~~~~~~~~~~~~
+## [[pasdoc-ideas]] PasDoc Ideas
 
 When I started to work on the link:PasDoc[PasDoc] parser, I soon
 found me also working on the item classes and the generators. This is
@@ -11,7 +10,7 @@ what has been implemented for link:PasDoc2[PasDoc2].
 
 '''''
 
-[[authors-and-audience]] Authors and Audience --------------------
+# [[authors-and-audience]] Authors and Audience
 
 link:PasDoc[PasDoc] assumes that the author of the descriptions also
 is the author of the source code. This stands somewhat in contrast to
@@ -50,7 +49,7 @@ according to the context, in which a linked page was reached. Related
 information can be represented by links, no need to embed everything
 into a single page.
 
-[[systematics]] Systematics -----------
+# [[systematics]] Systematics
 
 The source code is converted into a tree structure, starting with a list
 of units, downto details like declarations or modification dates. Every
@@ -82,7 +81,7 @@ The HTML generators break the tree into multiple files. They also
 demonstrate the generation of a menu-like table, containing links to
 dedicated sections in the same file.
 
-[[added-features]] Added Features --------------
+# [[added-features]] Added Features
 
 Every item has a Name and Value string property, inspired by the old
 TStringPair class, a TranslationID, and a possibly empty list of
@@ -122,8 +121,7 @@ generator, eventually to remove such units from a private copy of the
 general Units list. All other excluded items already are removed from
 the detailed member lists.
 
-[[description-identifiers]] Description Identifiers
------------------------
+# [[description-identifiers]] Description Identifiers
 
 Almost every node in the description tree has a unique translation ID.
 This is a list of the currently used ID's, their contents and suggested
@@ -181,7 +179,7 @@ an eventual section heading.
 
 '''''
 
-[[more-ideas]] More Ideas ----------
+# [[more-ideas]] More Ideas
 
 Some (invisible) tags are handled by the tag managers, and the
 generators could only be instructed by a filter list, which additional

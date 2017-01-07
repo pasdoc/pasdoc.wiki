@@ -6,7 +6,7 @@ of preference whether you use these tags, because they don't allow to
 express anything new, but they allow to express it in somewhat more
 terse way.
 
-[[member-tag]] @member tag -----------
+# [[member-tag]] @member tag
 
 The @member tag can be used within the description of a structure
 (class, record, interface or object) to specify the description for a
@@ -22,7 +22,7 @@ This is equivalent to
 Integer; \{ Description for MyMethod method. } procedure MyMethod; end;
 ....
 
-[[value-tag]] @value tag ----------
+# [[value-tag]] @value tag
 
 The @value tag can be used within the description of an enumerated type
 to specify the description for a particular value of this type. Example:
@@ -35,7 +35,7 @@ This is equivalent to
 .... type TMyEnum = ( \{ Description for meOne value. } meOne, \{
 Description for meTwo value. } meTwo); ....
 
-[[more-examples]] More examples -------------
+# [[more-examples]] More examples
 
 For more examples and tests of these tags see
 http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_value_member_tags.pas[test unit ok_value_member_tags.pas] and
