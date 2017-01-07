@@ -1,4 +1,4 @@
-link:PasDoc[Home] supports the link:GraphViz[GraphViz] package
+link:Home[PasDoc] supports the link:GraphViz[GraphViz] package
 for generating simple unit uses and class inheritance graphs.
 
 There are four link:CommandLine[CommandLine] options that can be
@@ -34,7 +34,7 @@ dot -Grankdir=LR -T png GVUses.dot > GVUses.png
 frame pointing to the pictures generated with dot. You must pass the
 file extension of the picture (dot can also generate gif and lots of
 other formats). So if you generate png you must call
-link:PasDoc[Home] with a link:CommandLine[CommandLine] like
+link:Home[PasDoc] with a link:CommandLine[CommandLine] like
 this:
 
 ----

@@ -1,6 +1,6 @@
 # [[wanted-features]] Wanted features
 
-If you are missing anything from link:PasDoc[Home], add it to this
+If you are missing anything from link:Home[PasDoc], add it to this
 list. Alternatively, you can submit your requests to
 http://sourceforge.net/tracker/?group_id=4213&atid=354213[PasDoc feature requests tracker].
 
@@ -30,7 +30,7 @@ different languages. One common thing uniting these programs is their
 ability to describe more informations about the document, its
 relationship to the whole API ect. To make it short: I'm missing special
 tags like @version and @since. Both tags are commonly in use and should
-be introduced to link:PasDoc[Home]. It's very hard to find out when
+be introduced to link:Home[PasDoc]. It's very hard to find out when
 a unit ect. had been introduced to the API or had been changed in depth
 without such tags. Such informations including @author should appear at
 the top of the page and not at the bottom. Last but not least there
@@ -41,7 +41,7 @@ ________________________________________________________________________________
 * Comment grouping +
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --Would it be possible to set a command line option for
-link:PasDoc[Home] to group related identifiers that are documented
+link:Home[PasDoc] to group related identifiers that are documented
 by one comment:
 
 [source,pascal]
@@ -240,7 +240,7 @@ ________________________________________________________________________________
 different directories. How does one distinguish those without having
 search paths?
 * ability to link external documentation that was created
-by link:PasDoc[Home] (some mapping file class/function -> html file
+by link:Home[PasDoc] (some mapping file class/function -> html file
 must exist for this)
 * a link:CommandLine[CommandLine] options
 --file AFilename where AFilename is a config file that contains all
@@ -391,9 +391,9 @@ must be parsed correctly. That said, glueing multiple adjacent //< lines
 is sensible. Patches to implement this are welcome. –
 link:MichalisKamburelis[MichalisKamburelis]
 _______________________________________________________________________________________________________________________________________________________________________________
-* One item which would add a lot of value to link:PasDoc[Home]
+* One item which would add a lot of value to link:Home[PasDoc]
 would be to include a means of documenting the functions/procedures that
-can be called on a particular class. atm, link:PasDoc[Home] will
+can be called on a particular class. atm, link:Home[PasDoc] will
 list all functions/procedures that a particular class _introduces_ - but
 there's no way of finding out what it's really capable of. For example,
 if you have:
@@ -414,7 +414,7 @@ type
 + The page for TClassTwo will list
 "link:MethodSubclass[MethodSubclass]", but give no indication that
 "link:MethodBase[MethodBase]" can also be called on this subclass.
-This makes working with link:PasDoc[Home]'s output a lot more
+This makes working with link:Home[PasDoc]'s output a lot more
 difficult than it needs to be; in order to find out what methods you can
 call on a particular class involves looking at the documentation for
 that class, then the parent class, then that parent's class... It would
@@ -513,7 +513,7 @@ extracting of comments located in implementation section +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --The one may prefer to include brief comments in interface declarations
 and more detailed in implementation. It would be good if they were
-merged by link:PasDoc[Home]. It's also the case when I need to
+merged by link:Home[PasDoc]. It's also the case when I need to
 document functions's some local vars, procs, etc. It simply can't be
 done in interface.
 
@@ -655,7 +655,7 @@ way to go – in the perfect future world, you shouldn't need to use @html
 tag too often, because every sensible functionality will be available
 using pasdoc @-tags. – link:MichalisKamburelis[MichalisKamburelis]
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* define (by default) things like LINUX if link:PasDoc[Home] was
+* define (by default) things like LINUX if link:Home[PasDoc] was
 compiled on Linux, or MSWINDOWS if it was compiled on windows etc? +
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 I don't think that such behavior would be a good one. After all, if I'm

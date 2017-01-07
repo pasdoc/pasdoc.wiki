@@ -1,4 +1,4 @@
-Things that need to be done in link:PasDoc[Home]:
+Things that need to be done in link:Home[PasDoc]:
 
 * Add link:OtherTools[OtherTools] to pasdoc releases?
 link:MichalisKamburelis[MichalisKamburelis] is after this, as the
@@ -54,7 +54,7 @@ attachment:OverloadPatch.patch_OverloadPatch.patch%60attachment:None%60_
 that solves the first part of the problem in a simpler manner (without
 messing with the parser). I noone will manage to make the full fix, we
 will apply Richard's patch with small modifications to fix some issues
-(see "Patch for linking to overloaded methods in link:PasDoc[Home]"
+(see "Patch for linking to overloaded methods in link:Home[PasDoc]"
 thread on pasdoc-main around 2006-09-23).
 * $if <boolean-condition> and
 $ifend directives are handled, but evaluating <boolean-condition> is

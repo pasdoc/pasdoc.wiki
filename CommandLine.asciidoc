@@ -1,4 +1,4 @@
-link:PasDoc[Home] is called like
+link:Home[PasDoc] is called like
 
 ----
 pasdoc <options> <parameters>
@@ -10,22 +10,18 @@ combination of directives from the following list.
 Please note that the short single-letter version is case-sensitive.
 Defaults are in brackets.
 
-* -?, --help +
-________________________________________________________________________________________________________________________________________________________
-Show pasdoc help text: pasdoc version and short summary of available
-command-line options. Pretty much something like this wiki page you're
-reading now.
-________________________________________________________________________________________________________________________________________________________
-* --version + ______________________________________ Show pasdoc version
-(and related info) ______________________________________
-* -v,
---verbosity + _____________________________ Set log verbosity (0-6) [2]
-_____________________________ *
-..%20_-d,%20--conditionals:%20../ConditionalDefines[-D, --define] +
-__________________ Define conditional __________________
-* -d,
---conditionals_ + ________________________________ Read conditionals
-from this file ________________________________ *
+-?, --help::
+Show pasdoc help text: pasdoc version and short summary of available command-line options. Pretty much something like this wiki page you're reading now.
+--version::
+Show pasdoc version (and related info)
+-v, --verbosity::
+Set log verbosity (0-6) [2]
+link:ConditionalDefines[-D, --define]::
+Define conditional
+link:ConditionalDefines[-d, --conditionals]::
+Read conditionals from this file
+
+ ________________________________ *
 link:ReadDescriptionFromFile[-R, --description] +
 _______________________________ Read description from this file
 _______________________________

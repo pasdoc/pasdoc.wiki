@@ -1,4 +1,4 @@
-link:PasDoc[Home] supports three link:SupportedTags[tags] for
+link:Home[PasDoc] supports three link:SupportedTags[tags] for
 describing functions: @param, @returns and @raises.
 
 * @param marks the description of a function's parameter
@@ -17,7 +17,7 @@ Examples:
 function DoSomething(const Name: string; const Value: string): boolean;
 ----
 
-link:PasDoc[Home] (currently!) does not check whether the parameter
+link:Home[PasDoc] (currently!) does not check whether the parameter
 names in the description match those of the function. This can be a
 feature if your coding guidelines require some special syntax for
 parameters like this
@@ -30,6 +30,6 @@ function DoSomething(const _Name: string; const _Value: string): boolean;
 But you don't want to see those underscores in the description.
 
 If you want proper links to parameters and exceptions, you better use
-the exact wording of the names. A future link:PasDoc[Home] parser
+the exact wording of the names. A future link:Home[PasDoc] parser
 may parse parameters as kind of local variables, and @@raises may link
 to a description of the exception.
