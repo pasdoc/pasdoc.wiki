@@ -1,5 +1,5 @@
 When the output format of the documentation is not HTML (such as
-..%20_LaTeX%20generator:%20../LatexOutput[LaTeX], or
+link:LatexOutput[LaTeX generator], or
 link:HtmlHelp[HtmlHelp]), the option --name (or -N for short)
 specifies the basename of the generated documentation filename (or
 filenames in case of link:HtmlHelp[HtmlHelp]). If this is not

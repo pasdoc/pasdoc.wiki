@@ -344,8 +344,8 @@ would be equivalent to @include(TStream.txt).
 
 * Block "exclude tag" which allow exclude block of variables, constants,
 procedures from documentation. In some case is hard to write @exclude
-many time. I thing that tag as %22@exclude_start" ... ... ...
-%22@exclude_end" will be useful. +
+many time. I thing that tag as "@exclude_start" ... ... ...
+"@exclude_end" will be useful. +
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 Seems fine for me. Although I think that names should be @excludebegin
 and @excludeend (because begin/end pair is familiar to Pascal
@@ -458,7 +458,7 @@ lines in such cases are consuming too much space sometimes.
 --**Probably already done**: It seems that what you need is already
 implemented: see link:PreformattedTag[PreformattedTag]. Also see
 link:LongcodeTag[LongcodeTag] (specifically for Pascal code). You can
-also always use ..%20_@br%20tag%20in%20pasdoc:[BrTag] to force line
+also always use link:BrTag[@br tag in pasdoc] to force line
 break at some place. I don't think that introducing command-line option
 to treat all comments like preformatted would be good. After all, WWW
 browser or LaTeX page width should usually determine page width. In

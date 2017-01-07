@@ -43,7 +43,7 @@ present (and is newer than the cache file) then pasdoc does _not_ write
 that part of the output (e.g. this html file) once again. This means
 that you not only save parsing time, but you also save time spent
 writing documentation. For now, this is implemented only in case of
-..%20_html%20output:%20../HtmlOutput[HtmlOutput].
+link:HtmlOutput[html output].
 * As you can see,
 there are some assumptions about the cache that you must be aware of
 when using cache: 1. You can't rely on cache to work properly if you

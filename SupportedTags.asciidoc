@@ -18,80 +18,54 @@ link:InheritedClassnameNameTag[@classname]:: Insert the class name
 link:CodeTag[@code]:: Format argument as code example (see also link:LongcodeTag[@longCode])
 link:CreatedLastmodTag[@created]:: Specify creation date of this item
 link:CvsTag[@cvs]:: Obtain last modification time or author name from cvs $Date and $Author keywords
-
-..%20_@item:[@definitionList]: Create definition list *
-link:DeprecatedTag[@deprecated]: Mark this item as deprecated *
-link:ExcludeTag[@exclude]: Exclude this item from documentation *
-..%20_@nil:[@false]: Insert the specially formatted text "false" *
-link:HtmlTag[@html]: Insert the direct HTML code into HTML output *
-link:ImageTag[@image]: Include image file *
-link:IncludeTag[@include]: Include description from file *
-link:IncludeCodeTag[@includeCode]: Include Pascal code (like a longer
-code example) from file
-* @inherited_: Insert the name of the ancestor
-class or member *
-..%20_@name:%20../InheritedClassnameNameTag[@inheritedClass]: Insert the
-name of the ancestor class
-* @italic_: Format text using italic font *
-@item_: Make list item
-* ..%20_@itemSetNumber:[@itemLabel]: Define a
-label for next item within definition list
-* @itemSetNumber_: Change the
-number of next item inside ordered list *
-..%20_@orderedList:[@itemSpacing]: Control the vertical spacing between
-items of a list
-* @lastmod_: Specify last modification date of this item
-* link:LatexTag[@latex]: Insert direct LaTeX code into LaTeX output *
-link:LinkTag[@link]: Insert a link to another item
-* @longcode_:
-Format argument as multiline Pascal code example (see also CodeTag_) *
-..%20_@value:%20../MemberValueTag[@member]: Specify description for a
-member (field, method, property) of a structure in description of this
-structure
-* @name_: Insert the name of this item
-* @nil_: Insert the
-specially formatted text "nil" here *
-..%20_@noAutoLinkHere:%20../AutoLinkOption[@noAutoLink]: Inside
-parameter of this tag auto-linking is never used
-* @noAutoLinkHere_:
-Never auto-link to this item
-* @orderedList_: Create ordered list *
-..%20_@raises:[@param]: Describe the parameter of this method (or
-procedure/function)
-* link:PreformattedTag[@preformatted]: Insert
-text using fixed-width font and preserving whitespace
-* @raises_:
-Describe the exception which may be raised by this method *
-link:ParamReturnsRaisesTag[@return, @returns]: Describe function's
-return value
-* @row_: Create a row in a table *
-..%20_@table:%20../TableTags[@rowHead]: Create a heading row in a table
-* @section_: Start new section inside introduction/conclusion *
-link:SeeAlsoTag[@seealso]: Create "See also" section for given item *
-..%20_@title:%20../IntroductionAndConclusion[@shorttitle]: Short title
-of introduction/conclusion
-* @table_: Create a table *
-link:TableOfContentsTag[@tableOfContents]: Insert table of contents
-into introduction/conclusion
-* @title_: Title of introduction/conclusion
-* link:TrueFalseNilTag[@true]: Insert the specially formatted text
-"true"
-* link:ListTags[@unorderedList]: Create unordered list *
-@value_: Description for enumerated value in description of it's
-enumerated type
+link:ListTags[@definitionList]:: Create definition list
+link:DeprecatedTag[@deprecated]:: Mark this item as deprecated
+link:ExcludeTag[@exclude]:: Exclude this item from documentation
+link:TrueFalseNilTag[@false]::Insert the specially formatted text "false"
+link:HtmlTag[@html]:: Insert the direct HTML code into HTML output
+link:ImageTag[@image]:: Include image file
+link:IncludeTag[@include]:: Include description from file
+link:IncludeCodeTag[@includeCode]:: Include Pascal code (like a longer code example) from file
+link:InheritedClassnameNameTag[@inherited]:: Insert the name of the ancestor class or member
+link:InheritedClassnameNameTag[@inheritedClass]:: Insert the name of the ancestor class
+link:BoldAndItalicTags[@italic]:: Format text using italic font
+link:ListTags[@item]:: Make list item
+link:ListTags[@itemLabel]:: Define a label for next item within definition list
+link:ListTags[@itemSetNumber]:: Change the number of next item inside ordered list
+link:ListTags[@itemSpacing]:: Control the vertical spacing between items of a list
+link:CreatedLastmodTag[@lastmod]:: Specify last modification date of this item
+link:LatexTag[@latex]:: Insert direct LaTeX code into LaTeX output
+link:LinkTag[@link]:: Insert a link to another item
+link:LongcodeTag[@longcode]:: Format argument as multiline Pascal code example (see also link:CodeTag[@code])
+link:MemberValueTag[@member]:: Specify description for a member (field, method, property) of a structure in description of this structure
+link:InheritedClassnameNameTag[@name]:: Insert the name of this item
+link:TrueFalseNilTag[@nil]:: Insert the specially formatted text "nil" here
+link:AutoLinkOption[@noAutoLink]:: Inside parameter of this tag auto-linking is never used
+link:AutoLinkOption[@noAutoLinkHere]:: Never auto-link to this item
+link:ListTags[@orderedList]:: Create ordered list
+link:ParamReturnsRaisesTag[@param]:: Describe the parameter of this method (or procedure/function)
+link:PreformattedTag[@preformatted]:: Insert text using fixed-width font and preserving whitespace
+link:ParamReturnsRaisesTag[@raises]:: Describe the exception which may be raised by this method
+link:ParamReturnsRaisesTag[@return, @returns]:: Describe function's return value
+link:TableTags[@row]:: Create a row in a table
+link:TableTags[@rowHead]:: Create a heading row in a table
+link:IntroductionAndConclusion[@section]:: Start new section inside introduction/conclusion
+link:SeeAlsoTag[@seealso]:: Create "See also" section for given item
+link:IntroductionAndConclusion[@shorttitle]:: Short title of introduction/conclusion
+link:TableTags[@table]:: Create a table
+link:TableOfContentsTag[@tableOfContents]:: Insert table of contents into introduction/conclusion
+link:IntroductionAndConclusion[@title]:: Title of introduction/conclusion
+link:TrueFalseNilTag[@true]:: Insert the specially formatted text "true"
+link:ListTags[@unorderedList]:: Create unordered list
+link:MemberValueTag[@value]:: Description for enumerated value in description of it's enumerated type
 
 Some other special @-constructs:
 
-* @-: Insert short dash. Usually you can simply write "-", no need to
-precede it with %22@%22, but in some special cases it's needed if you
-want to avoid creating en-dash or em-dash in the output. See
-link:WritingDocumentation[WritingDocumentation] for notes about
-en-dashes and em-dashes.
-* @(: Insert the opening parenthesis character.
-Usually you can simply write "(", no need to precede it with %22@%22,
-but in some special cases it's needed --- see
-link:TagsParametersMatching[TagsParametersMatching].
-* @): Insert the
-closing parenthesis character. Usually you can simply write ")", no need
-to precede it with %22@%22, but in some special cases it's needed ---
-see link:TagsParametersMatching[TagsParametersMatching].
+@-::
+Insert short dash. Usually you can simply write "-", no need to precede it with "@", but in some special cases it's needed if you want to avoid creating en-dash or em-dash in the output. See link:WritingDocumentation[WritingDocumentation] for notes about en-dashes and em-dashes.
+
+@(:: Insert the opening parenthesis character.
+Usually you can simply write "(", no need to precede it with "@", but in some special cases it's needed --- see link:TagsParametersMatching[TagsParametersMatching].
+
+@)::
+Insert the closing parenthesis character. Usually you can simply write ")", no need to precede it with "@", but in some special cases it's needed --- see link:TagsParametersMatching[TagsParametersMatching].

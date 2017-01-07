@@ -65,7 +65,7 @@ are nicely shown in the resulting documentation.
 
 ## [[comment-markers]] Comment markers
 
-You can use ..%20_CommentMarker:%20../CommentMarker[--marker option] if
+You can use link:CommentMarker[--marker option] if
 you want link:Home[PasDoc] to recognize only comments designated by
 some special markers.
 

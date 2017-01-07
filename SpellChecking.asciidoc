@@ -1,4 +1,4 @@
-Pasdoc can use ..%20_aspell:%20http://aspell.sourceforge.net/[Aspell] to
+Pasdoc can use http://aspell.sourceforge.net/[Aspell] to
 check the spelling of your descriptions. Just run pasdoc with the
 link:CommandLine[CommandLine] option --spell-check. The
 spell-checking will be done using the same language that you specified
@@ -20,7 +20,7 @@ You can also use the link:CommandLine[CommandLine] option
 IGNORE-WORDS-FILE-NAME is a file that contains words (one word per line)
 that should be ignored (i.e. not checked).
 
-..%20_aspell:%20http://aspell.sourceforge.net/[aspell] must be installed
+http://aspell.sourceforge.net/[aspell] must be installed
 and available in the search $PATH. Windows users can install aspell as
 part of http://www.cygwin.com/%5Bcygwin%5D, there is also a http://aspell.net/win32/[native Win32 version].
 
