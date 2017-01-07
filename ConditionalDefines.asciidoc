@@ -76,7 +76,7 @@ conditional per line, without any comments.
 Examples:
 
 ----
-pasdoc --conditionals c:sourcesmyconditionals.txt
+pasdoc --conditionals c:\sources\myconditionals.txt
 pasdoc --conditionals /home/me/pascal/myconditionals.txt
 ----
 

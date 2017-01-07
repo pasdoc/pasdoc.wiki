@@ -7,7 +7,8 @@ English).
 
 Then pasdoc will
 
-1. Write all the words that you mispelled to standard output, using warnings like +
+1. Write all the words that you mispelled to standard output, using warnings like
++
 ----
 Warning[2]: Word mispelled "foo"
 ----
@@ -22,7 +23,7 @@ that should be ignored (i.e. not checked).
 
 http://aspell.sourceforge.net/[aspell] must be installed
 and available in the search $PATH. Windows users can install aspell as
-part of http://www.cygwin.com/%5Bcygwin%5D, there is also a http://aspell.net/win32/[native Win32 version].
+part of http://www.cygwin.com/[cygwin], there is also a http://aspell.net/win32/[native Win32 version].
 
 See also: link:ToDoSpellChecking[ToDoSpellChecking].
 

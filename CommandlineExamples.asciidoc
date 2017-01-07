@@ -83,7 +83,7 @@ The first example will search for include files in the subdirectory
 "include" of your home directory (under Linux of course).
 
 The second example will search for include files in the directory
-"c:include".
+"c:\include".
 
 ## [[multiple-include-directives]] Multiple include directives
 
@@ -130,7 +130,7 @@ this script are added at that point to the link:Home[PasDoc]
 parameters.
 
 I want to use this for internal documentation, so I add protected
-members to the output using --visible-members=protected+. The \find
+members to the output using --visible-members=protected+. The `find
 source/ -iname '*.pas'` part is a Linux command to find all
 files named '*.pas'.
 
@@ -141,9 +141,9 @@ therefore use an abbreviations file, it contains the following line:
 johannes Johannes Berg <my@email.here>
 ----
 
-I imported some code into this project that used '**' as a marker, I do
-not use any marker, so I just want to ignore the** markers, and put it
-as a marker together with --marker-optional.
+I imported some code into this project that used '*\*' as a marker, I do
+not use any marker, so I just want to ignore the *\* markers, and put it
+as a marker together with `--marker-optional`.
 
 The title is in quotes completely because it contains spaces.
 
