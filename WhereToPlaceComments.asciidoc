@@ -221,9 +221,6 @@ type
   //< Description of TMyEnumType, *not* of meThree
 ----
 
-In preparation of an comment (description) editor, some changes to this
-policy seem desirable. (To be discussed...)
-
 See also: link:ReadDescriptionFromFile[External descriptions]
 
 # [[common-case-when-comments-are-not-meaningful-to-pasdoc]] Common case when comments are not meaningful to PasDoc

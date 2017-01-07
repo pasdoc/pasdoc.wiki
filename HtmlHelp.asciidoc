@@ -11,19 +11,26 @@ for more information on HTML Help.
 
 Short introduction how to use htmlhelp output:
 
-\1. [Optional] If you wish to use a custom help-contents file, specify a
-file name with the html-help-contents option. Each line of the file
+1. [Optional] If you wish to use a custom help-contents file, specify a
+file name with the `--html-help-contents` option. Each line of the file
 specifies an entry in the help contents. Each space or tab character at
 the beginning of a line increases the level of the item in the contents
 by 1. The remainder of the line comprises a title for the item, an "="
 character, and the link to which the item should be connected. For
-example: An Item = MyPage.html 2. Generate htmlhelp documentation with
-pasdoc with --format=htmlhelp. In addition to normal html files, pasdoc
+example: An Item = MyPage.html
+
+2. Generate htmlhelp documentation with
+pasdoc with `--format=htmlhelp`. In addition to normal html files, pasdoc
 will also output three files docs.hhc, docs.hhk and docs.hhp. You can
-change docs to something else with link:NameOption[--name option]. 3.
-http://msdn.microsoft.com/library/default.asp?url=/library/en-us/htmlhelp/html/hwMicrosoftHTMLHelpDownloads.asp[Download HTML Help Workshop] 4. Make docs.chm file:
-* Interactively: run
+change docs to something else with link:NameOption[--name option].
+
+3. http://msdn.microsoft.com/library/default.asp?url=/library/en-us/htmlhelp/html/hwMicrosoftHTMLHelpDownloads.asp[Download HTML Help Workshop]
+
+4. Make docs.chm file:
+** Interactively: run
 installed Html Help Workshop, open generated docs.hhp file, run "Compile
 HTML file" from toolbar
-* Or in batch mode: run hhc docs.hhp 5. And you
-have docs.chm file, that can be viewed with Html Help viewer.
+** Or in batch mode: run `hhc docs.hhp`
+
+5. And you
+have `docs.chm` file, that can be viewed with _Html Help_ viewer.
