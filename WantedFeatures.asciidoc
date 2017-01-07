@@ -44,9 +44,17 @@ ________________________________________________________________________________
 link:PasDoc[PasDoc] to group related identifiers that are documented
 by one comment:
 
-.... //Similar Procedures procedure ProcA1; procedure ProcA2; procedure
-ProcA3; //Another Set of Similar Procedures procedure ProcB1; procedure
-ProcB2; procedure ProcB3; ....
+[source,pascal]
+----
+//Similar Procedures
+procedure ProcA1;
+procedure ProcA2;
+procedure ProcA3;
+//Another Set of Similar Procedures
+procedure ProcB1;
+procedure ProcB2;
+procedure ProcB3;
+----
 
 --My main reasoning is that each procedure does not necessarily require
 individual documentation and it would be helpful if one comment caused
@@ -103,16 +111,29 @@ ________________________________________________________________________________
 --comments should be extracted if they are placed only right before
 declarations:
 
-.... Foo = class FBar: integer; //some comment public constructor
-Create; end; ....
+[source,pascal]
+----
+type
+  Foo = class
+    FBar: integer; //some comment
+  public
+    constructor Create;
+  end;
+----
 
 in this case "some comment" would be attached to Create and its' not
 very good
 
 --**Probably rejected**. There are people who prefer to write code like
 
-.... type Foo = class \{ My Field1 } public Field1: Integer; \{ My
-Method1 } public procedure Method1; end; ....
+[source,pascal]
+----
+type
+  Foo = class
+    { My Field1 } public Field1: Integer;
+    { My Method1 } public procedure Method1;
+  end;
+----
 
 So it's not so obvious that comments before "public" keyword shouldn't
 be assigned to the next field/method/property. The same argument goes
@@ -122,14 +143,11 @@ before a keyword) still assigned to the following item. Therefore we
 can't implement it. Unless it would be activated by some command-line
 option, like --assign-comments-rigorously. But
 
-\1. In the typical situation you can just place \{ } before an item that
-should stay without documentation 2. In the good documentation most
-items _have_ some documentation comment 3. There is other method to
-prevent pasdoc from using unwanted comment: see
-link:CommentMarker[CommentMarker]
+1. In the typical situation you can just place \{ } before an item that should stay without documentation
+2. In the good documentation most items _have_ some documentation comment
+3. There is other method to prevent pasdoc from using unwanted comment: see link:CommentMarker[CommentMarker]
 
-So I would say that there is no real need to implement this. Any
-arguments anyone ? – link:MichalisKamburelis[MichalisKamburelis]
+So I would say that there is no real need to implement this. Any arguments anyone ? – link:MichalisKamburelis[MichalisKamburelis]
 
 --I think, that above mentioned cases can be easily distinguished by the
 type of the comment: is it placed after code or on the separate line. It
@@ -191,8 +209,10 @@ optionally calculate correct line numbers and put those into the output
 the cache file and comparing it with the current on-disk timestamp. This
 should also expire any units that use this unit (which will
 automatically reparse descendent classes of classes in this unit that
-are defined in other units). __* implemented half of this (expires
-units, but not units that need the expired unit)__* implementing
+are defined in other units).
+* implemented half of this (expires
+units, but not units that need the expired unit)
+* implementing
 re-parsing is harder than it appears because units are not parsed in
 dependency order
 * ship files with defines from Delphi, Kylix and FPC
@@ -264,7 +284,9 @@ ________________________________________________________________________________
 I started doing this, now in GVClasses.dot and GVUses.dot graph nodes
 have proper href= attribute. So we can process them with
 
-.... dot -Tcmapx GVUses.dot dot -Tcmapx GVClasses.dot ....
+----
+dot -Tcmapx GVUses.dot dot -Tcmapx GVClasses.dot
+----
 
 Now we have to use output of above calls from dot inside HTML files,
 like GVClasses.html and GVUses.html, and we will have client-side image
@@ -306,8 +328,10 @@ link:ModelMaker[ModelMaker] exported diagrams). +
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 link:MichalisKamburelis[MichalisKamburelis]: For me, this splits to a couple of sensible requests:
 
-__* _Done_ I think that for including images, we should create new
-pasdoc tag, like @image(filename).__* _Done_ For including text at the
+
+* _Done_ I think that for including images, we should create new
+pasdoc tag, like @image(filename).
+* _Done_ For including text at the
 point of description, it could be useful to create a tag like
 @include(filename). Given file would be always interpreted as being
 written using normal pasdoc descriptions syntax (@-tags are interpreted,
@@ -356,8 +380,12 @@ ________________________________________________________________________________
 //< followed by // lines cannot be glued together – lines // are
 supposed to be attached to the next item. So
 
-.... procedure Item1; //< Description of Item1. // Description of Item2.
-procedure Item2; ....
+[source,pascal]
+----
+procedure Item1; //< Description of Item1.
+// Description of Item2.
+procedure Item2;
+----
 
 must be parsed correctly. That said, glueing multiple adjacent //< lines
 is sensible. Patches to implement this are welcome. –
@@ -368,9 +396,22 @@ would be to include a means of documenting the functions/procedures that
 can be called on a particular class. atm, link:PasDoc[PasDoc] will
 list all functions/procedures that a particular class _introduces_ - but
 there's no way of finding out what it's really capable of. For example,
-if you have: + .... type TClassOne = class(TComponent) public function
-MethodBase(): integer; end; TClassTwo = class(TClassOne) public function
-MethodSubclass(): integer; end; .... + The page for TClassTwo will list
+if you have:
++
+[source,pascal]
+----
+type
+  TClassOne = class(TComponent)
+  public
+    function MethodBase(): integer;
+  end;
+
+  TClassTwo = class(TClassOne)
+  public
+    function MethodSubclass(): integer;
+  end;
+----
++ The page for TClassTwo will list
 "link:MethodSubclass[MethodSubclass]", but give no indication that
 "link:MethodBase[MethodBase]" can also be called on this subclass.
 This makes working with link:PasDoc[PasDoc]'s output a lot more
@@ -487,14 +528,22 @@ link:JavaDoc[JavaDoc]) +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 --now I have to comment out vars like this:
 
-.... //very important variable var1: string; //another important var
-var2: integer; ....
+[source,pascal]
+----
+//very important variable
+var1: string;
+//another important var
+var2: integer;
+----
 
 it would be much more convenient to do it this way (especially when
 commenting a long list of vars / fields in a class): :
 
-.... var1: string; ///very important variable var2: integer; ///another
-important var ....
+[source,pascal]
+----
+var1: string; ///very important variable
+var2: integer; ///another important var
+----
 
 I.e. in this case we should take comments, lying _after_ declaration of
 course it needs special tag (like triple slash used in example). Or you
@@ -506,8 +555,11 @@ say, before declaration) and the ones that are placed after some code
 http://sourceforge.net/tracker/index.php?func=detail&aid=803026&group_id=4213&atid=354213[RFE 803026]. There the submitter suggested using "<" as the special
 character (i.e. your example would be like
 
-.... var1: string; //<very important variable var2: integer; //<another
-important var ....
+[source,pascal]
+----
+var1: string; //<very important variable
+var2: integer; //<another important var
+----
 
 and I would prefer using "<" than what you propose (using triple dash
 "/" or automatically assigning comments on the same line). That's
@@ -516,9 +568,14 @@ would allow me to use this feature in other situations. E.g. I like to
 see the initial unit's declaration line at the beginning of .pas file.
 Using this feature I could write
 
-.... unit MyUnit; \{< This is a documentation of MyUnit. It's possibly
+[source,pascal]
+----
+unit MyUnit; {< This is a documentation of MyUnit. It's possibly
 long, multiline, because I often put a lot of general comments about the
-unit here. } interface ... ....
+unit here. }
+
+interface
+----
 
 Patches to implement this are welcome. –
 link:MichalisKamburelis[MichalisKamburelis]
@@ -527,11 +584,7 @@ This is implemented now, see
 link:WhereToPlaceComments[WhereToPlaceComments] section about
 "Placing comments after the item" –
 link:MichalisKamburelis[MichalisKamburelis]
-________________________________________________________________________________________________________________________________________________________________________________
 
---____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-
---____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * Pure latex style vs wiki style: Provide english readable shortcuts for
 some of the tags that clutter sentences and confuse non-pasdoc users.
 For example (backquote)Clone could be equivalent to @link(Clone) -cuing

@@ -74,20 +74,12 @@ http://pasdoc.sipsolutions.net/?action=fullsearch&context=180&value=Note+that+th
 
 # [[change-version-number-and-svn-tagging]] Change version number and SVN tagging
 
-* change version of all packages in pasdoc/source/packages/ dir. Right
-now this means changing __* .../packages/lazarus/pasdoc_package.lpk__*
-all Delphi packages
+* change version of all packages in pasdoc/source/packages/ dir. Right now this means changing
+** .../packages/lazarus/pasdoc_package.lpk
+** all Delphi packages
 * change VERSION in pasdoc/Makefile
-* change
-PASDOC_VERSION and PASDOC_DATE in
-pasdoc/source/components/PasDoc_Versions.pas
-* Add a tag x.y.z to SVN.
-Use the command like +
-___________________________________________________________ .... svn
-copy https://svn.code.sf.net/p/pasdoc/code/trunk
- https://svn.code.sf.net/p/pasdoc/code/tags/X.Y.Z
- -m "Tagging the X.Y.Z release" ....
-___________________________________________________________
+* change PASDOC_VERSION and PASDOC_DATE in pasdoc/source/components/PasDoc_Versions.pas
+* Add a tag x.y.z to version control.
 
 # [[compile-and-test-pasdoc_gui]] Compile and test pasdoc_gui
 
@@ -95,60 +87,40 @@ ___________________________________________________________
 * Get latest stable Lazarus.
 
 * Compile link:PasDocGui[PasDocGui] from command-line using lazbuild:
-+ ___________________________________________________ .... lazbuild
-source/packages/lazarus/pasdoc_package.lpk lazbuild
-source/gui/pasdoc_gui.lpi ....
-___________________________________________________
-* Compile
-link:PasDocGui[PasDocGui] interactively, from within Lazarus.
-* Test
-pasdoc_gui: for basic test, open the project with pasdoc's autodoc
-source/autodoc/autodoc.pds and hit "Generate".
++
+----
+lazbuild source/packages/lazarus/pasdoc_package.lpk
+lazbuild source/gui/pasdoc_gui.lpi
+----
+* Compile link:PasDocGui[PasDocGui] interactively, from within Lazarus.
+* Test pasdoc_gui: for basic test, open the project with pasdoc's autodoc source/autodoc/autodoc.pds and hit "Generate".
 
-For platforms where pasdoc_gui is included in releases (currently this
-means Linux-x86, Darwin-x86, Win32) the make dist-... will automatically
-compile and include pasdoc_gui binary (using lazbuild to compile Lazarus
-package and project in batch mode).
+For platforms where pasdoc_gui is included in releases (currently this means Linux-x86, Darwin-x86, Win32) the make dist-... will automatically compile and include pasdoc_gui binary (using lazbuild to compile Lazarus package and project in batch mode).
 
 # [[recompile-and-archive-all-releases]] Recompile and archive all releases
 
-Use make dist-<os/arch>. This will do clean, then appropriate
-build-<compiler>-<os/arch>, then will produce archive named like
-pasdoc-<version>-<os/arch>. This is the archive you want to release on
-sourceforge.
+Use make dist-<os/arch>. This will do clean, then appropriate build-<compiler>-<os/arch>, then will produce archive named like pasdoc-<version>-<os/arch>. This is the archive you want to release on sourceforge.
 
-Source archive is made by make dist-src. It works by checking out from
-pasdoc SVN by X.Y.Z tag.
+Source archive is made by make dist-src. It works by checking out from pasdoc SVN by X.Y.Z tag.
 
 # [[release-files-using-sourceforge-file-release-system]] Release files using sourceforge file release system
 
 Notes:
 
-* Package name for archives with compiled version (created by
-make dist-<os/arch>) is _PasDoc os-arch_ (there's not much space, so the
-word "binary" doesn't fit anymore). Package name for source archive (the
-one created by make dist-src) is __PasDoc Sources__.
-* Release name
-(inside all packages) is just version number (e.g. __0.9.0__). *
-Remember to mark files that should be the default download on some
-systems (Linux, Windows). For Linux, mark 64-bit version to download by
-default, as 64-bit is more popular now.
-* Download the uploaded files
-and check md5sums, to be absolutely sure they are Ok.
+* Package name for archives with compiled version (created by make dist-<os/arch>) is _PasDoc os-arch_ (there's not much space, so the word "binary" doesn't fit anymore). Package name for source archive (the one created by make dist-src) is __PasDoc Sources__.
+* Release name (inside all packages) is just version number (e.g. __0.9.0__).
+* Remember to mark files that should be the default download on some systems (Linux, Windows). For Linux, mark 64-bit version to download by default, as 64-bit is more popular now.
+* Download the uploaded files and check md5sums, to be absolutely sure they are Ok.
 
 # [[final-things-to-do]] Final things to do
 
-* In our https://sourceforge.net/p/pasdoc/bugs/[bugs tracker], add a
-group _x.y.z_
-* It's a good idea to upload
-link:PasDocAutoDoc[PasDocAutoDoc] at this time, like this:
+* In our https://sourceforge.net/p/pasdoc/bugs/[bugs tracker], add a group _x.y.z_
+* It's a good idea to upload link:PasDocAutoDoc[PasDocAutoDoc] at this time, like this:
 +
-_________________________________________________
-....
+----
 cd pasdoc/source/autodoc/
 make clean public upload SF_USERNAME=my_user_name
-....
-_________________________________________________
+----
 * Send mail about release to our pasdoc-main mailing list.
 * https://sourceforge.net/p/pasdoc/news/[Submit news item] _PasDoc x.y.z released_
 * Announce new release on http://freshcode.club/projects/pasdoc.
@@ -157,14 +129,13 @@ _________________________________________________
 * Send an update to http://directory.fsf.org/project/pasdoc/[FSF directory].
 * Prepare for next release: ChangeLog file should start with line
 +
-___________________________________________________________________
-.... [Next release -- release date and new version number unknown yet...] ....
-____________________________________________________________________
+----
+[Next release -- release date and new version number unknown yet...]
+----
 
 Really, really large and significant improvements may be signalled by
 changing the project's description:
 
 * on https://sourceforge.net/projects/pasdoc/[SF project page]
-
 * on http://wiki.lazarus.freepascal.org/Projects_using_Lazarus#PasDoc[Lazarus wiki "Projects Using Lazarus" page]
 * on https://www.ohloh.net/p/PasDoc[ohloh page]

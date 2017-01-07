@@ -17,21 +17,27 @@ you use overloaded routines, see link:ToDo[ToDo] page.
 Duplicate names occur when two units define - for example - the same
 class. Lets take this example:
 
-.... unit A;
+[source,pascal]
+----
+unit A;
 
 interface::
   TTest = class end;
 
-implementation end. ....
+implementation end.
+----
 
 and
 
-.... unit B;
+[source,pascal]
+----
+unit B;
 
 interface::
   TTest = class(TComponent) end;
 
-implementation end. ....
+implementation end.
+----
 
 Now we have two different TTest classes. The documentation to them is
 generated properly, however the links in other files are not always

@@ -22,14 +22,22 @@ browser window width (e.g. in case of browsing html output in web
 browser) or page width (e.g. in case of pdf or ps files generated from
 latex file). E.g. following two documentation comments are equivalent:
 
-.... \{ This is documentation for my class with a lot of silly
-whitespace. } TMyClass = class ... ....
+[source,pascal]
+----
+{ This
+  is
+  documentation          for           my             class
+  with a lot of silly whitespace. }
+TMyClass = class
+----
 
 and :
 
-.... \{ This is documentation for my class with a lot of silly
-whitespace. } TMyClass = class ... ....
-______________________________________________________________________
+[source,pascal]
+----
+{ This is documentation for my class with a lot of silly whitespace. }
+TMyClass = class
+----
 
 ## [[paragraphs]] Paragraphs
 
@@ -41,8 +49,13 @@ paragraphs larger by inserting more empty lines between them).
 
 Example:
 
-.... \{ 1st paragraph. 2nd paragraph. } TMyClass = class ... ....
-__________________
+[source,pascal]
+----
+{ 1st paragraph.
+
+  2nd paragraph. }
+TMyClass = class
+----
 
 ## [[dashes]] Dashes
 
@@ -81,12 +94,17 @@ with three slashes and use HTML-like tags. See
 http://delphi.wikia.com/wiki/Help_insight. An example straight from that
 page:
 
-.... /// <summary>parses the commandline</summary> /// <param
-name="CmdLine"> is a string giving the commandline. /// NOTE: Do not
-pass System.CmdLine since it contains the /// program's name as the
-first "parameter". /// If you want to parse the commandline as passed by
-/// windows, call the overloaded Parse method without /// parameters. It
-handles this.</param> procedure Parse(const _CmdLine: string); ....
+[source,pascal]
+----
+/// <summary>parses the commandline</summary>
+/// <param name="CmdLine"> is a string giving the commandline.
+/// NOTE: Do not pass System.CmdLine since it contains the
+/// program's name as the first "parameter".
+/// If you want to parse the commandline as passed by
+/// windows, call the overloaded Parse method without
+/// parameters. It handles this.</param>
+procedure Parse(const _CmdLine: string);
+----
 
 '''''
 

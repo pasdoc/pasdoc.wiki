@@ -4,21 +4,37 @@ http://phpdoc.org[PHPDoc]. This is not a very important feature.
 
 See a sample:
 
-.... \{__*__ This unit do something. Yes! realy!! *} ....
+[source,pascal]
+----
+{**
+*  This unit do something. Yes! realy!!
+*}
+----
 
 with this comment, the decription will be:
 
-.... * This unit do something. Yes! realy!! * ....
+----
+* This unit do something. Yes! realy!! *
+----
 
 With the feature, the '*' at begining and end of lines will be skiped
 and the result will be
 
-.... This unit do something. Yes! realy!! ....
+----
+This unit do something. Yes! realy!!
+----
 
 Another sample
 
-.... \{************************ * This unit do something. Yes! realy!! **************************} ....
+[source,pascal]
+----
+{************************
+* This unit do something. Yes! realy!!
+**************************}
+----
 
 Here, the result will be
 
-.... This unit do something. Yes! realy!! ....
+----
+This unit do something. Yes! realy!!
+----

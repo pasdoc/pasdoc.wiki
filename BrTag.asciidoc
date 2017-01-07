@@ -3,9 +3,16 @@ or \\ in link:LatexOutput[LatexOutput].
 
 Example:
 
-.... \{ 1st paragraph. @br Second line of 1st paragraph. 2nd paragraph.
-Blah blah blah. 3rd paragraph. @br Second line of 3rd paragraph. }
-procedure TestLineBreak; ....
+[source,pascal]
+----
+{ 1st paragraph. @br Second line of 1st paragraph.
+
+  2nd paragraph. Blah blah blah.
+
+  3rd paragraph. @br
+  Second line of 3rd paragraph. }
+procedure TestLineBreak;
+----
 
 See
 http://pasdoc.sourceforge.net/correct_tests_output/html/ok_line_break.html[pasdoc output for this example].

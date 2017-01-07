@@ -263,21 +263,25 @@ one of public, published, etc.) or within the same record.
 should probably add additional constraints that can be removed in the
 future (but removing them now would be problematic, i.e. it's difficult
 to design nice docs when you want to mix e.g. some type + some const +
-some procedure in one group): __* global procedures and functions may be
-grouped__* constants may be grouped +
-________________________________________________________________ (so you
-can't e.g. mix procedures with constants in _one_ group)
-________________________________________________________________ __*
-properties and methods of the same class within the same access
+some procedure in one group):
+* global procedures and functions may be
+grouped
+* constants may be grouped
++
+(so you can't e.g. mix procedures with constants in _one_ group)
+* properties and methods of the same class within the same access
 specifier may be grouped. TODO: Maybe we should forbid grouping
 properties with methods in one group ? It would ease the task of
-generating docs.__* link:DoDi[DoDi]: grouping properties together
+generating docs.
+* link:DoDi[DoDi]: grouping properties together
 with their read/write specifiers, i.e. fields or get/set methods. This
-can be done (or supported) by the parser. __* link:DoDi[DoDi]:
+can be done (or supported) by the parser.
+* link:DoDi[DoDi]:
 grouping events together, could be done by @@groupwith like means.
 Remember that such declarations do not necessarily occur in contiguous
 blocks, and each one consists of a field, a property, and an event
-handler type.__* link:DoDi[DoDi]: When we continue to implement new
+handler type.
+* link:DoDi[DoDi]: When we continue to implement new
 syntactical features, like local types or variables in classes, or
 declarations of records in records, or parameter lists, then we have to
 face _nested_ scopes in places, where the generators currently do not
@@ -436,20 +440,14 @@ Note that we can't diectly borrow ideas from
 http://www.maplefish.com/todd/aft.html[aft] because aft uses tab
 character to mark various things. But people are often uncomfortable
 with using tab characters in Pascal source files. So for pasdoc, tab
-character must always mean "just some whitespace". *
-link:AutoLinkOption[Auto-linking] may be treated as some form of
+character must always mean "just some whitespace".
+* link:AutoLinkOption[Auto-linking] may be treated as some form of
 wiki-like syntax (shortcut for @link). But it is activated by different
 command-line option, --auto-link, and can be locally deactivated by
 @noLink tag.
-* Programs that we could borrow some ideas from: __*
-http://txt2tags.sourceforge.net/[txt2tags]. My favourite standalone
-text formatter. I practically stopped using LaTeX right now, I prefer
-writing in txt2tags markup. It's also better than aft because it doesn't
-make problems when you don't write in ISO-8859-1 character set (but e.g.
-in ISO-8859-2 set that includes Polish chars).__*
-http://www.lrde.epita.fr/people/theo/html/ocaml_ref/manual029.html[ocamldoc].
-pasdoc equivalent for ocaml. ocamldoc has some nice bits of wiki-like
-syntax for some things, e.g. for lists.
+* Programs that we could borrow some ideas from:
+** http://txt2tags.sourceforge.net/[txt2tags]. My favourite standalone text formatter. I practically stopped using LaTeX right now, I prefer writing in txt2tags markup. It's also better than aft because it doesn't make problems when you don't write in ISO-8859-1 character set (but e.g. in ISO-8859-2 set that includes Polish chars).
+** http://www.lrde.epita.fr/people/theo/html/ocaml_ref/manual029.html[ocamldoc]. pasdoc equivalent for ocaml. ocamldoc has some nice bits of wiki-like syntax for some things, e.g. for lists.
 
 '''''
 
@@ -544,8 +542,10 @@ Conversion of every page goes like:
 page content in _any_ way at this point, only make absolute equivalent
 of the phpwiki version.
 * while I'm at it, make sure that most pages
-have nice WikiNames: __* all command-line option pages have names like
-XxxOption__* all @-tag pages have names like XxxTag _* "template
+have nice WikiNames:
+* all command-line option pages have names like
+XxxOption
+* all @-tag pages have names like XxxTag _* "template
 documentation" page renamed to
 link:TemplateDocumentation[TemplateDocumentation]_ editing comment is
 "converted from phpwiki"

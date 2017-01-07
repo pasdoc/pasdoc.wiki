@@ -51,10 +51,13 @@ ______________________ Include file as footer ______________________ *
 -H, --header_ + ______________________ Include file as header
 ______________________
 * -O, --format + ______________ Output format:
-______________ __* html (see link:HtmlOutput[HtmlOutput])__* htmlhelp
-(see HtmlHelp_) __* latex (see link:LatexOutput[LatexOutput])__*
-latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput]) _* simplexml
-(in development version only, will be included in next release)_
+______________
+* html (see link:HtmlOutput[HtmlOutput])
+* htmlhelp
+(see HtmlHelp_)
+* latex (see link:LatexOutput[LatexOutput])
+* latex2rtf (see link:Latex2RtfOutput[Latex2RtfOutput])
+* simplexml_
 link:OutputOption[-E, --output] + ___________________ Specify output
 path ___________________
 * link:ExcludeGeneratorOption[-X,
@@ -67,8 +70,7 @@ ________________________________
 --language] + ___________________ Set output language
 ___________________
 * --staronly_ +
-_____________________________________________ Parse only \{**, (*** and
-//__* style comments _______________________________________________
+_____________________________________________ Parse only \{**, (*** and //** style comments _______________________________________________
 --marker_ +
 _________________________________________________________________________________________________________________________________
 Parse only \{<marker>, (__<marker> and //<marker> comments. Overrides

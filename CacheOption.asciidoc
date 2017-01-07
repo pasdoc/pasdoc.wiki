@@ -17,7 +17,9 @@ on command line, so pasdoc will work faster.
 I'm doing a large documentation for my 77 units. I'm generating
 documentation for them using command like
 
-.... pasdoc --format html --cache-dir pasdoc-cache/ ... ....
+----
+pasdoc --format html --cache-dir pasdoc-cache/ ...
+----
 
 (where "..." means "other options", specifying units to process etc.)
 Generating documentation for the first time takes 43 seconds. Pasdoc
@@ -71,7 +73,12 @@ information specific to a documentation output format. This means that
 you cannot use the same cache files e.g. when generating html output_
 and link:LatexOutput[LaTeX output]. That's the reason why I used
 directory pasdoc-cache/html/ in my example above. If I would do a latex
-documentation now, I would use command-line + .... pasdoc --format latex
---cache-dir pasdoc-cache/latex/ ... .... + Actually, I'm using a bash
-script that does something like : + .... pasdoc --format
-"$OUTPUT_FORMAT" --cache-dir pasdoc-cache/"$OUTPUT_FORMAT"/ ... ....
+documentation now, I would use command-line +
+----
+pasdoc --format latex --cache-dir pasdoc-cache/latex/ ...
+----
++ Actually, I'm using a bash
+script that does something like : +
+----
+pasdoc --format "$OUTPUT_FORMAT" --cache-dir pasdoc-cache/"$OUTPUT_FORMAT"/ ...
+----

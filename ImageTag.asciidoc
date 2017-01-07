@@ -3,8 +3,12 @@
 You can use @image link:SupportedTags[tag] to include in the output a
 given image file. For example:
 
-.... \{ Diagram below shows how this procedure works:
-@image(diagram.png) } procedure DoSomething; ....
+[source,pascal]
+----
+{ Diagram below shows how this procedure works:
+  @image(diagram.png) }
+procedure DoSomething;
+----
 
 File diagram.png must exist when you call pasdoc. It will be copied by
 pasdoc to the output directory.
@@ -41,34 +45,27 @@ best image format for each output.
 
 For example you can write
 
-.... \{ Diagram below shows how this procedure works: @image(diagram.eps
-diagram.pdf diagram.png) } procedure DoSomething; ....
+[source,pascal]
+----
+{ Diagram below shows how this procedure works:
+  @image(diagram.eps diagram.pdf diagram.png) }
+procedure DoSomething;
+----
 
 and this means that
 
-* diagram.eps will be used by latex program when making dvi from
-pasdoc's link:LatexOutput[LatexOutput].
-* diagram.pdf will be used by
-pdflatex program when making pdf from pasdoc's
-link:LatexOutput[LatexOutput].
-* diagram.png will be used in pasdoc's
-link:HtmlOutput[HtmlOutput].
+* diagram.eps will be used by latex program when making dvi from pasdoc's link:LatexOutput[LatexOutput].
+* diagram.pdf will be used by pdflatex program when making pdf from pasdoc's link:LatexOutput[LatexOutput].
+* diagram.png will be used in pasdoc's link:HtmlOutput[HtmlOutput].
 
 ## [[detailed-rules]] Detailed rules
 
 The precise rules when choosing image for each output format are as
 follows:
 
-* For link:HtmlOutput[HtmlOutput], the first specifed image that is
-neither EPS nor PDF will be used.
-* For pdf section in
-link:LatexOutput[LatexOutput], the first specifed image that is in
-PDF format will be used. If no such image is available, then the first
-specifed image that is in JPEG or PNG format will be used.
-* For non-pdf
-section in link:LatexOutput[LatexOutput] (processed by normal latex
-program, htlatex etc.), the first specifed image that is in EPS format
-will be used.
+* For link:HtmlOutput[HtmlOutput], the first specifed image that is neither EPS nor PDF will be used.
+* For pdf section in link:LatexOutput[LatexOutput], the first specifed image that is in PDF format will be used. If no such image is available, then the first specifed image that is in JPEG or PNG format will be used.
+* For non-pdf section in link:LatexOutput[LatexOutput] (processed by normal latex program, htlatex etc.), the first specifed image that is in EPS format will be used.
 
 If any case, if no image in the preferred format will be supplied,
 pasdoc will choose just the first image on the list.

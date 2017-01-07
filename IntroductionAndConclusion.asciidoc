@@ -6,13 +6,18 @@ special pages to your documentation.
 
 Create a file named introduction.txt with contents like
 
-.... @shorttitle(Intro) @title(General introduction to my source code)
+----
+@shorttitle(Intro)
+@title(General introduction to my source code)
 
-Some text describing your source code. ....
+Some text describing your source code.
+----
 
 Then call pasdoc like this
 
-.... pasdoc --introduction=introduction.txt ... ....
+----
+pasdoc --introduction=introduction.txt ...
+----
 
 In HTML output you will get an additional page introduction.html in your
 documentation, with contents based on the introduction.txt file. On the
@@ -35,26 +40,24 @@ documentation. Also, you can create links _to_ the
 introduction/conclusion by specifying the introduction/conclusion
 filename (without extension) as the link target, e.g.
 
-.... @link(introduction) ....
+----
+@link(introduction)
+----
 
 # [[special-tags]] Special tags
 
 Some special @-tags are allowed only in introduction/conclusion files:
 
-* @shorttitle: In HTML output, the argument is the text used in
-navigation frame to link to the introduction and conclusion. In LaTeX
-output, this tag is ignored.
-* @title: This is the title of
-introduction/conclusion. In HTML output, the argument is the top level
-heading at the beginning of the page for the introduction and
-conclusion. In LaTeX output, the argument is the chapter's title. *
-@section(HeadingLevel AnchorName Section title): This starts a new
-section. __* _HeadingLevel_ is used to indicate section nesting. It must
+* @shorttitle: In HTML output, the argument is the text used in navigation frame to link to the introduction and conclusion. In LaTeX output, this tag is ignored.
+* @title: This is the title of introduction/conclusion. In HTML output, the argument is the top level heading at the beginning of the page for the introduction and conclusion. In LaTeX output, the argument is the chapter's title.
+* @section(HeadingLevel AnchorName Section title): This starts a new section.
+*  _HeadingLevel_ is used to indicate section nesting. It must
 be an integer >= 1. E.g. in link:HtmlOutput[HtmlOutput] HeadingLevel
 = 1 results in <h2>Section title</h2>, HeadingLevel = 2 results in
 <h3>Section title</h3> etc. In link:LatexOutput[LatexOutput]
 HeadingLevel = 1 results in \section\{Section title} , HeadingLevel = 2
-results in \subsection\{Section title} etc.__* _AnchorName_ may be used
+results in \subsection\{Section title} etc.
+*  _AnchorName_ may be used
 to link to a given section (from the introduction/conclusion files or a
 Pascal items descriptions) using a LinkTag_. Allowed AnchorNames are
 valid Pascal identifiers (first character is an underscore or a letter,
