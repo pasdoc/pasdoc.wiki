@@ -18,4 +18,4 @@ written). Last but not least, subdirectory tests/todo/ already contains
 some tests for known bugs, that are pending to be fixed.
 
 See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/README[tests/README in pasdoc sources].
+https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/README[tests/README in pasdoc sources].

@@ -7,9 +7,15 @@ description.
 
 Example:
 
-.... type \{ @abstract(This class does some very useful thing.) With the
-help of this class you can ... (more text that describes how very very
-useful is this class follows). } TMyClass = class ... ....
+[source,pascal]
+----
+type
+  { @abstract(This class does some very useful thing.)
+    With the help of this class you can ...
+    (more text that describes how very very
+    useful is this class follows). }
+  TMyClass = class ...
+----
 
 The abstract text will appear in the overview section of the
 documentation (if the document format supports this overview section),

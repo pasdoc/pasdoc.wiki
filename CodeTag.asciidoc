@@ -4,5 +4,7 @@ output.
 
 Example:
 
-.... \{ Declare your variables like @code(var SomeVariable: SomeType;) }
-....
+[source,pascal]
+----
+{ Declare your variables like @code(var SomeVariable: SomeType;) }
+----

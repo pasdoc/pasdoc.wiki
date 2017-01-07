@@ -74,22 +74,6 @@ not preceeded by file:///).
 
 As you can see there are some flaws in Endsheet. Let me add some more:
 
-* The short descriptions of pages (displayed under page titles on
-results page) are useless. E.g. they start with text like
-Class TTexDocGeneratorDescriptionHierarchyFieldsMethodsPropertiesUnit ....
-Partially this is Endsheet stupidity (it glues words together, even
-though they are in separate table cells in HTML file). + But a
-description like
-Class TTexDocGenerator Description Hierarchy Fields Methods Properties Unit ...
-would also he hardly useful. And this time it's not the fault of
-Endsheet. These are just the first words in each html file... This can
-be solved only by generating index data in pasdoc.
-* Links with anchors
-(you know, page.html#anchor) are not indexed as separate URLs. In fact,
-Endsheet does not understand the anchors concept -- it seems that
-Endsheet simply tries to open a file with # in the filename, and of
-course fails. Anyway, it's negotiable whether Endsheet could generate
-something sensible for anchors anyway, since Endsheet must deal with
-general HTML pages. However, in the case of pasdoc pages, anchors divide
-a page into logical pieces. So this is again something that can be
-solved only by generating index data in pasdoc.
+* The short descriptions of pages (displayed under page titles on results page) are useless. E.g. they start with text like `Class TTexDocGeneratorDescriptionHierarchyFieldsMethodsPropertiesUnit` ... Partially this is Endsheet stupidity (it glues words together, even though they are in separate table cells in HTML file).
++ But a description like `Class TTexDocGenerator Description Hierarchy Fields Methods Properties Unit` ... would also he hardly useful. And this time it's not the fault of Endsheet. These are just the first words in each html file... This can be solved only by generating index data in pasdoc.
+* Links with anchors (you know, page.html#anchor) are not indexed as separate URLs. In fact, Endsheet does not understand the anchors concept -- it seems that Endsheet simply tries to open a file with # in the filename, and of course fails. Anyway, it's negotiable whether Endsheet could generate something sensible for anchors anyway, since Endsheet must deal with general HTML pages. However, in the case of pasdoc pages, anchors divide a page into logical pieces. So this is again something that can be solved only by generating index data in pasdoc.

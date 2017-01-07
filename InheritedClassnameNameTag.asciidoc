@@ -18,5 +18,8 @@ description).
 
 Example:
 
-.... \{ @name is a method of @classname which overrides the method
-@inherited to do something completely different... } ....
+[source,pascal]
+----
+{ @name is a method of @classname which overrides the method
+  @inherited to do something completely different... }
+----

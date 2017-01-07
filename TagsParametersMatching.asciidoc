@@ -2,9 +2,13 @@ When you surround @-tags parameters in parentheses, then the end of the
 parameters is understood to be at the __matching closing parenthesis__.
 For example the following will be interpreted by pasdoc as you expect:
 
-.... \{ Call this procedure as Foo(1, 'some_string'). @italic(This is an
-italic text.) @italic( @code(This is a code text (that is also italic).)
-) } procedure Foo(A: Integer; const S: string); ....
+[source,pascal]
+----
+{ Call this procedure as Foo(1, 'some_string').
+  @italic(This is an italic text.)
+  @italic( @code(This is a code text (that is also italic).) ) }
+procedure Foo(A: Integer; const S: string);
+----
 
 In the example above
 
@@ -21,8 +25,11 @@ about this. However, there are rare situations when you would really
 like to write unmatched parentheses in the output. Consider the
 following example:
 
-.... \{ @italic(This procedure writes the ) character.) } procedure
-WriteClosingParenthesis; ....
+[source,pascal]
+----
+{ @italic(This procedure writes the ) character.) }
+procedure WriteClosingParenthesis;
+----
 
 This example does not work as expected, because the first closing
 parenthesis indicates the end of @italic tag. So this example generates
@@ -33,5 +40,8 @@ __not matched with any preceeding opening parenthesis and it should just
 produce closing parenthesis in the pasdoc output__. So the fixed version
 of example above is
 
-.... \{ @italic(This procedure writes the @) character.) } procedure
-WriteClosingParenthesis; ....
+[source,pascal]
+----
+{ @italic(This procedure writes the @) character.) }
+procedure WriteClosingParenthesis;
+----

@@ -5,5 +5,8 @@ formatted as code (in a monospaced font).
 
 Example:
 
-.... \{: This function returns @true on success, @false otherwise. }
-function SomeBoolFunc: boolean; ....
+[source,pascal]
+----
+{ This function returns @true on success, @false otherwise. }
+function SomeBoolFunc: boolean;
+----

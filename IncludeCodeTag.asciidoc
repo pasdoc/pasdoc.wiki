@@ -8,9 +8,13 @@ your example code by compiling it.
 For example, consider you want to document a function LoadImage in your
 unit. You can write:
 
-.... \{ Loads the image from file, creating new TImage instance.
-Remember to free it later. Example usage:
-@includeCode(load_image_example.pas) } function LoadImage: TImage; ....
+[source,pascal]
+----
+{ Loads the image from file, creating new TImage instance.
+  Remember to free it later. Example usage:
+  @includeCode(load_image_example.pas) }
+function LoadImage: TImage;
+----
 
 The load_image_example.pas is a normal Pascal program showing the usage
 of the LoadImage function.
@@ -18,13 +22,11 @@ of the LoadImage function.
 You can include multiple source code files (place each filename on a
 separate line), they will simply be glued together. Like this:
 
-.... @includeCode( demo1.dpr demo2.dpr ) ....
+----
+@includeCode( demo1.dpr demo2.dpr )
+----
 
 Related tags:
 
-* If you want to include an external file that is not a Pascal code (but
-may contain description using more link:PasDoc[PasDoc] @tags) then
-use link:IncludeTag[@include] tag instead.
-* If you want to show a
-multi-line Pascal code inside the documentation, but don't want to place
-it a separate file, then use link:LongcodeTag[@longCode] tag instead.
+* If you want to include an external file that is not a Pascal code (but may contain description using more link:PasDoc[PasDoc] @tags) then use link:IncludeTag[@include] tag instead.
+* If you want to show a multi-line Pascal code inside the documentation, but don't want to place it a separate file, then use link:LongcodeTag[@longCode] tag instead.

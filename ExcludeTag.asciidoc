@@ -8,6 +8,15 @@ it's items will be excluded.
 
 Example:
 
-.... \{ @exclude } type TSomeHiddenClass = class ... end; type
-TSomePartlyHiddenClass = class public \{ @exclude } procedure
-SomeHiddenMethod; end; ....
+[source,pascal]
+----
+type
+  { @exclude }
+  TSomeHiddenClass = class ... end;
+
+  TSomeVisibleClass = class
+  public
+    { @exclude }
+    procedure SomeHiddenMethod;
+  end;
+----

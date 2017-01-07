@@ -11,15 +11,25 @@ change display name of a link).
 
 For example, consider this code:
 
-.... \{ This works like procedure @link(Bar). } procedure Foo; \{ This
-works like procedure @link(Foo). } procedure Bar; ....
+[source,pascal]
+----
+{ This works like procedure @link(Bar). }
+procedure Foo;
+{ This works like procedure @link(Foo). }
+procedure Bar;
+----
 
 You could use --auto-link option and write just
 
-.... \{ This works like procedure Bar. } procedure Foo; \{ This works
-like procedure Foo. } procedure Bar; ....
+[source,pascal]
+----
+{ This works like procedure Bar. }
+procedure Foo;
+{ This works like procedure Foo. }
+procedure Bar;
+----
 
-Identifiers Bar and Foo will be automatically turned into links.
+Identifiers `Bar` and `Foo` will be automatically turned into links.
 
 # [[noautolinkhere-tag]] @noAutoLinkHere tag
 
@@ -34,17 +44,28 @@ link:LinkTag[@link tag] to link to this item.
 
 Example:
 
-.... \{ @noAutoLinkHere } procedure This; \{ This is a nice description
-of Foo. The word "this" is not automatically turned into a link, because
-of @@noAutoLinkHere tag in the description of @link(This) item. }
-procedure Foo; ....
+[source,pascal]
+----
+{ @noAutoLinkHere }
+procedure This;
+
+{ This is a nice description of Foo.
+  The word "this" is not automatically turned into a link,
+  because of @@noAutoLinkHere tag in the description of
+  @link(This) item. }
+procedure Foo;
+----
 
 # [[auto-link-exclude-option]] --auto-link-exclude option
 
 Use like --auto-link-exclude=FILENAME, where FILENAME is an existing
 file that contains one identifier name per line. For example,
 
-.... This Create Destroy ....
+----
+This
+Create
+Destroy
+----
 
 Identifiers specified in this file will never be automatically linked by
 pasdoc. This is the equivalent to writing @noAutoLinkHere tag at each
@@ -58,10 +79,11 @@ of linking to class constructor / destructor.
 Following the above reasoning, you may even want to put all normal
 English words on your exclusion list by using
 
-.... --auto-link-exclude=/usr/share/dict/american-english ....
+----
+--auto-link-exclude=/usr/share/dict/american-english
+----
 
-(assuming you live on Unix system with appropriate dictionary file
-installed).
+(assuming you live on Unix system with appropriate dictionary file installed).
 ______________________________________________________________________________
 
 # [[noautolink-tag]] @noAutoLink tag
@@ -74,9 +96,16 @@ auto-linked inside.
 
 Example:
 
-.... \{ } procedure This; \{ @noAutoLink( This is a nice description of
-Foo. The word "this" is not automatically turned into a link, because
-this text is within the @@noAutoLink tag.) } procedure Foo; ....
+[source,pascal]
+----
+{ }
+procedure This;
+
+{ @noAutoLink( This is a nice description of Foo.
+  The word "this" is not automatically turned into a link, because
+  this text is within the @@noAutoLink tag.) }
+procedure Foo;
+----
 
 The whole idea of auto-linking is that you will have to seldom use
 @noAutoLink and @noAutoLinkHere tags, but on the other hand you will
@@ -92,8 +121,9 @@ When you request verbosity >= 3 (by link:CommandLine[CommandLine]
 option --verbosity) you will see informational messages from pasdoc
 about what identifiers were auto-linked. They will look like this:
 
-.... Info[3]: Automatically linked identifier "foo" (in description of
-"bar") ....
+----
+Info[3]: Automatically linked identifier "foo" (in description of "bar")
+----
 
 These messages may be useful to you when you want to make sure that you
 don't have to wrap any additional text inside @noAutoLink or put
@@ -105,12 +135,19 @@ When you write the name of your current item, then (with auto-linking
 turned on) it will be treated like you used @name tag. Consider this
 example:
 
-.... \{ MyProcedure is a very useful procedure. } procedure MyProcedure;
-....
+[source,pascal]
+----
+{ MyProcedure is a very useful procedure. }
+procedure MyProcedure;
+----
 
 With auto-linking turned on, this example is equivalent to
 
-.... \{ @name is a very useful procedure. } procedure MyProcedure; ....
+[source,pascal]
+----
+{ @name is a very useful procedure. }
+procedure MyProcedure;
+----
 
 So the text "MyProcedure" will be specially formatted in the output
 (usually using some fixed-width font).

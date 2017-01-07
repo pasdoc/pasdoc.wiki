@@ -72,10 +72,5 @@ into introduction or conclusion
 
 # [[more-examples]] More examples
 
-* See the
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_introduction_conclusion.pas[test unit of this feature] and the
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_introduction.txt[accompanying test introduction file] and the
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_introduction_conclusion/[HTML output of this test unit and introduction].
-* See also
-link:PasDocAutoDoc[PasDocAutoDoc] -- there's an "Overview" page
-included, and it was generated using --introduction command-line option.
+* See the https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/ok_introduction_conclusion.pas[test unit of this feature] and the https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/ok_introduction.txt[accompanying test introduction file] and the http://pasdoc.sourceforge.net/correct_tests_output/html/ok_introduction_conclusion/[HTML output of this test unit and introduction].
+* See also link:PasDocAutoDoc[PasDocAutoDoc] -- there's an "Overview" page included, and it was generated using --introduction command-line option.

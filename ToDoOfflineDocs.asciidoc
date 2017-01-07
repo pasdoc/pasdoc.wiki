@@ -26,8 +26,8 @@ What do we want:
 be moved to wiki. This is __almost done__, but if someone has time, it
 could be worthy to carefully browse docs/pasdoc.tex and check if indeed
 every relevant content is available in wiki. See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.html[HTML version] and
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/docs/pasdoc.pdf[PDF version] of old docs.
+https://raw.githubusercontent.com/michaliskambi/pasdoc/master/docs/pasdoc.html[HTML version] and
+https://raw.githubusercontent.com/michaliskambi/pasdoc/master/docs/pasdoc.pdf[PDF version] of old docs.
 * Finish Johannes' text_latex.py and appropriately
 hack default moinmoin text/html formatter, see
 (https://sourceforge.net/mailarchive/message.php?msg_id=12116441[Johannes mail about this] and

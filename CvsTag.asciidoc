@@ -6,10 +6,16 @@ used as if it was specified in link:CreatedLastmodTag[@lastmod tag].
 
 Example:
 
-.... \{ @cvs($Date: 2003/05/20 20:45:05 $) @cvs($Author: Thomas Mueller
-<some@email.here> $) } ....
+[source,pascal]
+----
+{ @cvs($Date: 2003/05/20 20:45:05 $)
+  @cvs($Author: Thomas Mueller <some@email.here> $) }
+----
 
 For link:PasDoc[PasDoc] this is equivalent to
 
-.... \{ @lastmod(2003/05/20 20:45:05) @author(Thomas Mueller
-<some@email.here>) } ....
+[source,pascal]
+----
+{ @lastmod(2003/05/20 20:45:05)
+  @author(Thomas Mueller <some@email.here>) }
+----

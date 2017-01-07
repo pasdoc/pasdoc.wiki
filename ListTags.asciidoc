@@ -17,11 +17,17 @@ nesting depth.
 
 ## [[simple-example]] Simple example
 
-.... \{ The FormatString allows you to use special %-markers to
-designate where to insert Args items. @unorderedList( @item(%s inserts a
-string) @item(%d inserts an integer) @item(%% inserts % character) ) }
-function Format(const FormatString: string; const Args: array of const):
-string; ....
+[source,pascal]
+----
+{ The FormatString allows you to use special %-markers to
+  designate where to insert Args items.
+   @unorderedList(
+     @item(%s inserts a string)
+     @item(%d inserts an integer)
+     @item(%% inserts % character)
+   ) }
+function Format(const FormatString: string; const Args: array of const): string;
+----
 
 # [[definition-list]] Definition list
 
@@ -46,15 +52,28 @@ will be added to definition list.
 
 ## [[simple-example-1]] Simple example
 
-.... \{ In this game, there are various types of items: @definitionList(
-@itemLabel(Usable, always) @item(Typical items that are used. Scrolls,
-potions, books etc. You should override this method to define what
-happens when player uses this item.) @itemLabel(Usable, only when
-equipped) @item(Items that can be used but must be equipped first. E.g.
-magic staffs. You should override this method and check for
-@link(IsEquipped) inside.) @itemLabel(Not usable) @item(Items that can't
-be used. Don't override this method, default implementation in this
-class will raise an exception.) ) } procedure Use; ....
+[source,pascal]
+----
+{ In this game, there are various types of items:
+  @definitionList(
+    @itemLabel(Usable, always)
+    @item(Typical items that are used. Scrolls, potions, books etc.
+      You should override this method to define what
+      happens when player uses this item.)
+
+    @itemLabel(Usable, but only when equipped)
+    @item(Items that can be used but must be equipped first. E.g.
+      magic staffs. You should override this method and check for
+      @link(IsEquipped) inside.)
+
+    @itemLabel(Not usable)
+    @item(Items that can't be used.
+      Don't override this method, default implementation in this
+      class will raise an exception.)
+  )
+}
+procedure Use;
+----
 
 # [[compacting-the-look-of-a-list]] Compacting the look of a list
 
@@ -65,10 +84,10 @@ output formats) about how given list should look like.
 
 There are only two allowed parameters for @itemSpacing:
 
-\1. Paragraph means that vertical space between two list items should be
+1. Paragraph means that vertical space between two list items should be
 like a space between two paragraphs. This is the default behaviour, so
-you should rarely need to specify this. 2. Compact means that vertical
-space between two list items should be like a space between two
+you should rarely need to specify this.
+2. Compact means that vertical space between two list items should be like a space between two
 consecutive lines. So you should use @itemSpacing(Compact) within lists
 where you know that each item is something short (e.g. only a few words)
 --- such lists may look better when vertical space between each item is
@@ -83,17 +102,33 @@ multiple times within the same list --- only the last occurence of
 
 ## [[simple-example-2]] Simple example
 
-.... \{ You can eat various fruits: @unorderedList(
-@itemSpacing(Compact) @item(Apples) @item(Oranges) @item(Bananas) ) }
-procedure EatFruit(Fruit: Integer); ....
+[source,pascal]
+----
+{ You can eat various fruits:
+  @unorderedList(
+    @itemSpacing(Compact)
+    @item(Apples)
+    @item(Oranges)
+    @item(Bananas)
+  ) }
+procedure EatFruit(Fruit: Integer);
+----
 
 Actually, we could use
 link:TagsParametersWithoutParenthesis[TagsParametersWithoutParenthesis]
 feature and just omit some parenthesis from example above:
 
-.... \{ You can eat various fruits: @unorderedList( @itemSpacing Compact
-@item Apples @item Oranges @item Bananas ) } procedure EatFruit(Fruit:
-Integer); ....
+[source,pascal]
+----
+{ You can eat various fruits:
+  @unorderedList(
+    @itemSpacing Compact
+    @item Apples
+    @item Oranges
+    @item Bananas
+  ) }
+procedure EatFruit(Fruit: Integer);
+----
 
 # [[reset-list-numbering]] Reset list numbering
 
@@ -102,13 +137,19 @@ the number of the next list @item.
 
 ## [[simple-example-3]] Simple example
 
-.... \{ @orderedList( @item Blah @item Blah @itemSetNumber 10 @item Blah
-@item Blah ) } ....
+[source,pascal]
+----
+{ @orderedList(
+    @item Blah
+    @item Blah
+    @itemSetNumber 10
+    @item Blah
+    @item Blah
+  ) }
+----
 
 This will produce the list with four items "Blah" numbered 1, 2, 10, 11.
 
 # [[more-complicated-example]] More complicated example
 
-See
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/tests/ok_lists.pas[test unit of these tags] and
-http://pasdoc.sourceforge.net/correct_tests_output/html/ok_lists/ok_lists.html[HTML output for this test unit].
+See https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/ok_lists.pas[test unit of these tags] and http://pasdoc.sourceforge.net/correct_tests_output/html/ok_lists/ok_lists.html[HTML output for this test unit].

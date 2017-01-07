@@ -32,9 +32,9 @@ feedback is important here.
  * ***** END LICENSE BLOCK ***** */
 
 /* Ascanio Pressato pasdoc_v0.7.css compliant with CVS PasDoc 2005-06-26 */
- 
+
 /* pasdoc.css
-   Styles used by PasDoc to generate HTML / Compiled HTML Documentation.*/  
+   Styles used by PasDoc to generate HTML / Compiled HTML Documentation.*/
 
 body {
 	font-family: Verdana,Arial;
@@ -84,9 +84,9 @@ body.navigationframe h2 {
 	padding-bottom: 6px;
 	color: Black;
 }
-h3 { 
-  font-weight:bold; 
-  color:darkblue; 
+h3 {
+  font-weight:bold;
+  color:darkblue;
 }
 a:link {
 	color: #0000FF;
@@ -238,7 +238,7 @@ tr.list {
 	margin: 2px;
 	padding: 2px;
 	line-height: 140%;
-}	
+}
 tr.list2 {
 	width: 100%;
 	background-color: #C7C8F7;
@@ -419,7 +419,7 @@ input#search_text
 	font-size-adjust: none;
 	font-stretch: normal;
 }
-input#search_text:focus   
+input#search_text:focus
 {
     background-color: rgb(255, 255, 255);
     background-image: none;
@@ -438,4 +438,4 @@ here, to not obfuscate this CSS code.
 
 # [[thomas-muellers-css]] Thomas Mueller's CSS
 
-http://pasdoc.svn.sourceforge.net/viewvc/*checkout*/pasdoc/trunk/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc SVN]
+https://raw.githubusercontent.com/michaliskambi/pasdoc/master/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc repository]

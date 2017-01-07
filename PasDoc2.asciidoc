@@ -8,14 +8,15 @@ http://pasdoc.sipsolutions.net/MichalisKamburelis#head-21febe80a72e61b8689d52611
 --link:MichalisKamburelis[MichalisKamburelis]
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * new parser (using Martin Waldenburg's excellent Lexer)
-* plugins for
-tags instead of hard-coding them +
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+* plugins for tags instead of hard-coding them
++
 This is not so far away to implement now, that we have TagManager.
 Adding new tags to pasdoc code is trivial now, basically you just do
 
-.... TagManager.AddHandler('...', \{$IFDEF FPC%7D@%7B$ENDIF}
-TagHandlerProc, [...], [...]); ....
+[source,pascal]
+----
+TagManager.AddHandler('...', {$IFDEF FPC%7D@%7B$ENDIF} TagHandlerProc, [...], [...]);
+----
 
 and implement TagHandlerProc. So it seems that allowing user to specify
 via command-line some so/dll/dylib with a hook like RegisterTagHandlers

@@ -190,18 +190,21 @@ The idea is that you write one documentation string for a group of
 items. In generated documentation, this group of items is documented as
 one item, e.g.
 
-.... === procedure BlahBlah1; ===
+----
+=== procedure BlahBlah1; ===
 
 Normal doc string for procedure BlahBlah1.
 
-=== procedure Foo and::
-  procedure Bar and procedure Xyz ===
+=== procedure Foo and
+    procedure Bar and
+    procedure Xyz ===
 
 One doc string that describes at once three procedures Foo, Bar and Xyz.
 
 === procedure BlahBlah2 ===
 
-Normal doc string for procedure BlahBlah2. ....
+Normal doc string for procedure BlahBlah2.
+----
 
 So the idea is that the items in one group not only share the same
 documentation string, but also that user reading this documentation
@@ -214,44 +217,60 @@ each doc final format.
 
 Syntax 1:
 
-.... \{ One comment that describes at once three procedures Foo, Bar and
-Xyz. @groupbegin } procedure Foo; procedure Bar; procedure Xyz; \{
-@groupend } ....
+[source,pascal]
+----
+{ One comment that describes at once three procedures
+  Foo, Bar and Xyz.
+  @groupbegin }
+procedure Foo;
+procedure Bar;
+procedure Xyz;
+{ @groupend }
+----
 
 Some rules :
 
-* where @groupbegin and @groupend are placed within a comment does not
-matter
-* you can place in one comment only one @groupbegin or one
-@groupend, but not both
-* Groups must be properly closed: of course you
-can't use @groupbegin when you didn't ended current group, and you can't
-use @groupend when there is no current group started, and you must close
-all groups.
+* where @groupbegin and @groupend are placed within a comment does not matter
+* you can place in one comment only one @groupbegin or one @groupend, but not both
+* Groups must be properly closed: of course you can't use @groupbegin when you didn't ended previous group, and you can't use @groupend when there is no current group started, and you must close all groups.
 
 Syntax 2: Alternative syntax that produces _exactly_ the same results,
 is more troublesome to write but also gives more possibilities for human
 writing docs :
 
-.... \{ One comment that describes at once three procedures Foo, Bar and
-Xyz. } procedure Foo; \{ @groupwith(Foo) } procedure Bar; \{
-@groupwith(Foo) } procedure Xyz; ....
+[source,pascal]
+----
+{ One comment that describes at once three procedures
+  Foo, Bar and Xyz. }
+procedure Foo;
+
+{ @groupwith(Foo) }
+procedure Bar;
+
+{ @groupwith(Foo) }
+procedure Xyz;
+----
 
 Rule:
 
-* comment that does have @groupwith() within should not have anything
-else (only whitespaces) inside. In particular, you can place only one
-@groupwith() inside comment.
-* item referenced by @groupwith() _must_
-have some comment itself (either explicit, or because it's between
-@groupbegin/end, or because it has @groupwith())
+* comment that does have @groupwith() within should not have anything else (only whitespaces) inside. In particular, you can place only one @groupwith() inside comment.
+* item referenced by @groupwith() _must_ have some comment itself (either explicit, or because it's between @groupbegin/end, or because it has @groupwith())
 
 Two syntaxes can be mixed, e.g. 3rd equivalent version of the same
 example is
 
-.... \{ One comment that describes at once three procedures Foo, Bar and
-Xyz. @groupbegin } procedure Foo; procedure Bar; \{ @groupend } \{
-@groupwith(Foo) } procedure Xyz; ....
+[source,pascal]
+----
+{ One comment that describes at once three procedures
+  Foo, Bar and Xyz.
+  @groupbegin }
+procedure Foo;
+procedure Bar;
+{ @groupend }
+
+{ @groupwith(Foo) }
+procedure Xyz;
+----
 
 Rules not dependent on any syntax:
 
@@ -292,18 +311,36 @@ descriptions. ** For enumerated type values, only consecutive values of
 the same enumerated type are allowed. So, practically, always use
 @groupBegin and @groupEnd. @groupWith is practically useless for them.
 For example, this should be allowed (real-world snippet from my game): +
-______________________ .... TSoundType = ( stNone, \{ Player sounds.
-@groupBegin } stPlayerSuddenPain, stPlayerPotionDrink, stPlayerDies \{
-@groupEnd }); .... ______________________
+[source,pascal]
+----
+  TSoundType = ( stNone,
+
+    { Player sounds.
+      @groupBegin }
+    stPlayerSuddenPain,
+    stPlayerPotionDrink,
+    stPlayerDies
+    { @groupEnd });
+----
 
 Note that multiple variables defined at once, like this:
 
-.... \{ Some docs for A, B, C } A, B, C: Integer; ....
+[source,pascal]
+----
+{ Some docs for A, B, C } A, B, C: Integer;
+----
 
 would be automatically grouped together. Currently this is equivalent to
 
-.... \{ Some docs for A, B, C } A: Integer; \{ Some docs for A, B, C }
-B: Integer; \{ Some docs for A, B, C } C: Integer; ....
+[source,pascal]
+----
+{ Some docs for A, B, C }
+A: Integer;
+{ Some docs for A, B, C }
+B: Integer;
+{ Some docs for A, B, C }
+C: Integer;
+----
 
 which means that description "Some docs for A, B, C" is copied three
 times in the documentation. This is bad, because the information that
@@ -323,21 +360,19 @@ Support for sections, that divide unit into a couple of separate blocks
 but are not tied to any particular item (something in the spirit of
 ocamldoc's "\{1 Section title}"). Format is
 
-.... \{ @section(Section title) Additional comments about section. }
-....
+[source,pascal]
+----
+{ @section(Section title) Additional comments about section. }
+----
 
 E.g.
 
-.... \{ @section(Utilities that deal with strings)
-
-_______________________________________________________________________________________________________________________________________
-Every string routine in this section is able to handle MBCS strings.
-Unless otherwise noted, all string comparisons are case-sensitive.
-_______________________________________________________________________________________________________________________________________
-
-[[section]]
-}
--
+[source,pascal]
+----
+{ @section(Utilities that deal with strings)
+  Every string routine in this section is able to handle MBCS strings.
+  Unless otherwise noted, all string comparisons are case-sensitive. }
+----
 
 Page of each unit should present hyperlinked table of contents of
 sections within this unit. Sections are only presented when looking at
@@ -346,11 +381,19 @@ unit's page.
 Also LaTeX-like @subsection and @subsubsection could be nice ? Or
 (copying ocamldoc's idea) just add a number to each section, i.e.
 
-.... @section(1 Main section title) @section(2 Sub section title) ....
+[source,pascal]
+----
+@section(1 Main section title)
+@section(2 Sub section title)
+---
 
 is used instead of
 
-.... @section(Main section title) @subsection(Sub section title) ....
+[source,pascal]
+----
+@section(Main section title)
+@subsection(Sub section title)
+----
 
 ? I think that I prefer using "sub" prefixes, but this is negotiable.
 
@@ -448,108 +491,6 @@ command-line option, --auto-link, and can be locally deactivated by
 * Programs that we could borrow some ideas from:
 ** http://txt2tags.sourceforge.net/[txt2tags]. My favourite standalone text formatter. I practically stopped using LaTeX right now, I prefer writing in txt2tags markup. It's also better than aft because it doesn't make problems when you don't write in ISO-8859-1 character set (but e.g. in ISO-8859-2 set that includes Polish chars).
 ** http://www.lrde.epita.fr/people/theo/html/ocaml_ref/manual029.html[ocamldoc]. pasdoc equivalent for ocaml. ocamldoc has some nice bits of wiki-like syntax for some things, e.g. for lists.
-
-'''''
-
-# [[how-did-i-convert-pages-from-old-pasdoc-wiki-using-phpwiki-to-this-wiki-using-moinmoin]] How did I convert pages from old pasdoc wiki (using phpwiki) to this wiki (using moinmoin) ?
-
-I use my EmacsLisp functions to automatically convert with regexps as
-much as I can. These functions are far from perfect, but usually they
-produce ready or almost ready moinmoin page. Here are these functions
-(note that kam- is my personal prefix):
-
-.... (defun kam-beg-of-buf () "Like
-beginning-of-buffer' but don't set mark."
-  (interactive)
-  (goto-char (point-min))
-)
-
-(defun kam-simple-re-replace (from-string to-string from-pos
-  &optional end-pos fixedcase)
-  "Replace text in current buffer from FROM-STRING to TO-STRING,
-starting from position FROM-POS to END-POS (END-POS = nil means
-to the end of buffer).
-
-Current position of cursor is not changed by this function.
-Uses regexps. FIXEDCASE has the same meaning as in replace-match'."
-(save-excursion (goto-char from-pos) (while (re-search-forward
-from-string end-pos t) (replace-match to-string fixedcase nil))) )
-
-(defun kam-simple-re-replace-buffer (from-string to-string)::
-  "Simple regexp replace in whole buffer. Without asking user."
-  (interactive) (kam-simple-re-replace from-string to-string
-  (point-min))
-
-)
-
-(defun kam-phpwiki-to-moinmoin ()::
-  (interactive)
-  +
-  ;; list (must start with spaces + __) (kam-simple-re-replace-buffer
-  "^-\([^-]\)" "__\1") (kam-simple-re-replace-buffer "^*" " __")
-  (kam-simple-re-replace-buffer "^;" "__")
-  +
-  ;; quote by `inside (kam-simple-re-replace-buffer "~PasDoc" "Pas`Doc")
-  +
-  ;; tt font (must be before headings) (kam-simple-re-replace-buffer
-  "=\([^=]*\)=" "\{ \{ \{\1} } }") (kam-simple-re-replace-buffer "<pre>"
-  "\{ \{ \{") (kam-simple-re-replace-buffer "</pre>" "} } }")
-  +
-  ;; headings (note that meaning is reversed,
-  (kam-simple-re-replace-buffer "^!!\([^!].__\)$" "= \1 =")
-  (kam-simple-re-replace-buffer "^!\([^!].__\)$" "== \1 ==")
-  +
-  ;; links [] with custom label (kam-simple-re-replace-buffer
-  "\[\(.__?\)|\(http.__?\)\]" "[\2 \1]") (kam-simple-re-replace-buffer
-  "\[\(.__?\)|\(.__?\)\]" "[:\2:\1]")
-  +
-  ;; using [a-zA-Z] to force page name (kam-simple-re-replace-buffer
-  "\[\([a-zA-Z0-9]*\)\]" "["\1"]")
-  +
-  ;; rules (while 4 - is accepted by moinmoin, it makes too thin rule)
-  (kam-simple-re-replace-buffer "----" "-----")
-  +
-  (kam-simple-re-replace-buffer "HomePage" "FrontPage")
-
-)
-
-(defun kam-phpwiki-changes-log-to-moinmoin ()::
-  (interactive) (kam-beg-of-buf) (insert "This page was converted from
-  old pasdoc wiki that used phpwiki engine.
-
-Below you can see page history from phpwiki.
-
-")::
-  (kam-simple-re-replace-buffer "^" "## ")
-
-[[section-1]]
-)
--
-
-(Note that I had to "escape" three consecutive \{ and } characters in
-code above (around replacing </pre>))
-
-Conversion of every page goes like:
-
-* copy & paste page content from phpwiki to Emacs
-* M-x kam-phpwiki-to-moinmoin
-* copy & paste content from Emacs to moinmoin wiki
-* copy & paste page history from phpwiki to Emacs
-* M-x kam-phpwiki-changes-log-to-moinmoin
-* copy & paste content from Emacs to moinmoin wiki
-
-* check that preview looks OK, fix small things. I tried to _not_ touch
-page content in _any_ way at this point, only make absolute equivalent
-of the phpwiki version.
-* while I'm at it, make sure that most pages
-have nice WikiNames:
-* all command-line option pages have names like
-XxxOption
-* all @-tag pages have names like XxxTag _* "template
-documentation" page renamed to
-link:TemplateDocumentation[TemplateDocumentation]_ editing comment is
-"converted from phpwiki"
-* save
 
 '''''
 

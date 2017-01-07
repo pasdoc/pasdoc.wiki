@@ -6,12 +6,16 @@ file to use as header, use --footer or -F to specify the footer.
 
 Example:
 
-.... pasdoc --header myheader.html --footer myfooter.html ....
+----
+pasdoc --header myheader.html --footer myfooter.html
+----
 
 You can specify this directive multiple times, but
 link:PasDoc[PasDoc] will only use the last one:
 
-.... pasdoc --header firstheader.html --header secondheader.html ....
+----
+pasdoc --header firstheader.html --header secondheader.html
+----
 
 This will only include the file secondheader.html in the output.
 
