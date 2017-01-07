@@ -20,6 +20,4 @@ Basically this means three things
 
 1.  we have to add a new tag,
 2.  the class containing the tag must be skipped in output, and
-
-\3. classes must check their superclasses for extra methods, properties
-and attributes
+3. classes must check their superclasses for extra methods, properties and attributes

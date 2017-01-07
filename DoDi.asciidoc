@@ -42,7 +42,7 @@ depends primarily on the output type (HTML, HTML-Help, LaTeX).
 * In a static single-document format no repetitions should occur, so
 that all pieces must be placed carefully into the intended flow of
 reading. Unless you want to produce only an "catalog", of available
-items |;-)|
+items ;-)
 * In multi-document HTML format it's possible, and sometimes
 suggested, to present the same information in different "views",
 according to the context, in which a linked page was reached. Related

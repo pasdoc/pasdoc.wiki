@@ -1,4 +1,10 @@
-Things that need to be done in link:Home[PasDoc]:
+Things that are (or were) planned to be done at some point:
+
+**This page grew into a large collection of TODOs, with wildly varying chances of being actually finished by some developer.** Although we tried to manage it, it's not organized properly enough.
+
+**Please report new wanted features to the https://sourceforge.net/p/pasdoc/feature-requests/[feature requests] or https://sourceforge.net/p/pasdoc/bugs/[bugs] issue trackers**, not by editing this page. Consider also asking first on our https://lists.sourceforge.net/lists/listinfo/pasdoc-main[mailing list].
+
+(Things already done are on link:ToDoClosed[ToDoClosed].)
 
 * _(Partially fixed)_
 link:ToDoImageAndIncludeTagRelativeFileNames[ToDoImageAndIncludeTagRelativeFileNames]
