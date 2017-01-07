@@ -49,8 +49,7 @@ ignored.
 
 link:Home[PasDoc] includes a built-in hierarchy of basic RTL
 classes. You're welcome to extend it, or provide alternatives (for
-example, more suitable for Delphi RTL). You can share your files here,
-just edit this wiki page and place links or paste the contents of your
-hierarchy files below.
-
-* Default PasDoc hierarchy (basic RTL classes from FPC)_
+example, more suitable for Delphi RTL). You can share your files
+e.g. on our
+http://lists.sourceforge.net/lists/listinfo/pasdoc-main[pasdoc-main mailing list].
+We'll collect the submissions in the repository, and link to them here.
