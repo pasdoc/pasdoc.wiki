@@ -17,7 +17,6 @@ procedure Bar;
 
 and run pasdoc like
 
-[source]
 ----
 pasdoc --ignore-leading=* my.pas
 ----

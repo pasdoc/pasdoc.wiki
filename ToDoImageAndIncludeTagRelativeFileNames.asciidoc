@@ -14,7 +14,12 @@ mistaken with some other file.
 
 For example if you have files
 
-.... dir1/unit1.pas dir1/image.png dir2/unit2.pas dir2/image.png ....
+----
+dir1/unit1.pas
+dir1/image.png
+dir2/unit2.pas
+dir2/image.png
+----
 
 and dir1/image.png and dir2/image.png are something different and both
 unit1.pas abd unit2.pas have @image(image.png) then you're in trouble.

@@ -4,4 +4,9 @@ are written to a special section of the documentation.
 
 Example:
 
-.... \{ @created(2003-05-30) @lastmod(2003-07-01) } unit SomeUnit; ....
+[source,pascal]
+----
+{ @created(2003-05-30)
+  @lastmod(2003-07-01) }
+unit SomeUnit;
+----
