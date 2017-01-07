@@ -1,6 +1,4 @@
-link:Home[PasDoc] uses the link:SupportedTags[tag] @code to mark
-example code which is preformatted and should not be changed in the
-output.
+Use the tag @code for a short (inline) source code, or an identifier. Usually, this is presented with a fixed-width font.
 
 Example:
 
