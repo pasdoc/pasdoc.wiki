@@ -31,11 +31,11 @@ link:AdvancedFeatures[AdvancedFeatures] of PasDoc.
 Download stable PasDoc releases at
 https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
 
-You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases:)
+You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
 
 # [[send-feedback]] Send feedback
 
-http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc:) All the developers are listening there.
+http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc. All the developers are listening there:)
 
 You can also use the SourceForge ticket system to report https://sourceforge.net/p/pasdoc/bugs/[bugs] and https://sourceforge.net/p/pasdoc/feature-requests/[feature requests]. Patches can be submittted as attachments to the https://sourceforge.net/p/pasdoc/patches/[patches tracker], or you can https://github.com/michaliskambi/pasdoc/pulls[submit pull requests through GitHub].
 
