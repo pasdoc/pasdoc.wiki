@@ -13,7 +13,7 @@ This is implemented now: full declaration of every property is shown, including 
 Actually too much is shown for now -- even if read/write specifier specifies some private field or method, it is shown. But it shouldn't because names of private specifiers are, well, private, unless you requested them using --visible-members. This will be fixed later, for now you will have to live with too much private information shown in documentation. See also my mail on http://lists.sourceforge.net/lists/listinfo/pasdoc-main[pasdoc-main mailing list] "Full declaration of properties is now shown" on 2005-05-29. --link:MichalisKamburelis[MichalisKamburelis]
 
 * properly parse duplicate names in different units or different classes
-* link:RegressionTesting[RegressionTesting]
+* RegressionTesting
 * Someone should take care of TPasDoc.SearchDescrFileTags and fix it, or remove it. +
 +
 Removed in revision 1.12 of source/component/PasDoc_Base.pas. Reasons:
