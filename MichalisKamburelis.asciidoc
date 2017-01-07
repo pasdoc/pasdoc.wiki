@@ -20,7 +20,7 @@ When adding new end-user visible feature, remember to always
 
 Stating it differently, which way is better:
 
-1. __Mix the comments with the sources, like javadoc,
+1. __Mix the comments with the sources__, like javadoc,
 ocamldoc, pasdoc and many others do. You put comments inside source
 files, before each declared item, and then documentation generator
 parses source files and extracts those comments into documentation.
