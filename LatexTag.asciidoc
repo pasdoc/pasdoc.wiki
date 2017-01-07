@@ -14,31 +14,6 @@ formats, otherwise it will be discarded. E.g.
 *)
 ----
 
-# [[example-how-to-include-graphics-in-latex-output]] Example how to include graphics in LaTeX output
-
-The @latex tag together with the --latex-head
-link:CommandLine[CommandLine] option can be used to include graphics
-in the LaTeX output. For example, the following inserts a figure with a
-caption.
-
-[source,latex]
-----
-@latex(\begin{figure}[h]
-\centering
-\includegraphics{algorithm1.png}
-\caption{Polygon, point, and line illustrating algorithm.}
-\end{figure})
-----
-
-For this to work, however, you must insert one of the following two
-lines into the preamble of the LaTeX document using the --latex-head
-link:CommandLine[CommandLine] option.
-
-[source,latex]
-----
-\usepackage[pdftex]{graphicx}
-\usepackage[dvips]{graphicx}
-----
-
-Use the first line if you want to create a pdf from the LaTeX file. Use
-the second if you want to create a dvi file from the LaTeX file.
+The @latex tag is sometimes used together with the --latex-head
+link:CommandLine[CommandLine] option, if you need to use a specific
+LaTeX package for your custom documentation features.

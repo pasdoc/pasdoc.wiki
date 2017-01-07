@@ -16,7 +16,7 @@ Example:
 
 [source,pascal]
 ----
-{ Some example use of TForm.OnCreate :
+(*Some example use of TForm.OnCreate :
 
   @longCode(#
   procedure TForm1.FormCreate(Sender: TObject);
@@ -34,7 +34,7 @@ Example:
     end;
   end;
   #)
-}
+*)
 ----
 
 Note that this tag does not expand its parameter (see

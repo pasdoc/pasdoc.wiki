@@ -22,8 +22,6 @@ For more examples see
 https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/ok_deprecated_tag.pas[test unit tests/ok_deprecated_tag.pas] and
 http://pasdoc.sourceforge.net/correct_tests_output/html/ok_deprecated_tag.html[html output for this test unit].
 
-'''''
-
 # [[hint-directives]] Hint directives
 
 Closely related to @deprecated tag are also Delphi "hint directives" :

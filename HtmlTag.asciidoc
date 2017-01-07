@@ -1,7 +1,7 @@
 Parameters of the @html link:SupportedTags[tag] are passed verbatim
 to the HTML output format.
 
-# [[simple-example]] Simple example
+An example:
 
 [source,pascal]
 ----
