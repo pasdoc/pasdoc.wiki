@@ -1,8 +1,10 @@
 # [[wanted-features]] Wanted features
 
-If you are missing anything from link:Home[PasDoc], add it to this
-list. Alternatively, you can submit your requests to
-http://sourceforge.net/tracker/?group_id=4213&atid=354213[PasDoc feature requests tracker].
+**This page grew into a large collection of wanted features, with wildly varying chances of being actually tackled by a developer.** Although we tried to manage it, it's not organized properly enough.
+
+**Please report new wanted features to the https://sourceforge.net/p/pasdoc/feature-requests/[feature requests] or https://sourceforge.net/p/pasdoc/bugs/[bugs] issue trackers**, not by editing this page. Consider also asking first on our https://lists.sourceforge.net/lists/listinfo/pasdoc-main[mailing list] to know if there are ready alternatives, or if feature seems interesting enough to be implemented real soon by someone.
+
+List of wanted features:
 
 * Parse TODO items and save them in a table in a separate file similar
 to AllVariables.html, AllTypes.html, etc.
@@ -179,7 +181,7 @@ back comment. Likewise "-" could be used to suppress meaningless
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 --______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-* link:DocBook[DocBook] output ?
+* link:WantedFeaturesDocBook[WantedFeaturesDocBook] output ?
 * use a Delphi project (.dpr) file
 as input and process all files listed there +
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -197,7 +199,7 @@ algorithm)
 separate tab page of the editor window with clickable links to the
 actual implementation. (Yes, I am dreaming |;-)| )
 * support for
-link:EnvironmentVariables[EnvironmentVariables] in addition to
+link:WantedFeaturesEnvironmentVariables[WantedFeaturesEnvironmentVariables] in addition to
 link:CommandLine[CommandLine] options, e.g. INCLUDE
 * allow excluding
 classes from the documentation (or maybe make them invisible, e.g. make
@@ -476,7 +478,7 @@ ________________________________________________________________________________
 --_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 * delete the first and/or last charater of each line in bloc comment.
 Usefull if you want your doc in source code look better.
-link:WantedDeleteFirstChar[Look Here for more description] +
+link:WantedFeaturesDeleteFirstChar[Look Here for more description] +
 _________________________________________________________ Done by
 link:IgnoreLeadingOption[IgnoreLeadingOption].
 _________________________________________________________

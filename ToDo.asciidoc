@@ -16,3 +16,23 @@ different path than unit.
 * Global properties (implemented by FPC) parsing could be improved.
 +
 They are parsed correctly since 2006-11-25. But for now they are added by parser to U.Variables list. This should be fixed, either 1. we should have separate Properties list for each unit or 2. we should rename U.Variables to U.VariablesProperties and change corresponding strings for translators to say "Variables and global properties" instead of "Variables". Michalis prefers the 2nd option (as global properties behave like variables from the outside, just like normal properties behave like fields from the outside), but the problem is: the text "Variables and global properties" may confuse Delphi users not familiar with concept of "global properties".
+* Wiki formatting for source code comments
++
+Some comments about wiki syntax are on link:MichalisKamburelis[MichalisKamburelis]
+* New parser?
++
+Old idea: Martin Waldenburg's excellent Lexer.
++
+New idea: using fcl-passrc. We need first to improve fcl-passrc to really parse all difficult cases (see our testcases, see Michalis fcl-passrc test program on FPC wiki). Also, fcl-passrc must be compileable by Delphi, since pasdoc is compileable by Delphi.
+* Plugins for tags instead of hard-coding them.
++
+This is not so far away to implement now, that we have TagManager.
+Adding new tags to pasdoc code is trivial now, basically you just do
++
+[source,pascal]
+----
+TagManager.AddHandler('...', {$IFDEF FPC%7D@%7B$ENDIF} TagHandlerProc, [...], [...]);
+----
++
+and implement TagHandlerProc. So it seems that allowing user to specify via command-line some so/dll/dylib with a hook like RegisterTagHandlers that is called from TDocGenerator.ExpandDescription is not a big deal. If anyone has a usable idea for using such plugin-system, please speak up on link:MailingList[MailingList], and we can see into this --link:MichalisKamburelis[MichalisKamburelis].
+* parse units in dependency order, ie. when a unit is encountered that uses another unit, then try parsing that other unit first. If it cannot be found, then write a warning. Allow giving a list of units that should not be warned about, and ship a default RTL list.

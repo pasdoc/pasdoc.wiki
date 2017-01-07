@@ -6,7 +6,7 @@ Email: [[MailTo(DrDiettrich1@aol.com)]]_
 
 When I started to work on the link:Home[PasDoc] parser, I soon
 found me also working on the item classes and the generators. This is
-what has been implemented for link:PasDoc2[PasDoc2].
+what has been implemented for PasDoc2.
 
 '''''
 

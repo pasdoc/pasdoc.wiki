@@ -33,23 +33,13 @@ https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
 
 # [[send-feedback]] Send feedback
 
-If you are missing anything, add it to the
-link:WantedFeatures[WantedFeatures] list, alternatively see the
-link:ToDo[ToDo] list for things that need to be done in the current
-code. Furthermore, there is a dream document for
-link:PasDoc2[PasDoc2].
+http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc:) All the developers are listening there.
 
-You can also use the SourceForge ticket system to report
-https://sourceforge.net/p/pasdoc/bugs/[bugs],
-https://sourceforge.net/p/pasdoc/feature-requests/[feature requests]
-or https://sourceforge.net/p/pasdoc/patches/[submit patches].
-
-Everyone is welcome to
-http://lists.sourceforge.net/lists/listinfo/pasdoc-main[subscribe to the pasdoc-main mailing list] to discuss pasdoc features, contribute
-patches, or report bugs. A
-http://sourceforge.net/mailarchive/forum.php?forum_name=pasdoc-main[list archive] is also available.
+You can also use the SourceForge ticket system to report https://sourceforge.net/p/pasdoc/bugs/[bugs], https://sourceforge.net/p/pasdoc/feature-requests/[feature requests]. Patches can be submittted and attached https://sourceforge.net/p/pasdoc/patches/[to the patches tracker], or you can https://github.com/michaliskambi/pasdoc/pulls[submit pull requests through GitHub].
 
 You can also watch our https://sourceforge.net/p/pasdoc/news/[news page].
+
+We have also collected some older "wanted features" on the link:WantedFeatures[WantedFeatures] list. And there is a link:ToDo[ToDo] list.
 
 # [[development]] Development
 
