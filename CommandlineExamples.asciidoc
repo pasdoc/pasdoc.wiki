@@ -57,8 +57,8 @@ contain one.) Normal comments are ignored.
 pasdoc --marker=: someunit.pas
 ----
 
-This will generate documentation only from comments starting with //:
-\{: or (*: so any normal comments are ignored. This makes
+This will generate documentation only from comments starting with `//:`,
+`{:` or `(*:` so any normal comments are ignored. This makes
 link:Home[PasDoc] compatible with some other similar tools like
 Time2Help.
 

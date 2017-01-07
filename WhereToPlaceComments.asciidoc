@@ -162,8 +162,8 @@ implementation
 end.
 ----
 
-If you use a CommentMarker_, the "<" character must be placed _right
-after_ your chosen marker.
+If you use a link:CommentMarker[CommentMarker],
+the "<" character must be placed _right after_ your chosen marker.
 
 ## [[glueing-single-line-comments]] Glueing single-line comments
 
@@ -254,6 +254,6 @@ procedure Bar;
 
 In the above example, programmer probably temporarily commented out
 procedure Foo; declaration. To prevent from accidentaly assigning
-description "procedure Foo;" to procedure Bar, the programmer added "\{
-}" right before procedure Bar declaration. A "\{}" or "//" has the same
-effect, but "\{ }" is recommended for clarity.
+description "procedure Foo;" to procedure Bar, the programmer added "{
+}" right before procedure Bar declaration. A "{ }" or "//" has the same
+effect, but "{ }" is recommended for clarity.

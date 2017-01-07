@@ -55,8 +55,8 @@ Some special @-tags are allowed only in introduction/conclusion files:
 be an integer >= 1. E.g. in link:HtmlOutput[HtmlOutput] HeadingLevel
 = 1 results in <h2>Section title</h2>, HeadingLevel = 2 results in
 <h3>Section title</h3> etc. In link:LatexOutput[LatexOutput]
-HeadingLevel = 1 results in \section\{Section title} , HeadingLevel = 2
-results in \subsection\{Section title} etc.
+HeadingLevel = 1 results in `\section{Section title}` , HeadingLevel = 2
+results in `\subsection{Section title}` etc.
 *  _AnchorName_ may be used
 to link to a given section (from the introduction/conclusion files or a
 Pascal items descriptions) using a LinkTag_. Allowed AnchorNames are

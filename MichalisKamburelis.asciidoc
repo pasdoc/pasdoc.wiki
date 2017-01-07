@@ -363,7 +363,7 @@ as one table row (because all these items have the same description).
 
 Support for sections, that divide unit into a couple of separate blocks
 but are not tied to any particular item (something in the spirit of
-ocamldoc's "\{1 Section title}"). Format is
+ocamldoc's "{1 Section title}"). Format is
 
 [source,pascal]
 ----

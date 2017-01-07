@@ -194,7 +194,7 @@ tries to generate documentation not only for HTML. LaTeX is another
 output format, and more output formats will come. If you we would allow
 HTML tags inside your documentation, then we would have to remove them
 later when generating LaTeX documentation (or try to interpret them,
-like replace <b> with \\textbf\{ for LaTeX – this is not really a
+like replace <b> with `\textbf{` for LaTeX – this is not really a
 reliable thing to do). As for <strong>xxx</strong>: you can use
 link:BoldAndItalicTags[@bold tag] that I just implemented to have
 some text formatted in bold (in HTML and LaTeX). In general, this is the
@@ -310,7 +310,7 @@ before a keyword) still assigned to the following item. Therefore we
 can't implement it. Unless it would be activated by some command-line
 option, like --assign-comments-rigorously. But
 +
-1. In the typical situation you can just place \{ } before an item that should stay without documentation
+1. In the typical situation you can just place { } before an item that should stay without documentation
 2. In the good documentation most items _have_ some documentation comment
 3. There is other method to prevent pasdoc from using unwanted comment: see link:CommentMarker[CommentMarker]
 +
@@ -334,7 +334,7 @@ comment "after code on the same line" and "on separate line". –
 link:MichalisKamburelis[MichalisKamburelis]
 +
 link:DoDi[DoDi]: Many source files consistently follow different
-rules. It would be a nice feature to default multi-line "\{ }" comments
+rules. It would be a nice feature to default multi-line "{ }" comments
 to forward, and single-line "//" comments to back comments. Apart from
 such defaults, every comment should be markable as a ">" forward or "<"
 back comment. Likewise "-" could be used to suppress meaningless
