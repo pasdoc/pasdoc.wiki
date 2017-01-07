@@ -9,7 +9,7 @@ link:CommandLine[CommandLine] options:
 
 * --staronly
 +
-Parse only `{\*\*`, (\*\*\* and //\*\* style comments. This is a shortcut for `--marker=\*\*`.
+Parse only `{\**`, (\*** and //\** style comments. This is a shortcut for `--marker=\**`.
 
 Example: :
 
