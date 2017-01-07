@@ -240,7 +240,6 @@ link:MichalisKamburelis[MichalisKamburelis]
 * Make multi-line //< comments glob together like // coments do. Or even
 a //< line followed by multiple // lines.
 +
-+
 The //< followed by // lines cannot be glued together – lines // are
 supposed to be attached to the next item. So
 +
