@@ -34,7 +34,7 @@ link:WritingDocumentation[WritingDocumentation] apply here too:
 are automatically turned into links, an empty line starts a new
 paragraph etc.
 
-In particular, you can use the ..%20_LinkTag:%20../LinkTag[@link tag] to
+In particular, you can use the link:LinkTag[@link tag] to
 link _from_ introduction/conclusion to other items in your
 documentation. Also, you can create links _to_ the
 introduction/conclusion by specifying the introduction/conclusion

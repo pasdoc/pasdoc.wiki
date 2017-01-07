@@ -7,26 +7,18 @@ others do not, see link:TagsParameters[TagsParameters].
 
 Alphabetical list of supported tags:
 
-* @@: Insert the @ character literally
+@@:: Insert the @ character literally
+link:AbstractTag[@abstract]:: Specify a short abstract of the description
+link:IntroductionAndConclusion[@anchor]:: Set up an invisible anchor inside introduction/conclusion
+link:AuthorTag[@author]:: Specify an author's name (and email address etc.)
+link:BoldAndItalicTags[@bold]:: Format text using bold font
+link:BrTag[@br]:: Force line break
+link:TableTags[@cell]:: Create a cell in a table
+link:InheritedClassnameNameTag[@classname]:: Insert the class name
+link:CodeTag[@code]:: Format argument as code example (see also link:LongcodeTag[@longCode])
+link:CreatedLastmodTag[@created]:: Specify creation date of this item
+link:CvsTag[@cvs]:: Obtain last modification time or author name from cvs $Date and $Author keywords
 
-* link:AbstractTag[@abstract]: Specify a short abstract of the
-description
-* ..%20_@section:[@anchor]: Set up an invisible anchor
-inside introduction/conclusion
-* link:AuthorTag[@author]: Specify an
-author's name (and email address etc.) *
-..%20_@italic:%20../BoldAndItalicTags[@bold]: Format text using bold
-font
-* link:BrTag[@br]: Force line break
-* ..%20_@row:[@cell]: Create
-a cell in a table
-* ..%20_@inherited:[@classname]: Insert the class name
-* ..%20_CodeTag:%20../CodeTag[@code]: Format argument as code example
-(see also ..%20_@longcode:%20../LongcodeTag[LongcodeTag]) *
-..%20_@lastmod:%20../CreatedLastmodTag[@created]: Specify creation date
-of this item
-* link:CvsTag[@cvs]: Obtain last modification time or
-author name from cvs $Date and $Author keywords *
 ..%20_@item:[@definitionList]: Create definition list *
 link:DeprecatedTag[@deprecated]: Mark this item as deprecated *
 link:ExcludeTag[@exclude]: Exclude this item from documentation *
