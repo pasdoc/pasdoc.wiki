@@ -1,19 +1,16 @@
-Pasdoc extracts documentation from the comments that you place in your
-source code. Basically, you just place a description of each item in the
-comment right before this item's declaration. See
-link:WhereToPlaceComments[WhereToPlaceComments] for more detailed
-explanation. Below you can find a detailed overview how pasdoc
-interprets some special things in your comments.
+PasDoc extracts documentation from the comments that you place in your
+source code (and from external files if you use the
+link:ReadDescriptionFromFile[--description] option).
+Basically, you just place a description of each item in the comment right before this item's declaration.
+See link:WhereToPlaceComments[WhereToPlaceComments] for more explanation
+*where* to place comments. This page describes special syntax *features
+available in documentation comments*.
 
-'''''
-
-# [[special-features-in-your-comments]] Special features in your comments
-
-## [[expanding--tags]] Expanding @-tags
+# [[expanding-tags]] Expanding @-tags
 
 See link:SupportedTags[SupportedTags].
 
-## [[whitespace]] Whitespace
+# [[whitespace]] Whitespace
 
 Like in HTML or LaTeX, amount of whitespace you put between words
 (spaces , tabs, newlines) does not matter. In all output formats text
@@ -39,7 +36,7 @@ and :
 TMyClass = class
 ----
 
-## [[paragraphs]] Paragraphs
+# [[paragraphs]] Paragraphs
 
 Like in LaTeX: The only exception to the rule above is that an empty
 line (i.e. newline + some whitespace + newline) means "start new
@@ -57,7 +54,17 @@ Example:
 TMyClass = class
 ----
 
-## [[dashes]] Dashes
+# [[automatic-recognition-of-urls]] Automatic recognition of URLs
+
+Pasdoc automatically recognizes URLs (like
+http://pasdoc.sourceforge.net/) in your comments and appropriately
+presents them in the output format, so that user reading generated
+documentation is able to easily navigate to given URL. E.g. in case of
+link:HtmlOutput[HtmlOutput] URLs will be converted to links
+<a href="...">...</a>. In case of link:LatexOutput[LatexOutput] URLs
+will be presented with \html command.
+
+# [[dashes]] Dashes
 
 Three consecutive dashes, ---, in your comment produce
 http://en.wikipedia.org/wiki/Dash#Em_dash[em dash] (a long dash used
@@ -74,18 +81,6 @@ output (instead of an en dash that would be generated for --). Actually,
 you can just write @-- (because this way you force the first dash to
 just produce the short dash in the output, and so the 2nd dash is a
 "single dash", so it will also produce a short dash).
-
-## [[automatic-recognition-of-urls]] Automatic recognition of URLs
-
-Pasdoc automatically recognizes URLs (like
-http://pasdoc.sourceforge.net/) in your comments and appropriately
-presents them in the output format, so that user reading generated
-documentation is able to easily navigate to given URL. E.g. in case of
-link:HtmlOutput[HtmlOutput] URLs will be converted to links
-<a href="...">...</a>. In case of link:LatexOutput[LatexOutput] URLs
-will be presented with \html command.
-
-'''''
 
 # [[help-insight-comments]] Help Insight comments
 
@@ -106,26 +101,12 @@ page:
 procedure Parse(const _CmdLine: string);
 ----
 
-'''''
-
 # [[items-without-documentation]] Items without documentation
 
-Note that even undocumented items (that you did not annotate with any
-comment pasdoc could use) should be visible in every output format.
-Previously link:LatexOutput[LatexOutput] omitted such undocumented
-things, but now it doesn't. Here's some reasoning why every output
-format should show everything:
+Even undocumented items (not annotated with any comment) are visible in the output. Here's why:
 
-* I want to see documentation at least stating that some item exists, if
-there is no description for it. So all items should be documented, even
-those without any description attached. If I want to exclude some item I
-can always use link:ExcludeTag[@exclude tag].
-* It makes links
-broken, since I can link from some item's description using
-link:LinkTag[@link()] to an item that has no description. And I want
-to be able to make such links, to show user how some item is declared
-and in case I will attach some comment to it in the future.
-* When both
-an overview and a detailed view is shown (in the same HTML page), the
-detailed view should be omitted for all items without any further
-descriptive information.
+* Even if there's no description for some item (maybe the name is so obvious it doesn't require a description), the documentation should still show that the identifier exists. If you want to really exclude some (internal) item you can use the link:ExcludeTag[@exclude tag].
+
+* We want to show undocumented identifiers, since you can link to them from other item's using the link:LinkTag[@link tag].
+
+# * If  When both an overview and a detailed view is shown (in the same HTML page), the detailed view should be omitted for all items without any further descriptive information.
