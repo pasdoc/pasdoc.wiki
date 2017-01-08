@@ -1,5 +1,5 @@
 To generate more complete class hierarchy diagrams (in HTML output and
-for link:GraphViz[GraphViz] graphs), link:Home[PasDoc] needs to
+for http://www.graphviz.org/[GraphViz] graphs), link:Home[PasDoc] needs to
 know about inheritance of the classes that are not included in your
 source code.
 

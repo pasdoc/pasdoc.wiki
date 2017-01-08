@@ -85,13 +85,13 @@ link:WriteUsesList[--write-uses-list]::
 Write uses list of a unit into output
 
 link:GraphVizSupport[--graphviz-uses]::
-Write a GVUses.dot file that can be used for the dot program from link:GraphViz[GraphViz] to generate a unit dependency graph
+Write a GVUses.dot file that can be used for the `dot` program from http://www.graphviz.org/[GraphViz] to generate a unit dependency graph
 
 link:GraphVizSupport[--link-gv-uses]::
 Add a link to the GVUses to the overview frame
 
 link:GraphVizSupport[--graphviz-classes]::
-Write a GVClasses.dot file that can be used for the dot program from link:GraphViz[GraphViz] to generate a class hierarchy graph
+Write a GVClasses.dot file that can be used for the dot program from http://www.graphviz.org/[GraphViz] to generate a class hierarchy graph
 
 link:GraphVizSupport[--link-gv-classes]::
 Add a link to GVClasses to the overview frame

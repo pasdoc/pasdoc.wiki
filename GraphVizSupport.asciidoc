@@ -1,4 +1,4 @@
-link:Home[PasDoc] supports the link:GraphViz[GraphViz] package
+link:Home[PasDoc] supports the http://www.graphviz.org/[GraphViz] package
 for generating simple unit uses and class inheritance graphs.
 
 There are four link:CommandLine[CommandLine] options that can be
@@ -7,8 +7,8 @@ used:
 # [[options-to-create-graph-files]] Options to create graph files
 
 --graphviz-uses and --graphviz-classes will generate GVUses.dot and
-GVClasses.dot files that can be used as input for the dot program from
-the link:GraphViz[GraphViz] package like this:
+GVClasses.dot files that can be used as input for the `dot` program from
+the http://www.graphviz.org/[GraphViz] package like this:
 
 ----
 dot -T png GVUses.dot > GVUses.png dot -T png GVClasses.dot > GVClasses.png
