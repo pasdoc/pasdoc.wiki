@@ -22,7 +22,7 @@ pasdoc --format html --cache-dir pasdoc-cache/ ...
 For now, this is implemented only in case of link:HtmlOutput[html output].
 * As you can see, there are some assumptions about the cache that you must be aware of when using cache:
 +
-1. You can't rely on cache to work properly if you call pasdoc with different parsing options. E.g. if you generated the cache while _not_ using link:CommentMarker[--staronly option] and then you remake your documentation _with_ link:CommentMarker[--staronly option], then cache will be mistakenly used (but it shouldn't).
+1. You can't rely on cache to work properly if you call pasdoc with different parsing options. E.g. if you generated the cache while _not_ using link:CommentMarker[--staronly option] and then you remake your documentation _with_ link:CommentMarker[--staronly option], then cache will be mistakenly used (even though it shouldn't).
 2. pasdoc compares last modification time of unit source file with last modification time of cache file for this unit. This means that if you use include files ($I directive of all Pascal compilers) and you modify some text inside include file, then pasdoc may not realize that cache file is outdated and whole unit must be parsed again.
 +
 If any of such cases occur, it's best to explicitly remove all cache files (e.g. rm -Rf pasdoc-cache/), to make sure that pasdoc will not use them and will parse all files and write docs for them.

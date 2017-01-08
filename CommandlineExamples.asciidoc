@@ -47,9 +47,7 @@ pasdoc --staronly someunit.pas pasdoc --marker=** someunit.pas
 ----
 
 Either of these will generate documentation only from the comments
-starting with `//**`, `{**` or `(***` (note that there are three stars in
-the last comment type, because the comment markers `(* ...*)` already
-contain one.) Normal comments are ignored.
+starting with `{\\**`, `(*\**` and `//*\*`. Other comments are ignored.
 
 ## [[use-a-different-comment-marker]] Use a different comment marker
 

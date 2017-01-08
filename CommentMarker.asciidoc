@@ -10,7 +10,7 @@ link:CommandLine[CommandLine] options:
 --staronly::
 Parse only `{\\**`, `(*\**` and `//*\*` style comments. This is a shortcut for `--marker=**`.
 +
-Example: :
+Example:
 +
 [source,pascal]
 ----
@@ -19,9 +19,9 @@ procedure WriteLn(const s: string);
 ----
 
 --marker <marker>::
-Parse only `{<marker>`, `(\*<marker>` and `//<marker>` comments. Overrides the `--staronly` option.
+Parse only `{<marker>`, `(\*<marker>` and `//<marker>` comments.
 +
-Example using `:` as marker: :
+Example using `:` as marker:
 +
 [source,pascal]
 ----
@@ -32,4 +32,4 @@ function WriteLn(const s: string): boolean;
 ----
 
 --marker-optional::
-Do not require the markers given in --marker <marker> but remove them from the comment if they exist.
+Do not require the markers given in `--marker <marker>` but remove them from the comment if they exist.
