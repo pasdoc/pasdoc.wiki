@@ -1,15 +1,14 @@
-PasDoc, a documentation generator for Pascal.
-
-link:Home[Home]
-
+**PasDoc* +
+Documentation generator for Pascal. +
+link:Home[Home] +
 https://sourceforge.net/projects/pasdoc/files/[Download]
 
 
-Features:::
+Features\:::
 * link:AdvancedFeatures[Advanced Features]
 
 
-link:SupportedTags[Supported Tags]:::
+link:SupportedTags[Supported Tags]\:::
 * link:AbstractTag[@abstract]
 * link:AuthorTag[@author]
 * link:BoldAndItalicTags[@bold, @italic]
@@ -19,10 +18,9 @@ link:SupportedTags[Supported Tags]:::
 * link:CvsTag[@cvs]
 * link:DeprecatedTag[@deprecated]
 * link:ExcludeTag[@exclude]
-* link:GraphVizSupport[--graphviz-uses, --graphviz-classes, --link-gv-uses, --link-gv-classes]
 
 
-link:CommandLine[Command Line]:::
+link:CommandLine[Command Line]\:::
 * link:CommandlineExamples[Examples]
 * link:AutoAbstractOption[--auto-abstract]
 * link:AutoLinkOption[--auto-link]
@@ -34,13 +32,14 @@ link:CommandLine[Command Line]:::
 * link:ExcludeGeneratorOption[--exclude-generator]
 * link:ExternalClassHierarchy[--external-class-hierarchy]
 * link:FileAsHeaderOrFooter[--header, --footer]
+* link:GraphVizSupport[--graphviz-uses, --graphviz-classes, --link-gv-uses, --link-gv-classes]
 
 
-Development:::
+Development\:::
 * link:CompilingPasDoc[Compiling]
 * link:DevelopmentSnapshots[Development Snapshots]
 
 
-link:CategoryHomepage[Developer pages]:::
+link:CategoryHomepage[Developer pages]\:::
 * link:DoDi[DoDi]
 * link:GarfieldFr[GarfieldFr]
