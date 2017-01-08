@@ -43,13 +43,14 @@ When two units define the same identifier, the identifier from the last used uni
 [source,pascal]
 ----
 unit MyNewUnit;
-uses Unit1, Unit2;
 interface
+uses Unit1, Unit2;
 type
   TMyNewType = TMyOldType;
-implementation end.
+implementation
+end.
 ----
 +
-and suppose that both `Unit1` and `Unit2` contain types named `TMyOldType`. So what actually is `TMyNewType` ? Answer is: `TMyNewType` is equal to `Unit2.TMyOldType`. That's because `Unit2` is in the declararation clause after Unit1.
+and suppose that both `Unit1` and `Unit2` contain types named `TMyOldType`. So what actually is `TMyNewType`? Answer is: `TMyNewType` is equal to `Unit2.TMyOldType`. That's because `Unit2` is in the declararation clause after Unit1.
 
 Sorting of other items is generally "safe" and is a matter of personal preference (and coding style), i.e. do you prefer identifiers to be presented always alphabetically or in the order they were declared.
