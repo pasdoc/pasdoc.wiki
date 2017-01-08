@@ -3,18 +3,17 @@
 whitespaces and newlines and using fixed-width font.
 
 This means that link:WritingDocumentation[usual rules of pasdoc] do
-_not_ apply within @preformatted. Within @preformatted tag amount of
+_not_ apply within @preformatted. Within `@preformatted` tag amount of
 whitespace _does_ matter, empty line is _not_ converted to new
 paragraph, @-tags are not expanded etc.
 
 Example:
 
+[source,pascal]
 ----
-{ Here's something for those "Star Wars" freaks
-  (from [http://www.chris.com/ascii/index.html],
-  with ")" replaced by ">"):
+{ This unit exists for the glory of the Empire.
 
-  @preformatted(
+@preformatted(
      ________________.  ___     .______
      /                | /   \    |   _  \
     |   (-----|  |----`/  ^  \   |  |_>  |
@@ -27,8 +26,8 @@ Example:
    \            / /  /_\  \  |      /  \   \
     \    /\    / /  _____  \ |  |\  \--->   |
      \__/  \__/ /__/     \__\|__| `._______/
-) }
-----
+)
 
-Sorry, but now that link:TableTags[TableTags] are implemented, I
-can't imagine a better example for @preformatted tag :)
+  (Based on http://www.chris.com/ascii/index.html ). }
+unit StarWars;
+----
