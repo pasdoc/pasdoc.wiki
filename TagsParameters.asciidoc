@@ -3,7 +3,8 @@ parameters:
 
 1. Simple tags that do not take any parameters (e.g. link:TrueFalseNilTag[@nil] or link:InheritedClassnameNameTag[@name]). Pasdoc will show a warning if you try to pass parameters to such tags.
 2. Tags that take their parameters and expand tags inside them too, recursively. This means that inside these parameters @-tags are expanded, whitespaces do not matter, an empty line means "start new paragraph" etc. (see link:WritingDocumentation[WritingDocumentation]). This also means that inside the parameters you must write @@ to get one @ in the output.
-+ Example of using such recursive tag link:ParamReturnsRaisesTag[@raises]:
++
+Example of using such recursive tag link:ParamReturnsRaisesTag[@raises]:
 +
 [source,pascal]
 ----
