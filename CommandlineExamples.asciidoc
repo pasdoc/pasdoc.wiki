@@ -43,11 +43,13 @@ The directory must already exist for this to work.
 ## [[use-only-style-comments]] Use only ** style comments
 
 ----
-pasdoc --staronly someunit.pas pasdoc --marker=** someunit.pas
+pasdoc --staronly someunit.pas
+pasdoc --marker=** someunit.pas
 ----
 
-Either of these will generate documentation only from the comments
-starting with `{\\**`, `(*\**` and `//*\*`. Other comments are ignored.
+These two commands are equivalent.
+PasDoc will generate documentation only from the comments
+starting with `{\\**`, `(*\**` and `//**`. Other comments are ignored.
 
 ## [[use-a-different-comment-marker]] Use a different comment marker
 
