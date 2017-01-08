@@ -27,4 +27,4 @@ is "more emphasized text".
 Don't place paragraph breaks (i.e. empty lines) within @bold / @italic
 tags.
 
-See https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/ok_bold_italic.pas[test unit of this feature] and http://pasdoc.sourceforge.net/correct_tests_output/html/ok_bold_italic/ok_bold_italic.html[HTML output for this test].
+See https://raw.githubusercontent.com/pasdoc/pasdoc/master/tests/ok_bold_italic.pas[test unit of this feature] and http://pasdoc.sourceforge.net/correct_tests_output/html/ok_bold_italic/ok_bold_italic.html[HTML output for this test].

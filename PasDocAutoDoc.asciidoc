@@ -10,7 +10,7 @@ Browse documentation that pasdoc generated for itself (we call it
 
 You can also browse pasdoc's output generated for test cases that is
 currently considered "correct" (read more about this in
-https://raw.githubusercontent.com/michaliskambi/pasdoc/master/tests/README[tests/README file in PasDoc sources]):
+https://raw.githubusercontent.com/pasdoc/pasdoc/master/tests/README[tests/README file in PasDoc sources]):
 
 * http://pasdoc.sourceforge.net/correct_tests_output/html/[HTML] (http://pasdoc.sourceforge.net/correct_tests_output/html.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/html.timestamp[who and when uploaded this]) 
 * http://pasdoc.sourceforge.net/correct_tests_output/latex/[LaTeX] (http://pasdoc.sourceforge.net/correct_tests_output/latex.tar.gz[Download tar.gz'ted archive]) (see http://pasdoc.sourceforge.net/correct_tests_output/latex.timestamp[who and when uploaded this]) 

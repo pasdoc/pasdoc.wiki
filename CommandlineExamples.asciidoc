@@ -149,4 +149,4 @@ The title is in quotes completely because it contains spaces.
 
 ## [[pasdoc-autodoc]] PasDoc autodoc
 
-PasDoc sources are parsed by PasDoc itself. Resulting documentation is available for viewing on link:PasDocAutoDoc[PasDocAutoDoc] page. You can see how this is done in PasDoc sources in https://raw.githubusercontent.com/michaliskambi/pasdoc/master/source/autodoc/Makefile[source/autodoc/Makefile].
+PasDoc sources are parsed by PasDoc itself. Resulting documentation is available for viewing on link:PasDocAutoDoc[PasDocAutoDoc] page. You can see how this is done in PasDoc sources in https://raw.githubusercontent.com/pasdoc/pasdoc/master/source/autodoc/Makefile[source/autodoc/Makefile].

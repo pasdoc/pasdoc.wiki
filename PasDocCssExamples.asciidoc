@@ -438,4 +438,4 @@ here, to not obfuscate this CSS code.
 
 # [[thomas-muellers-css]] Thomas Mueller's CSS
 
-https://raw.githubusercontent.com/michaliskambi/pasdoc/master/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc repository]
+https://raw.githubusercontent.com/pasdoc/pasdoc/master/source/component/cssfiles/ThomasMueller.css[This example is in PasDoc repository]

@@ -17,9 +17,9 @@ classes explicitly.
 # [[default-hierarchy-built-in-pasdoc]] Default hierarchy built in PasDoc
 
 Default knowledge of link:Home[PasDoc] can be seen inside the
-https://github.com/michaliskambi/pasdoc/tree/master/source/component/external_class_hierarchy.txt[external_class_hierarchy.txt] file.
+https://github.com/pasdoc/pasdoc/tree/master/source/component/external_class_hierarchy.txt[external_class_hierarchy.txt] file.
 This information comes from a couple of basic FPC units,
-https://github.com/michaliskambi/pasdoc/tree/master/source/tools/fpc_sources_parse_for_external_class_hierarchy.sh[you can take a look at this script for details].
+https://github.com/pasdoc/pasdoc/tree/master/source/tools/fpc_sources_parse_for_external_class_hierarchy.sh[you can take a look at this script for details].
 
 # [[provide-class-hierarchy-for-pasdoc]] Provide class hierarchy for PasDoc
 

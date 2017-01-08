@@ -7,5 +7,5 @@ We want to create offline documentation for pasdoc (to include in pasdoc release
 With pasdoc 0.9.0 the decision is to drop it because it is too outdated and lacks too many things (see https://sourceforge.net/mailarchive/message.php?msg_id=12114871[mail about this]).
 +
 If someone has time, it would be useful to carefully browse old_docs/pasdoc.tex and check if indeed every relevant content is available in wiki. See
-https://raw.githubusercontent.com/michaliskambi/pasdoc/master/old_docs/pasdoc.html[HTML version] and
-https://raw.githubusercontent.com/michaliskambi/pasdoc/master/old_docs/pasdoc.pdf[PDF version] of old docs.
+https://raw.githubusercontent.com/pasdoc/pasdoc/master/old_docs/pasdoc.html[HTML version] and
+https://raw.githubusercontent.com/pasdoc/pasdoc/master/old_docs/pasdoc.pdf[PDF version] of old docs.

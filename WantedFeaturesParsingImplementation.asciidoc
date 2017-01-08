@@ -24,7 +24,7 @@ http://sourceforge.net/tracker/index.php?func=detail&aid=976519&group_id=4213&at
 to parse implementation section! However, as far as we know, noone is
 actively working on it. **We are waiting for YOUR patches!**:) Please
 grab the latest link:Home[PasDoc] sources from GitHub
-https://github.com/michaliskambi/pasdoc/ and submit patches or pull
+https://github.com/pasdoc/pasdoc/ and submit patches or pull
 requests implementing it.
 
 Implementing this is a matter of:
