@@ -88,8 +88,8 @@ Development: ::
 
 
 link:CategoryHomepage[Developers pages]: ::
-* link:DoDi[DoDi]
-* link:GarfieldFr[GarfieldFr]
-* link:JohannesBerg[JohannesBerg]
-* link:MichalisKamburelis[MichalisKamburelis]
-* link:ThomasMueller[ThomasMueller]
+* link:DoDi[Do Di]
+* link:GarfieldFr[Garfield Fr]
+* link:JohannesBerg[Johannes Berg]
+* link:MichalisKamburelis[Michalis Kamburelis]
+* link:ThomasMueller[Thomas Mueller]
