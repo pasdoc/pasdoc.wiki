@@ -27,7 +27,7 @@ The following languages are supported:
 
 | big5 | Chinese | Codepage 950
 
-| br | Brasilian | Codepage 1252 (Only in PasDoc <= 0.13.0)
+| br | Brasilian | Codepage 1252 (Only in PasDoc \<= 0.13.0)
 
 | br.1252 | Brasilian | Codepage 1252 (Only in PasDoc > 0.13.0)
 
@@ -83,7 +83,7 @@ The following languages are supported:
 
 | Bosnian | Codepage 1250 | ba
 
-.3+| Brasilian | Codepage 1252 (Only in PasDoc <= 0.13.0) | br
+.3+| Brasilian | Codepage 1252 (Only in PasDoc \<= 0.13.0) | br
 
 |                  Codepage 1252 (Only in PasDoc > 0.13.0) | br.1252
 
