@@ -1,6 +1,6 @@
-*PasDoc*, documentation generator for Pascal. +
-link:Home[Home] +
-https://sourceforge.net/projects/pasdoc/files/[Download]
+*PasDoc*, documentation generator for Pascal.::
+* link:Home[Home]
+* https://sourceforge.net/projects/pasdoc/files/[Download]
 
 
 Features: ::
