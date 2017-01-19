@@ -1,6 +1,4 @@
-In addition to comments in source files link:Home[PasDoc] uses
-external files specified by the --description (short form -R) option on
-the link:CommandLine[CommandLine].
+In addition to comments in source files link:Home[PasDoc] uses external files specified by the --description (short form -R) option on the link:CommandLine[CommandLine].
 
 Example:
 
@@ -12,20 +10,23 @@ The description file must have the following format:
 
 ----
 #Item1
-The description
+The multi-line description
 for item1 goes here.
 #Item2
 The description for item2 goes here.
 ----
 
-ItemN is a fully qualified name of the item to be described, e.g.
-UnitName.Class.PropertyOrMethod.
+ItemN is a fully qualified name of the item to be described, e.g. `UnitName.Class.PropertyOrMethod`.
 
 Example:
 
 ----
-#U_MyClass.TMyClass
-This is the description of TMyClass in unit U_MyClass.
-#U_MyClass.TMyClass.Create
+#UnitMyClass.TMyClass
+This is the description of TMyClass in unit UnitMyClass.
+#UnitMyClass.TMyClass.Create
 This is the description of the constructor of TMyClass.
 ----
+
+Inside the item's description, you can use all the PasDoc features and link:SupportedTags[tags] as documented on link:WritingDocumentation[WritingDocumentation].
+
+If the item already had a description in the source code, then the descriptions from the external file are appended at the end to the existing descriptions, separated by a paragraph break.
