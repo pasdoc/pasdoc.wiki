@@ -44,7 +44,10 @@ link:DocumentationTitle[-T, --title]::
 Documentation title
 
 link:FileAsHeaderOrFooter[-H, --header, -F, --footer]::
-Include file as a header or footer
+Add HTML content to the header or footer of every page
+
+link:HtmlHeadBodyBeginEndOptions[--html-head, --html-body-begin, --html-body-end]::
+Add HTML content to the <head> or around the pasdoc content (after <body>, before </body>)
 
 -O, --format::
 Output format:
