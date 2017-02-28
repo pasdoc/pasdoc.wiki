@@ -10,8 +10,8 @@ pasdoc --header myheader.html --footer myfooter.html
 
 The header and footer are right now only used in the HTML output. 
 
-* The header is inserted _right after_ the `<body>` start element.
-* The footer is inserted _right before_ the `</body>` ending element.
+* The header is inserted _right after_ the opening element of the right documentation column (`<td class="content">` right now).
+* The footer is inserted _right before_ the ending element of the right documentation column (`</td>` right now).
 
 The header and footer contents are pasted directly to the resulting output. This means that you can use HTML tags freely, but make sure that the resulting contents is always a valid HTML.
 
