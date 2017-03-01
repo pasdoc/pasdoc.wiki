@@ -11,9 +11,10 @@ Be aware that _Tipue_ is a client-side engine (as it uses JavaScript for everyth
 
 So if you have a large documentation, watch the size of `tipuesearch/tipuesearch_data.js` file in your generated documentation. If it's too large --- then possibly you have outgrown the _Tipue_ capabilities, and to make a reliable "search" feature you should look into other implementations (e.g. using Google search box).
 
-To test it:
-* Try searching for anything,
-* And once you're on the "_Search results_" page, https://www.getfilecloud.com/blog/2015/03/tech-tip-how-to-do-hard-refresh-in-browsers/[hard refresh the page (Ctrl + Shift + R)]. You can watch the "_Network_" panel of developer tools in Firefox or Chrome to watch how `tipuesearch_data.js` is downloading.
+To test the speed:
+
+* Searching for something.
+* Once you're on the "_Search results_" page of your documentation, https://www.getfilecloud.com/blog/2015/03/tech-tip-how-to-do-hard-refresh-in-browsers/[hard refresh the page (Ctrl + Shift + R)]. You can watch the "_Network_" panel of developer tools in Firefox or Chrome to watch how `tipuesearch_data.js` is downloading.
 
 See also link:ToDoSearch[ToDoSearch].
 
