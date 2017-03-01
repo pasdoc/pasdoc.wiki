@@ -7,7 +7,7 @@ passing --use-tipue-search option to pasdoc, everything else is done automatical
 
 # [[tipue-is-client-side-engine]] Tipue is a client-side engine
 
-Be aware that _Tipue_ is a client-side engine (as it uses JavaScript for everything). This means that the whole work is done on the client-side, i.e. by your web browser. So if you place your documentation on the Internet for online browsing, then a user will have to download the whole index data of your documentation in order for _Tipue_ to work. Before it downloads, the search feature will not work.
+Be aware that _Tipue_ is a client-side engine (as it uses JavaScript for everything). This means that the whole work is done on the client-side, i.e. by your web browser. So if you place your documentation on the Internet for online browsing, then a user will have to download the whole index data of your documentation in order for _Tipue_ to work. Before it downloads the "index data", the search will not show any results.
 
 So if you have a large documentation, watch the size of `tipuesearch/tipuesearch_data.js` file in your generated documentation. If it's too large --- then possibly you have outgrown the _Tipue_ capabilities, and to make a reliable "search" feature you should look into other implementations (e.g. using Google search box).
 
