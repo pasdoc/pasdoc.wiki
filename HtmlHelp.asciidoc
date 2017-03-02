@@ -1,36 +1,21 @@
-HTML Help (extension .chm for "compiled html") is the help format for
-recent versions of Windows.
+_HTML Help_ is a file format for documentation. The final documentation can be a single file with an extension `.chm` (for "_compiled html_"). It was designed by Microsoft, with a proprietary tools to create and view, but a number of cross-platform open-source viewers also exist now.
 
-link:Home[PasDoc] can generate the files that are needed in
-addition to the HTML output to use the Microsoft HTML Workshop (free
-download) for creating HTML Help.
+As the name suggests, the format is based on HTML -- internally, a `.chm` file is just a collection of HTML files, with some extra information. See https://en.wikipedia.org/wiki/Microsoft_Compiled_HTML_Help[Wikipedia] and http://msdn.microsoft.com/en-us/library/windows/desktop/ms524413(v=vs.85).aspx[Microsoft documentation] for more information.
 
-See
-http://msdn.microsoft.com/en-us/library/windows/desktop/ms524413(v=vs.85).aspx
-for more information on HTML Help.
+link:Home[PasDoc] can generate all the files necessary to create the _HTML Help_ documentation. We do not produce a ready `.chm` file --- but we generate all the prerequisites to generate it using _Microsoft HTML Workshop_ (free download).
 
-Short introduction how to use htmlhelp output:
+How to use _HTML Help_ output:
 
-1. [Optional] If you wish to use a custom help-contents file, specify a
-file name with the `--html-help-contents` option. Each line of the file
-specifies an entry in the help contents. Each space or tab character at
-the beginning of a line increases the level of the item in the contents
-by 1. The remainder of the line comprises a title for the item, an "="
-character, and the link to which the item should be connected. For
-example: An Item = MyPage.html
+1. [Optional] If you wish to use a custom help-contents file, specify a file name with the `--html-help-contents` option. Each line of the file specifies an entry in the help contents. Each space or tab character at the beginning of a line increases the level of the item in the contents by 1. The remainder of the line comprises a title for the item, an "="
+character, and the link to which the item should be connected. For example: `An Item = MyPage.html`
 
-2. Generate htmlhelp documentation with
-pasdoc with `--format=htmlhelp`. In addition to normal html files, pasdoc
-will also output three files docs.hhc, docs.hhk and docs.hhp. You can
-change docs to something else with link:NameOption[--name option].
+2. Generate htmlhelp documentation with pasdoc with `--format=htmlhelp`. In addition to normal html files, pasdoc
+will also output files `docs.hhc`, `docs.hhk` and `docs.hhp`. You can change the names of these files to something else with link:NameOption[--name option].
 
-3. http://msdn.microsoft.com/library/default.asp?url=/library/en-us/htmlhelp/html/hwMicrosoftHTMLHelpDownloads.asp[Download HTML Help Workshop]
+3. https://msdn.microsoft.com/en-us/library/windows/desktop/ms669985(v=vs.85).aspx[Download HTML Help Workshop]
 
-4. Make docs.chm file:
-** Interactively: run
-installed Html Help Workshop, open generated docs.hhp file, run "Compile
-HTML file" from toolbar
-** Or in batch mode: run `hhc docs.hhp`
+4. Make `docs.chm` file:
+** Interactively: run the installed _HTML Help Workshop_, open generated `docs.hhp `file, run _"Compile HTML file"_ from toolbar
+** Or in batch mode: run `hhc docs.hhp` (make sure that the program `hhc` is on your $PATH first).
 
-5. And you
-have `docs.chm` file, that can be viewed with _Html Help_ viewer.
+That's it! You have `docs.chm` file, that can be viewed with _HHTML Help_ viewer.
