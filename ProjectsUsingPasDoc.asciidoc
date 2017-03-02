@@ -7,8 +7,10 @@ If you use link:Home[PasDoc], your are most welcome to add your project to this 
 * http://castle-engine.sourceforge.net/[Castle Game Engine] - 3D game engine, focused on VRML/X3D, with advanced graphic features and high-level scene management.
 * http://dzchart.berlios.de[dzChart] - Chart component for Delphi/Kylix.
 * http://fblib.altervista.org/[FBLib] - Open source Firebird library.
+* http://geoblock.sourceforge.net/[Geoblock] - Integrated open source software for 2D/3D modelling, computational geometry and visualization of spatial datasets based on GLScene.
+* http://www.glscene.org/[GLScene]  - Open source OpenGL-based library for Delphi, C++Builder and Free Pascal.
 * http://www.mindspring.com/~rbwinston/PasDoc/PasDoc_GUIs.html[Help Generator] - GUI for link:Home[PasDoc] in two flavors: VCL and CLX. (Last update, July 10, 2005).
-* http://benibela.de/sources_en.html#internettools[Internet Tools] -Package to process web pages; and the http://benibela.de/components_en.html#treelistview[TreeListView], a tree view with record columns
+* http://benibela.de/sources_en.html#internettools[Internet Tools] - Package to process web pages; and the http://benibela.de/components_en.html#treelistview[TreeListView], a tree view with record columns
 * http://sourceforge.net/projects/pascalscada/[PascalSCADA] - Set of components for Delphi/Lazarus, used to develop SCADA applications.
 * link:Home[PasDoc] - Our own sources can be processed by link:Home[PasDoc] itself, see link:PasDocAutoDoc[PasDocAutoDoc].
 * http://www.ararat.cz/synapse/[Synapse] - Synchronous TCP/IP Library for Delphi, C++ Builder, Kylix and http://www.freepascal.org/[FreePascal].
