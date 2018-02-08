@@ -10,17 +10,16 @@ We try to write the ChangeLog entry _while_ developing PasDoc (each time someone
 
 Make sure you have the latest stable FPC and Lazarus versions.
 
-Use make clean build-fpc-default or make clean build-fpc-<os/arch> to compile a release version of pasdoc. Or you can just call make dist-<os/arch>, this will make clean and build-fpc-<os/arch> as the first steps. (Note that it's important to call clean before build-fpc-<os/arch>, otherwise you risk that some units were left as compiled with debug options).
+Use `make clean build-fpc-default` or `make clean build-fpc-<os/arch>` to compile a release version of pasdoc. Or you can just call `make dist-<os/arch>`, this will make `clean` and `build-fpc-<os/arch>` as the first steps. (Note that it's important to call `clean` before `build-fpc-<os/arch>`, otherwise you risk that some units were left as compiled with debug options).
 
 All automatic tests should pass, under all targets. The full commands to execute all tests go like this:
 
 ----
 cd pasdoc/tests/
 
-cd fpcunit/ make cd ../
+cd fpcunit/ && make && cd ../
 
-cd scripts/ ./download_correct_tests_output.sh html htmlhelp latex
-latex2rtf simplexml cd ../
+cd scripts/ && ./download_correct_tests_output.sh html htmlhelp latex latex2rtf simplexml && cd ../
 
 make clean html htmlhelp latex latex2rtf simplexml
 diff -wur correct_output/html html
