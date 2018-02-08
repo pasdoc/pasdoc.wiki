@@ -57,14 +57,13 @@ For platforms where pasdoc_gui is included in releases (currently this means Lin
 
 # [[recompile-and-archive-all-releases]] Recompile and archive all releases
 
-Use make dist-<os/arch>. This will do clean, then appropriate build-<compiler>-<os/arch>, then will produce archive named like pasdoc-<version>-<os/arch>. This is the archive you want to release on sourceforge.
+Use make dist-<os/arch>. This will do clean, then appropriate build-<compiler>-<os/arch>, then will produce archive named like pasdoc-<version>-<os/arch>. This is the archive you want to release.
 
 Source archive is made by make dist-src.
 
 # [[release-files-using-sourceforge-file-release-system]] Release files using sourceforge file release system
 
-Notes:
-
+* Upload on `sftp://kambi,castle-engine@frs.sourceforge.net/home/frs/project/p/pa/pasdoc` (edit this to include your SourceForge username).
 * Package name for archives with compiled version (created by make dist-<os/arch>) is _PasDoc os-arch_. Package name for source archive (the one created by make dist-src) is __PasDoc Sources__.
 * Remember to mark files that should be the default download on some systems (Linux, Windows). For Linux, mark 64-bit version to download by default, as 64-bit is more popular now.
 * Download the uploaded files and compare with originals, or check md5sums, to be absolutely sure they are Ok.
