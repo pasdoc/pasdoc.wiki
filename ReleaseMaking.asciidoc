@@ -70,13 +70,7 @@ Source archive is made by make dist-src.
 
 # Tag in version control
 
-Add a tag x.y.z to version control:
-
-```
-git log --pretty=oneline HEAD^..HEAD
-git tag -a v"$VERSION" -m "Tagging the $VERSION version of PasDoc."
-git push origin --tags
-```
+Add a tag x.y.z to version control by `make tag`.
 
 # [[final-things-to-do]] Final things to do
 
