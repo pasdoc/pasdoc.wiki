@@ -63,7 +63,7 @@ Source archive is made by make dist-src.
 
 # [[release-files-using-sourceforge-file-release-system]] Release files using sourceforge file release system
 
-* Upload on `sftp://kambi,castle-engine@frs.sourceforge.net/home/frs/project/p/pa/pasdoc` (edit this to include your SourceForge username).
+* Upload on `sftp://kambi,pasdoc@frs.sourceforge.net/home/frs/project/p/pa/pasdoc` (edit this to include your SourceForge username).
 * Package name for archives with compiled version (created by make dist-<os/arch>) is _PasDoc os-arch_. Package name for source archive (the one created by make dist-src) is __PasDoc Sources__.
 * Remember to mark files that should be the default download on some systems (Linux, Windows). For Linux, mark 64-bit version to download by default, as 64-bit is more popular now.
 * Download the uploaded files and compare with originals, or check md5sums, to be absolutely sure they are Ok.
