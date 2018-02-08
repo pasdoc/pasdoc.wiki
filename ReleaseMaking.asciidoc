@@ -59,7 +59,7 @@ For platforms where pasdoc_gui is included in releases (currently this means Lin
 
 Use make dist-<os/arch>. This will do clean, then appropriate build-<compiler>-<os/arch>, then will produce archive named like pasdoc-<version>-<os/arch>. This is the archive you want to release on sourceforge.
 
-Source archive is made by make dist-src. It works by checking out from pasdoc SVN by X.Y.Z tag.
+Source archive is made by make dist-src.
 
 # [[release-files-using-sourceforge-file-release-system]] Release files using sourceforge file release system
 
