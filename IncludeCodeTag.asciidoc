@@ -1,4 +1,4 @@
-The tag @includeCode includes an external file inside the documentation,
+The tag `@includeCode` includes an external file inside the documentation,
 treating it as Pascal source code. The included code will be nicely
 displayed (with colors, bold keywords and so on). This is useful to show
 longer example programs in the documentation. The fact that you keep the
@@ -16,8 +16,10 @@ unit. You can write:
 function LoadImage: TImage;
 ----
 
-The load_image_example.pas is a normal Pascal program showing the usage
+The `load_image_example.pas` is a normal Pascal program showing the usage
 of the LoadImage function.
+
+The filename (`load_image_example.pas` in the example above) is relative to the Pascal source file defining this identifier (`LoadImage` in the example above). You can use something like `@includeCode(../docs/load_image_example.pas)` to refer to a different directory.
 
 You can include multiple source code files (place each filename on a
 separate line), they will simply be glued together. Like this:
