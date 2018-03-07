@@ -8,7 +8,7 @@ link:CommandLine[CommandLine]. The default language is English.
 Example:
 
 ----
-pasdoc --language=de
+pasdoc --language=de.utf8
 ----
 
 This will write documentation in German.
@@ -35,7 +35,9 @@ The following languages are supported:
 
 | ct | Catalan |
 
-| de | German |
+| de .2+| German | ISO-8859-15
+
+| de.utf8          | UTF-8
 
 | dk | Danish |
 
@@ -107,7 +109,9 @@ The following languages are supported:
 
 |               UTF-8 | fr.utf8
 
-| German | | de
+.2+| German | ISO-8859-15 | de
+
+|               UTF-8 | de.utf8
 
 | Hungarian | Codepage 1250 | hu.1250
 
