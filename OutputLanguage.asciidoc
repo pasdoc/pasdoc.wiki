@@ -23,7 +23,7 @@ The following languages are supported:
 
 | ba | Bosnian | Codepage 1250
 
-| bg (SVN only) | Bulgarian | UTF-8
+| bg | Bulgarian | UTF-8
 
 | big5 | Chinese | Codepage 950
 
@@ -91,7 +91,7 @@ The following languages are supported:
 
 |                  UTF-8 (Only in PasDoc > 0.13.0) | br.utf8
 
-| Bulgarian (SVN only) | UTF-8 | bg
+| Bulgarian | UTF-8 | bg
 
 | Catalan | | ct
 
