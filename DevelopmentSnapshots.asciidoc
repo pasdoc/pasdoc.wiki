@@ -1,15 +1,13 @@
-You can try the current development version of link:Home[PasDoc] by
-downloading snapshot from here:
+Try the current development version of link:Home[PasDoc] by downloading snapshot from here:
 
 http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
 
-These snapshots look like regular link:Home[PasDoc] releases, but
-are actually compiled (every night) from current SVN code.
+These snapshots look like regular link:Home[PasDoc] releases, but are actually compiled automatically from [current GitHub code](https://github.com/pasdoc/pasdoc).
 
 Don't be confused by their version numbers. As version, they show the
 number of last released link:Home[PasDoc] version, but in fact they
 are just snapshots. When reporting bugs for them, please mention that
-you used the snapshots, and mention their date (or SVN revision).
+you used the snapshots, and mention their date (or Git revision).
 
 Remember that you can always download and compile current pasdoc sources
 yourself. See the GIT and SVN instructions link:Home[on the main page] and
