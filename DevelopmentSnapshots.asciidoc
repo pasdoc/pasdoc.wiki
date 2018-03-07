@@ -2,7 +2,7 @@ Try the current development version of link:Home[PasDoc] by downloading snapshot
 
 http://michalis.ii.uni.wroc.pl/pasdoc-snapshots/
 
-These snapshots look like regular link:Home[PasDoc] releases, but are actually compiled automatically from [current GitHub code](https://github.com/pasdoc/pasdoc).
+These snapshots look like regular link:Home[PasDoc] releases, but are actually compiled automatically from https://github.com/pasdoc/pasdoc[current GitHub code].
 
 Don't be confused by their version numbers. As version, they show the
 number of last released link:Home[PasDoc] version, but in fact they
