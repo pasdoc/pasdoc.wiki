@@ -1,5 +1,5 @@
-The link:CommandLine[CommandLine] option --visible-members (short
-form is -M) controls what class members are visible in final
+The link:CommandLine[CommandLine] option `--visible-members` (short
+form is `-M`) controls what class members are visible in final
 documentation. The following visibility types are known:
 
 * private
@@ -9,9 +9,7 @@ documentation. The following visibility types are known:
 * public
 * published
 * automated
-
-* implicit (see link:ImplicitVisibilityOption[--implicit-visibility
-option])
+* implicit (public or published; see link:ImplicitVisibilityOption[--implicit-visibility option])
 
 Example:
 
