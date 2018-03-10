@@ -1,6 +1,6 @@
 # [[overview]] Overview
 
-link:CommandLine[CommandLine] option `--auto-link` tells pasdoc to automatically turn identifiers into links inside your descriptions. In link:PasDocGui[PasDocGui] you can check the box __Automatically turn identifiers into links_, for the same effect.
+link:CommandLine[CommandLine] option `--auto-link` tells pasdoc to automatically turn identifiers into links inside your descriptions. In link:PasDocGui[PasDocGui] you can check the box _Automatically turn identifiers into links_, for the same effect.
 
 The goal is for you to not have to use the link:LinkTag[@link tag] explicitly so often.
 
