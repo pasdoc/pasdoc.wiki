@@ -7,7 +7,7 @@ passing `--use-tipue-search` option to pasdoc, everything else is done automatic
 
 # [[tipue-is-client-side-engine]] Tipue is a client-side engine
 
-Note that _Tipue_ is a client-side search engine (as it uses JavaScript for everything). This means that the whole work is done on the client-side, i.e. by your web browser. 
+Note that _Tipue_ is a client-side search engine (as it uses JavaScript for everything). This means that the whole work is done by your web browser. 
 
 - On one hand, this is comfortable, as it allows the "search" functionality to "just work", no matter how you view the documentation (through a HTTP server or not).
 
