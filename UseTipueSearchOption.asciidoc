@@ -2,7 +2,7 @@ Pass the link:CommandLine[CommandLine] option `--use-tipue-search` to pasdoc (or
 
 The search is implemented using http://www.tipue.com/[Tipue]. It is a nice lightweight JavaScript search engine. You don't have to know how it works -- you need to _only_ pass the `--use-tipue-search` option to pasdoc, everything else is done automatically and you get a working "Search" box in your HTML documentation.
 
-# [[tipue-is-client-side-engine]] Tipue is a client-side search engine
+# Tipue is a client-side search engine
 
 Note that _Tipue_ is a client-side search engine (as it uses JavaScript for everything). This means that the whole work is done by your web browser. 
 
