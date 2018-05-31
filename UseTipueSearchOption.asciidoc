@@ -10,7 +10,7 @@ Note that _Tipue_ is a client-side search engine (as it uses JavaScript for ever
 
 - On the other hand, the browser has to download the (potentially large) "index data" of your documentation when doing a search. _Tipue_ search cannot show any results before this data is downloaded. You should watch the size of `tipuesearch/tipuesearch_content.js` file (in earlier versions, `tipuesearch_data.js`) in your generated documentation. If it's too large (if downloading it takes a while), then possibly you have outgrown the _Tipue_ capabilities, and you should look into other search implementations (e.g. your own server-side search, or using Google search box).
 
-That said, it works quite nicely with a even large documentation in our experience (_Castle Game Engine_ is using it with over 150 units...).
+That said, it works quite nicely even with a large documentation in our experience (_Castle Game Engine_ is using it with over 150 units...).
 
 To test the speed, you can:
 
