@@ -53,7 +53,7 @@ link:CommandLine[Command Line]: ::
 ** link:Latex2RtfOutput[--format=latex2rtf]
 ** link:SimpleXmlOutput[--format=simplexml]
 * link:AutoAbstractOption[--auto-abstract]
-* link:AutoLinkOption[--auto-link]
+* link:AutoLinkOption[--auto-link, --auto-link-exclude]
 * link:CacheOption[--cache]
 * link:CommentMarker[--marker, --staronly, --marker-optional]
 * link:ConditionalDefines[--define, --conditionals]
