@@ -21,7 +21,7 @@ link:CvsTag[@cvs]:: Obtain last modification time or author name from cvs $Date 
 link:ListTags[@definitionList]:: Create definition list
 link:DeprecatedTag[@deprecated]:: Mark this item as deprecated
 link:ExcludeTag[@exclude]:: Exclude this item from documentation
-link:TrueFalseNilTag[@false]::Insert the specially formatted text "false"
+link:TrueFalseNilTag[@false]:: Insert the specially formatted text "false"
 link:HtmlTag[@html]:: Insert the direct HTML code into HTML output
 link:ImageTag[@image]:: Include image file
 link:IncludeTag[@include]:: Include description from file
