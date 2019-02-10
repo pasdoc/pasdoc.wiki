@@ -6,12 +6,13 @@ used:
 
 # [[options-to-create-graph-files]] Options to create graph files
 
---graphviz-uses and --graphviz-classes will generate GVUses.dot and
-GVClasses.dot files that can be used as input for the `dot` program from
+`--graphviz-uses` and `--graphviz-classes` will generate `GVUses.dot` and
+`GVClasses.dot` files that can be used as input for the `dot` program from
 the http://www.graphviz.org/[GraphViz] package like this:
 
 ----
-dot -T png GVUses.dot > GVUses.png dot -T png GVClasses.dot > GVClasses.png
+dot -T png GVUses.dot > GVUses.png
+dot -T png GVClasses.dot > GVClasses.png
 ----
 
 This will generate a file GVUses.png containing a graph of unit
