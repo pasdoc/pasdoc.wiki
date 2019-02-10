@@ -5,7 +5,7 @@ specifies the basename of the generated documentation filename (or
 filenames in case of link:HtmlHelp[HtmlHelp]). If this is not
 specified, it uses the default value docs.
 
-E.g. default behaviout of LaTeX generator_ is to create a file named
+E.g. default behaviout of *LaTeX generator* is to create a file named
 docs.tex. But if you call pasdoc like this
 
 ----
