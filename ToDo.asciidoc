@@ -16,7 +16,7 @@ different path than unit.
 * link:ToDoSearch[ToDoSearch]
 * link:ToDoSpellChecking[ToDoSpellChecking]
 * link:ToDoOfflineDocs[ToDoOfflineDocs]
-* http://pasdoc.svn.sourceforge.net/viewvc/pasdoc/trunk/tests/todo/[tests/todo/ directory of pasdoc sources] contains some ready test cases of known problems that should be fixed.
+* https://github.com/pasdoc/pasdoc/tree/master/tests/testcases/todo[tests/testcases/todo/ directory of pasdoc sources] contains some ready test cases of known problems that should be fixed.
 * link:ToDoOverloadingLinking[ToDoOverloadingLinking]
 * Global properties (implemented by FPC) parsing could be improved.
 +
