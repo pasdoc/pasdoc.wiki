@@ -39,7 +39,7 @@ link:AdvancedFeatures[AdvancedFeatures] of PasDoc.
 
 http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc. All the developers are listening there:)
 
-You can also use the [GitHub issues](https://github.com/pasdoc/pasdoc/issues) to report bugs and feature requests. If you would like to contribute, it's best to https://github.com/pasdoc/pasdoc/pulls[submit a pull request using GitHub], although you can also attach a patch file to an issue.
+You can also use the https://github.com/pasdoc/pasdoc/issues[GitHub issues] to report bugs and feature requests. If you would like to contribute, it's best to https://github.com/pasdoc/pasdoc/pulls[submit a pull request using GitHub], although you can also attach a patch file to an issue.
 
 We have also collected some older "wanted features" on the link:WantedFeatures[WantedFeatures] list. And there is a link:ToDo[ToDo] list.
 
