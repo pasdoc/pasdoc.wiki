@@ -7,7 +7,7 @@ and from external files.
 # Download
 
 Download stable PasDoc releases at
-https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page].
+https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page]. In the future, binary releases will be https://github.com/pasdoc/pasdoc/releases[published as GitHub releases].
 
 You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
 
@@ -39,7 +39,7 @@ link:AdvancedFeatures[AdvancedFeatures] of PasDoc.
 
 http://lists.sourceforge.net/lists/listinfo/pasdoc-main[Subscribe and post to our "pasdoc-main" mailing list] to discuss anything related to PasDoc. All the developers are listening there:)
 
-You can also use the SourceForge ticket system to report https://sourceforge.net/p/pasdoc/bugs/[bugs] and https://sourceforge.net/p/pasdoc/feature-requests/[feature requests]. Patches can be submittted as attachments to the https://sourceforge.net/p/pasdoc/patches/[patches tracker], or you can https://github.com/pasdoc/pasdoc/pulls[submit pull requests through GitHub].
+You can also use the [GitHub issues](https://github.com/pasdoc/pasdoc/issues) to report bugs and feature requests. If you would like to contribute, it's best to https://github.com/pasdoc/pasdoc/pulls[submit a pull request using GitHub], although you can also attach a patch file to an issue.
 
 We have also collected some older "wanted features" on the link:WantedFeatures[WantedFeatures] list. And there is a link:ToDo[ToDo] list.
 
@@ -65,12 +65,10 @@ In short, just call
 git clone https://github.com/pasdoc/pasdoc.git
 ----
 +
-Alternatively, you can get the same code from the SVN. You can use
-GitHub repository as an SVN URL, or you can use SourceForge SVN
-(automatically synchronized). In short, just call
+Alternatively, you can get the same code using SVN. In short, just call
 +
 ----
-svn co http://svn.code.sf.net/p/pasdoc/code/trunk
+svn co https://github.com/pasdoc/pasdoc.git/trunk
 ----
 * See link:CompilingPasDoc[CompilingPasDoc] for instructions how to compile PasDoc.
 * See link:ReleaseMaking[ReleaseMaking] to know how we test and package PasDoc for final releases.
@@ -81,5 +79,3 @@ About these web pages:
 
 * We are using wiki to easily update these pages. You are welcome to contribute to the documentation!
 * All text within this wiki is licensed on terms of http://www.gnu.org/copyleft/gpl.html[GNU General Public License] (just like PasDoc sources).
-
-See also http://sourceforge.net/projects/pasdoc[PasDoc project page on SourceForge].
