@@ -29,10 +29,7 @@ tags like @version and @since. Both tags are commonly in use and should
 be introduced to link:Home[PasDoc]. It's very hard to find out when
 a unit ect. had been introduced to the API or had been changed in depth
 without such tags. Such informations including @author should appear at
-the top of the page and not at the bottom. Last but not least there
-should be a switch in the GUI turning on/off opening a new HTML page in
-the browser. There is the fabulous key F5 for refreshing a page's
-content when openend once :-)
+the top of the page and not at the bottom.
 
 * Comment grouping +
 Would it be possible to set a command line option for
