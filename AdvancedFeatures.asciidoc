@@ -10,6 +10,6 @@ Summary of the most important non-obvious PasDoc features:
 * link:AutoAbstractOption[--auto-abstract] command-line option allows you to automatically treat the 1st sentence of the description as an abstract.
 * link:SpellChecking[Spell checking].
 * link:CacheOption[Caching for faster generation of documentation].
-* link:MarkdownOption[Markdown support for emphasis, lists, code blocks etc.].
+* link:MarkdownOption[Markdown support for emphasis, lists, code blocks etc.]
 
 If you want to compare link:Home[PasDoc] to FpDoc (another open-source Pascal documentation tool), see link:PasDocFpDocComparison[PasDocFpDocComparison] .
