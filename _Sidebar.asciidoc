@@ -53,6 +53,7 @@ link:CommandLine[Command Line]: ::
 ** link:Latex2RtfOutput[--format=latex2rtf]
 ** link:SimpleXmlOutput[--format=simplexml]
 * link:AutoAbstractOption[--auto-abstract]
+* link:AutoBackComments[--auto-back-comments]
 * link:AutoLinkOption[--auto-link, --auto-link-exclude]
 * link:CacheOption[--cache]
 * link:CommentMarker[--marker, --staronly, --marker-optional]
