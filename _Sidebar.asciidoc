@@ -83,6 +83,7 @@ link:CommandLine[Command Line]: ::
 * link:SpellChecking[--spell-check, --spell-check-ignore-words]
 * link:UseTipueSearchOption[--use-tipue-search]
 * link:WriteUsesList[--write-uses-list]
+* link:ConfigFileOption[@<config-file.txt>]
 
 
 Development: ::
