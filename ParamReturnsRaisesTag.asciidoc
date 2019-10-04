@@ -1,8 +1,8 @@
 link:Home[PasDoc] supports three link:SupportedTags[tags] for describing functions: @param, @returns and @raises.
 
-* @param marks the description of a function's parameter
+* @param marks the description of a function's parameter. First word in tag parameter must be the name of function's parameter.
 * @returns marks the description of a function's result value
-* @raises marks the description of an exception raised inside a function
+* @raises marks the description of an exception raised inside a function. First word in tag parameter must be the class of exception raised.
 
 Examples:
 
