@@ -54,12 +54,11 @@ if Foo then
 
 ## Notes on lists
 
-Lists are defined with the usual format:
+List items are defined with the usual format:
 
 [source]
 ----
 [WHITESPACE*N]MARKER[item contents]
-NEWLINE
 ----
 
 Where:
@@ -68,7 +67,6 @@ Where:
 * `MARKER` is
    - `*` or `-`, followed by one whitespace character, for unordered lists
    - NUMBER, followed by `.` or `)`, followed by one whitespace character, for ordered lists
-* NEWLINE is an empty line
 
 Nested lists are supported as well. Each nested list must be indented with at least one more whitespace character than the parent item:
 
@@ -79,6 +77,58 @@ Nested lists are supported as well. Each nested list must be indented with at le
     * item 1.3
 ----
 
+Note that PasDoc implementation of lists is somewhat simpler and stricter than, f.i., GitHub has. 
+PasDoc is much about indents - almost always a content belonging to one nesting level has the same indent. Exception is for text content without **empty line** only.
+Rules of how PasDoc reads list item contents (hereafter **indent of a text line** means number of leading whitespace characters and **indent of a list item** means number of leading characters before first character of item content - that is, leading whitespace characters plus list marker).
+
+* List item with indent lesser than current means current list is finished
+[source]  
+----
+ * item 1
+  * item 1.2
+ * item 2
+----
+
+* List item with indent greater than current means nested list
+[source]  
+----
+* item 1
+ * item 1.1
+----
+
+* Line of text not preceded by **empty line** belongs to current item regardless of indent
+[source]  
+----
+* item 1
+  * item 1.1
+text 1.1
+   text 1.1
+----
+
+* Line of text preceded by **empty line** must have the same or greater indent to belong to current item. Text with lesser indent means current list is finished
+
+[source]  
+----
+* item 1
+  * item 1.1
+    text 1.1
+      text 1.1
+* item 2
+  * item 2.1
+
+   text 2
+----
+
+* List item with the same indent is considered sibling of current item within current list (even preceded by **empty line**!)
+
+[source]  
+----
+* item 1
+
+* item 2
+
+* item 3
+----
 
 # [[example-unit]] Example unit
 
