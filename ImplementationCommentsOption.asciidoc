@@ -1,0 +1,50 @@
+Use `--implementation-comments` to scan implementation section of a unit in addition to default interface section. This way one could keep interface section short while having full descriptions in the inner part of a unit.
+
+Usually documentation generators, even professional ones, only scan interface sections requiring you to have all long descriptions there thus bloating the declarations and making it difficult to navigate. Luckily PasDoc has unique feature of scanning the implementation section to cope with that mess.
+
+** TODO sample of BEFORE and AFTER **
+
+Option has three values determining how info is merged:
+
+* `prefer-interface` - Read both interface and implementation comments. Use whichever comment is
+non-empty. If they are both non-empty, use the interface comment.
+* `join` - Read both interface and implementation comments, and concatenate them. The concatenation
+process is smart: if the interface comment is also present (repeated) at the beginning of the
+implementation comment, then it will be ignored (to not repeat 2x the same text in the
+concatenated result)
+* `prefer-implementation` - Just like "prefer interface", but if both comments are non-empty,
+use the implementation comment
+
+** TODO samples of each option value
+
+```pascal
+
+```
+
+Notes
+-----
+
+* Currently descriptions from implementation section are considered additional to that from interface section. This means that if an item doesn't appear in interface section, it won't appear in resulting documentation. Private things will remain private.
+* Scanning of implementation section pretty heavily depends on correct set of DEFINEs. When a necessary define is missing, parser could reject the whole file because it won't be able to process it right. Consider this sample:
+```pascal
+const NewLine = {$IFDEF MSWINDOWS} #13#10 {$ENDIF} {$IFDEF POSIX} #10 {$ENDIF};
+```
+By default PasDoc knows nothing about `MSWINDOWS` and `POSIX` defines so it will consider them both undefined and compute the following line to process:
+```pascal
+const NewLine = ;
+```
+Of course this will fail.
+The same with `$IF` directives - the only function PasDoc understands is `Defined`, any other conditions will be ignored. So if you really have something valuable surrounded by such directive
+```pascal
+{$IF CompilerVersion > 20}
+// SuperConst that requires modern compiler!
+const MySuperConst = 1;
+{$IFEND}
+```
+just add some special define, say `PASDOC`, to condition and execute PasDoc with `-d PASDOC` parameter.
+```pascal
+{$IF Defined(PASDOC) or (CompilerVersion > 20)}
+// SuperConst that requires modern compiler!
+const MySuperConst = 1;
+{$IFEND}
+```
