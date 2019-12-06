@@ -84,7 +84,7 @@ link:CommandLine[Command Line]: ::
 * link:UseTipueSearchOption[--use-tipue-search]
 * link:WriteUsesList[--write-uses-list]
 * link:ConfigFileOption[@<config-file.txt>]
-
+* link:ImplementationCommentsOption[--implementation-comments]
 
 Development: ::
 * link:CompilingPasDoc[Compiling]
