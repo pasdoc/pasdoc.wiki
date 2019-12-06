@@ -157,4 +157,16 @@ link:ExternalClassHierarchy[--external-class-hierarchy]::
 Define hierarchy of classes not included in your source code, for more
 complete class tree diagrams.
 
+link:AutoBackComments[--auto-back-comments]::
+Automatically assign a `//` comment without a special marker to the preceding identifier on the same line.
+
+link:MarkdownOption[--markdown]::
+Parse Markdown syntax in the comments. This allows to specify various formatting options without writing tags, which sometimes looks much more readable.
+
+link:ConfigFileOption[@<path-to-file>]::
+Read options from file.
+
+link:ImplementationCommentsOption[--implementation-comments]::
+Scan implementation section of a unit in addition to default interface section.
+
 Confused? Maybe some link:CommandlineExamples[Examples] can help.
