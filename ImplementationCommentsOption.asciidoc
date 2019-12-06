@@ -1,24 +1,154 @@
-Use `--implementation-comments` to scan implementation section of a unit in addition to default interface section. This way one could keep interface section short while having full descriptions in the inner part of a unit.
+Use `--implementation-comments` option to scan implementation section of a unit in addition to default interface section. This way one could keep interface section short while having full descriptions in the inner part of a unit.
 
 Usually documentation generators, even professional ones, only scan interface sections requiring you to have all long descriptions there thus bloating the declarations and making it difficult to navigate. Luckily PasDoc has unique feature of scanning the implementation section to cope with that mess.
 
-** TODO sample of BEFORE and AFTER **
+**Without the option**
+
+```pascal
+unit Foo;
+
+interface
+
+type
+  TCl = class
+    { This method should do something
+      @param Par1 - parameter #1
+      @param Par2 - parameter #2
+      
+      @return Success flag
+      @raises Exception on error
+    }
+    function Bar(const Par1, Par2: string): Boolean;
+    { This method should do something extended
+      @param Par1 - parameter #1
+      @param Par2 - parameter #2
+      
+      @return Success flag
+      @raises Exception on error
+    }
+    function BarEx(const Par1, Par2: string): Boolean;
+  end;
+
+implementation
+
+function TCl.Bar(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+function TCl.BarEx(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+end.
+```
+
+Class declaration is overloaded and, with a dozen of methods, you can't get an overview of class interface. Moreover, a developer working on a unit doesn't see method description nearby so he has to jump to interface or refer to docs.
+
+**With option in join mode (for modes see below)**
+
+```pascal
+unit Foo;
+
+interface
+
+type
+  TCl = class
+    // This method should do something
+    function Bar(const Par1, Par2: string): Boolean;
+    // This method should do something extended
+    function BarEx(const Par1, Par2: string): Boolean;
+  end;
+
+implementation
+
+{ This method should do something
+  @param Par1 - parameter #1
+  @param Par2 - parameter #2
+  
+  @return Success flag
+  @raises Exception on error
+}
+function TCl.Bar(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+{ This method should do something extended
+  @param Par1 - parameter #1
+  @param Par2 - parameter #2
+  
+  @return Success flag
+  @raises Exception on error
+}
+function TCl.BarEx(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+end.
+```
+
+Class declaration is clean and tidy, still having very short one-line descriptions, and full specification is stored inside the unit. Developer has description near a method he is working on.
 
 Option has three values determining how info is merged:
 
-* `prefer-interface` - Read both interface and implementation comments. Use whichever comment is
+|===============
+| `prefer-interface` | Read both interface and implementation comments. Use whichever comment is
 non-empty. If they are both non-empty, use the interface comment.
-* `join` - Read both interface and implementation comments, and concatenate them. The concatenation
+| `join` | Read both interface and implementation comments, and concatenate them. The concatenation
 process is smart: if the interface comment is also present (repeated) at the beginning of the
 implementation comment, then it will be ignored (to not repeat 2x the same text in the
 concatenated result)
-* `prefer-implementation` - Just like "prefer interface", but if both comments are non-empty,
+| `prefer-implementation` | Just like "prefer interface", but if both comments are non-empty,
 use the implementation comment
+|===============
 
-** TODO samples of each option value
+**Sample**
+
+Having this unit
 
 ```pascal
-...
+unit Foo;
+
+interface
+
+// This method should do something
+function Bar(const Par: string): Boolean;
+
+implementation
+
+{ This method should do something and return a flag
+  @param Par - parameter
+  @return Success flag
+}
+function Bar(const Par: string): Boolean;
+begin
+  ...
+end;
+
+end.
+```
+
+the resulting descriptions will be
+
+* Mode `prefer-interface`:
+```
+This method should do something
+```
+
+* Mode `join` (to avoid duplication, interface description must be contained in the beginning of implementation description)
+```
+This method should do something and return a flag
+  @param Par - parameter
+  @return Success flag
+```
+* Mode `prefer-implementation`
+```
+This method should do something and return a flag
+  @param Par - parameter
+  @return Success flag
 ```
 
 Notes
