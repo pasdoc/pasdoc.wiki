@@ -1,8 +1,54 @@
-Use `--implementation-comments` option to scan implementation section of a unit in addition to default interface section. This way one could keep interface section short while having full descriptions in the inner part of a unit.
+Use the `--implementation-comments` command-line option to parse the implementation section of a unit in addition to the interface section. This way you can place the documentation comments inside the implementation section, keeping the interface section shorter.
 
-Usually documentation generators, even professional ones, only scan interface sections requiring you to have all long descriptions there thus bloating the declarations and making it difficult to navigate. Luckily PasDoc has unique feature of scanning the implementation section to cope with that mess.
+# Example
 
-**Without the option**
+Documentation inside the implementation (using the `--implementation-comments=join` option):
+
+```pascal
+unit Foo;
+
+interface
+
+type
+  TCl = class
+    // This method should do something.
+    function Bar(const Par1, Par2: string): Boolean;
+    // This method should do something extended.
+    function BarEx(const Par1, Par2: string): Boolean;
+  end;
+
+implementation
+
+{ This method should do something.
+  @param Par1 - parameter #1
+  @param Par2 - parameter #2
+  
+  @return Success flag
+  @raises Exception on error
+}
+function TCl.Bar(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+{ This method should do something extended.
+  @param Par1 - parameter #1
+  @param Par2 - parameter #2
+  
+  @return Success flag
+  @raises Exception on error
+}
+function TCl.BarEx(const Par1, Par2: string): Boolean;
+begin
+  ...
+end;
+
+end.
+```
+
+This way the interface section is clean (but it still has short descriptions), and the full documentation is inside the unit implementation. Developer can see a documentation near the implementation of the method.
+
+It is equivalent to the following documentation inside the interface (without using `--implementation-comments=...`):
 
 ```pascal
 unit Foo;
@@ -19,6 +65,7 @@ type
       @raises Exception on error
     }
     function Bar(const Par1, Par2: string): Boolean;
+
     { This method should do something extended
       @param Par1 - parameter #1
       @param Par2 - parameter #2
@@ -44,65 +91,17 @@ end;
 end.
 ```
 
-Class declaration is overloaded and, with a dozen of methods, you can't get an overview of class interface. Moreover, a developer working on a unit doesn't see method description nearby so he has to jump to interface or refer to docs.
+# Possible arguments (how to merge information)
 
-**With option in join mode (for modes see below)**
-
-```pascal
-unit Foo;
-
-interface
-
-type
-  TCl = class
-    // This method should do something
-    function Bar(const Par1, Par2: string): Boolean;
-    // This method should do something extended
-    function BarEx(const Par1, Par2: string): Boolean;
-  end;
-
-implementation
-
-{ This method should do something
-  @param Par1 - parameter #1
-  @param Par2 - parameter #2
-  
-  @return Success flag
-  @raises Exception on error
-}
-function TCl.Bar(const Par1, Par2: string): Boolean;
-begin
-  ...
-end;
-
-{ This method should do something extended
-  @param Par1 - parameter #1
-  @param Par2 - parameter #2
-  
-  @return Success flag
-  @raises Exception on error
-}
-function TCl.BarEx(const Par1, Par2: string): Boolean;
-begin
-  ...
-end;
-
-end.
-```
-
-Class declaration is clean and tidy, still having very short one-line descriptions, and full specification is stored inside the unit. Developer has description near a method he is working on.
-
-Option has three values determining how info is merged:
+The `--implementation-comments` option has three possible arguments, that determine how the information is merged:
 
 |===============
 | `prefer-interface` | Read both interface and implementation comments. Use whichever comment is
 non-empty. If they are both non-empty, use the interface comment.
 | `join` | Read both interface and implementation comments, and concatenate them. The concatenation
-process is smart: if the interface comment is also present (repeated) at the beginning of the
-implementation comment, then it will be ignored (to not repeat 2x the same text in the
-concatenated result)
+process is smart: if the interface comment is precisely repeated at the implementation comment (like `This method should do something.` in the above example) then it will be ignored.
 | `prefer-implementation` | Just like "prefer interface", but if both comments are non-empty,
-use the implementation comment
+use the implementation comment.
 |===============
 
 **Sample**
@@ -133,48 +132,26 @@ end.
 
 the resulting descriptions will be
 
-* Mode `prefer-interface`:
+* Using `--implementation-comments=prefer-interface`:
 ```
 This method should do something
 ```
 
-* Mode `join` (to avoid duplication, interface description must be contained in the beginning of implementation description)
+* Using `--implementation-comments=join`
 ```
 This method should do something and return a flag
   @param Par - parameter
   @return Success flag
 ```
-* Mode `prefer-implementation`
+* Using `--implementation-comments=prefer-implementation` (same result as with  `--implementation-comments=join` in this case):
 ```
 This method should do something and return a flag
   @param Par - parameter
   @return Success flag
 ```
 
-Notes
------
+# Notes
 
-* Currently descriptions from implementation section are considered additional to that from interface section. This means that if an item doesn't appear in interface section, it won't appear in resulting documentation. Private things will remain private.
-* Scanning of implementation section pretty heavily depends on correct set of DEFINEs. When a necessary define is missing, parser could reject the whole file because it won't be able to process it right. Consider this sample:
-```pascal
-const NewLine = {$IFDEF MSWINDOWS} #13#10 {$ENDIF} {$IFDEF POSIX} #10 {$ENDIF};
-```
-By default PasDoc knows nothing about `MSWINDOWS` and `POSIX` defines so it will consider them both undefined and compute the following line to process:
-```pascal
-const NewLine = ;
-```
-Of course this will fail.
-The same with `$IF` directives - the only function PasDoc understands is `Defined`, any other conditions will be ignored. So if you really have something valuable surrounded by such directive
-```pascal
-{$IF CompilerVersion > 20}
-// SuperConst that requires modern compiler!
-const MySuperConst = 1;
-{$IFEND}
-```
-just add some special define, say `PASDOC`, to condition and execute PasDoc with `-d PASDOC` parameter.
-```pascal
-{$IF Defined(PASDOC) or (CompilerVersion > 20)}
-// SuperConst that requires modern compiler!
-const MySuperConst = 1;
-{$IFEND}
-```
+* Regardless of the `--implementation-comments` option, only the items present in the interface section of a unit  are visible in the final documentation. In other words, using `--implementation-comments` is only a way to "enhance" the documentation of items from the interface section. It doesn't make the internal unit identifiers visible in the documentation.
+
+* Just like with the interface section: To successfully parse the implementation section, make sure that PasDoc is aware of the conditional symbols that are defined. See the link:ConditionalDefines[conditional compilation documentation], in particular section there https://github.com/pasdoc/pasdoc/wiki/ConditionalDefines#make-sure-the-resulting-code-is-valid[Make sure the resulting code is valid] .
