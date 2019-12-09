@@ -152,7 +152,6 @@ search paths?
 by link:Home[PasDoc] (some mapping file class/function -> html file
 must exist for this)
 
-* link:WantedFeaturesParsingImplementation[WantedFeaturesParsingImplementation]
 * Generating Labels and URL in Graphviz files to link images classes
 files in HTML (or HTML Help).
 http://home.so-net.net.tw/oodtsen/wingraphviz/index.htm[Look How to do in Clinet-side image map]. With this feature, it's possible to navigate
