@@ -1,3 +1,5 @@
+**This document is obsolete now. It is implemented: link:ImplementationCommentsOption[--implementation-comments]**
+
 # [[parsing-implementation-section]] Parsing implementation section
 
 Currently, link:Home[PasDoc] only parses the interface section of a
