@@ -70,6 +70,7 @@ link:CommandLine[Command Line]: ::
 * link:IgnoreMarkerOption[--ignore-marker]
 * link:IntroductionAndConclusion[--introduction, --conclusion, -A, --additional]
 * link:ImplicitVisibilityOption[--implicit-visibility]
+* link:TrueFalseNilTag[--lowercase-keywords]
 * link:IncludeByVisibility[--visible-members]
 * link:IncludeCreationTimeOption[--include-creation-time]
 * link:IncludeInSearchPath[--include]
