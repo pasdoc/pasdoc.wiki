@@ -42,6 +42,7 @@ link:SupportedTags[Supported Tags]: ::
 * link:TableTags[@table, @row, @rowHead, @cell]
 * link:TrueFalseNilTag[@nil, @true, @false]
 * link:TagsParametersMatching[@(, @)]
+* link:UrlTag[@url]
 
 
 link:CommandLine[Command Line]: ::
