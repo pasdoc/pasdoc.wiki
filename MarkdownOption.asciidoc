@@ -136,4 +136,4 @@ See the https://github.com/pasdoc/pasdoc/blob/master/tests/testcases/ok_markdown
 
 # [[future]] Future
 
-Going forward, we want to implement as much as possible from [GitHub Flavored Markdown](https://github.github.com/gfm/) syntax. All new Markdown features implemented in PasDoc should follow that spec as closely as possible.
+Going forward, we want to implement as much as possible from https://github.github.com/gfm/[GitHub Flavored Markdown] syntax. All new Markdown features implemented in PasDoc should follow that spec as closely as possible.
