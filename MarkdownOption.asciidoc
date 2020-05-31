@@ -133,3 +133,7 @@ text 1.1
 # [[example-unit]] Example unit
 
 See the https://github.com/pasdoc/pasdoc/blob/master/tests/testcases/ok_markdown.pas[test unit of this feature] and https://raw.githubusercontent.com/pasdoc/pasdoc/master/tests/testcases_output/html/ok_markdown/ok_markdown.html[pasdoc output for this test (generated with --markdown option)].
+
+# [[future]] Future
+
+Going forward, we want to implement as much as possible from [GitHub Flavored Markdown](https://github.github.com/gfm/) syntax. All new Markdown features implemented in PasDoc should follow that spec as closely as possible.
