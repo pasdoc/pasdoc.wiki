@@ -9,6 +9,7 @@ Note that only a subset of Markdown syntax is supported.
 * Bold text: `+**bold**+` or `+__bold__+` (output like link:BoldAndItalicTags[@bold tag])
 * Italic text: `+*italic*+` or `+_italic_+` (output like link:BoldAndItalicTags[@italic tag])
 * Inline code: `++`code`++` (output like link:CodeTag[@code tag])
+* Links: `[Link Title](https://example.org/link-target)` (output like link:UrlTag[@url tag])
 * Multi-line code (preformatted text, output like link:PreformattedTag[@preformatted tag]): 
 +
 *Important note*: Use 3 backtick characters, like this +```+, to  make this work. In the example below we show 3 apostrophes because of a limitation of GitHub wiki formatting (seems to implement incomplete/old AsciiDoctor syntax for escaping).
