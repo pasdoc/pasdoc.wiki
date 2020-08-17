@@ -48,7 +48,11 @@ For example you can write
 [source,pascal]
 ----
 { Diagram below shows how this procedure works:
-  @image(diagram.eps diagram.pdf diagram.png) }
+  @image(
+    diagram.eps
+    diagram.pdf 
+    diagram.png
+  ) }
 procedure DoSomething;
 ----
 
