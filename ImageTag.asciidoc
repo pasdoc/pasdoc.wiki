@@ -11,7 +11,7 @@ procedure DoSomething;
 
 File diagram.png must exist when you call pasdoc. It will be copied by pasdoc to the output directory. 
 
-The file must be in the folder of the source file containing the @image link:SupportedTags[tag] if the file name is given without a path. If the file is in a different folder than the source file a path must be specified using unix style path separators ("/"). 
+The filename is relative to the source file containing the `@image` tag. In the above example, the file `diagram.png` should be in the same directory as the source file. You can also use a relative filename, like `@image(../images/my.png)`. We recommend using slashes (`/`, Unix-style path separators) in the paths, as they will work on both Windows and Unix.
 
 Note that the image file format (and extension) will not be altered by
 pasdoc. So make sure that your included image is in the format
