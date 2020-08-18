@@ -1,7 +1,6 @@
 # [[basic-usage]] Basic usage
 
-You can use @image link:SupportedTags[tag] to include in the output a
-given image file. For example:
+You can use @image link:SupportedTags[tag] to include a given image file in the output. For example:
 
 [source,pascal]
 ----
@@ -10,8 +9,9 @@ given image file. For example:
 procedure DoSomething;
 ----
 
-File diagram.png must exist when you call pasdoc. It will be copied by
-pasdoc to the output directory.
+File diagram.png must exist when you call pasdoc. It will be copied by pasdoc to the output directory. 
+
+The file must be in the folder of the source file containing the @image link:SupportedTags[tag] if the file name is given without a path. If the file is in a different folder than the source file a path must be specified using unix style path separators ("/"). 
 
 Note that the image file format (and extension) will not be altered by
 pasdoc. So make sure that your included image is in the format
