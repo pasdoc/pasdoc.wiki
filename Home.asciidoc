@@ -6,8 +6,12 @@ and from external files.
 
 # Download
 
-Download stable PasDoc releases at
+Download:
+
+* Stable PasDoc release is at
 https://sourceforge.net/projects/pasdoc/files/[Sourceforge download page]. In the future, binary releases will be https://github.com/pasdoc/pasdoc/releases[published as GitHub releases].
+
+* Unstable (automatic build after every commit, published once automatic tests pass) releases are available at link:DevelopmentSnapshots[DevelopmentSnapshots].
 
 You can watch our https://sourceforge.net/p/pasdoc/news/[news page] to be notified about the new releases.
 
@@ -46,12 +50,8 @@ We have also collected some older "wanted features" on the link:WantedFeatures[W
 # Development
 
 See the
-http://svn.code.sf.net/p/pasdoc/code/trunk/ChangeLog[ChangeLog] for
+https://github.com/pasdoc/pasdoc/blob/master/ChangeLog[ChangeLog] for
 recent changes to PasDoc and a short history overview.
-
-If you want to get the newer version of PasDoc but yout don't want to
-compile PasDoc yourself, you can try
-link:DevelopmentSnapshots[DevelopmentSnapshots].
 
 PasDoc source code:
 
