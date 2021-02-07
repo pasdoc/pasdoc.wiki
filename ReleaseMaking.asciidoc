@@ -72,7 +72,7 @@ lazbuild source/gui/pasdoc_gui.lpi
 * Compile link:PasDocGui[PasDocGui] interactively, from within Lazarus.
 * Test pasdoc_gui: for basic test, open the project with pasdoc's autodoc source/autodoc/autodoc.pds and hit "Generate".
 
-For platforms where pasdoc_gui is included in releases (currently this means Linux-x86, Darwin-x86, Win32) the make dist-... will automatically compile and include pasdoc_gui binary (using lazbuild to compile Lazarus package and project in batch mode).
+For platforms where pasdoc_gui is included in releases, the `make dist-...` will automatically compile and include `pasdoc_gui` binary (using lazbuild to compile Lazarus package and project in batch mode).
 
 # [[recompile-and-archive-all-releases]] Recompile and archive all releases
 
