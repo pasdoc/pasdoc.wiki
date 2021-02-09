@@ -81,7 +81,11 @@ For basic test of  pasdoc_gui, open the project with pasdoc's autodoc source/aut
 +
 ----
 cd pasdoc/source/autodoc/
-make clean public upload SF_USERNAME=my_user_name
+make clean public upload
+
+cd  ../../../pasdoc.github.io/
+git commit -m "Updated autodoc"
+git push
 ----
 * https://sourceforge.net/p/pasdoc/news/[Submit news item] _PasDoc x.y.z released_
 * Announce new release on http://freshcode.club/projects/pasdoc.
