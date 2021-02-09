@@ -26,6 +26,8 @@ _Note that this feature is not available in latest released pasdoc version, x.y.
 
 **Note: This step is in practice automated now, using https://github.com/castle-engine/castle-engine/wiki/Cloud-Builds-(Jenkins)[Castle Game Engine Jenkins infrastructure] to automatically test and build PasDoc. The commands performed by Jenkins are configured in `Jenkinsfile` in the PasDoc repository.**
 
+* Make sure you have the latest stable FPC and Lazarus versions.
+
 * Run all the tests by
 +
 ```
@@ -35,8 +37,6 @@ make tests
 There are various comments inside `tests/run_all_tests.sh` about what is really happening. It runs various other tests we have prepared, it even compares the output with some "designated correct" output.
 +
 To be sure, you should run these tests on all targets.
-
-* Make sure you have the latest stable FPC and Lazarus versions.
 
 * To build for the current platform (OS and architecture) call this:
 +
