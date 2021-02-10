@@ -9,10 +9,9 @@ http://michalis.ii.uni.wroc.pl/~michalis/
 
 When adding new end-user visible feature, remember to always
 
-* add an entry to ChangeLog
+* add an entry to ChangeLog.md
 * add a testcase to tests/
 * add a documentation to wiki
-* make sure that http://lists.sourceforge.net/lists/listinfo/pasdoc-main[mailing list] is informed about it
 
 '''''
 
