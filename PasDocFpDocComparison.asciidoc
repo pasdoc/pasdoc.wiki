@@ -1,5 +1,5 @@
 Below I tried to summarize link:Home[PasDoc]
-(http://pasdoc.sourceforge.net/) and FpDoc
+(https://pasdoc.github.io/) and FpDoc
 (http://www.freepascal.org/docs-html/fpdoc/fpdoc.html) differences. This
 is written by link:MichalisKamburelis[MichalisKamburelis], an author
 of link:Home[PasDoc] -- but I tried to be as objective as I can.
