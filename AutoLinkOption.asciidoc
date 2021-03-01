@@ -83,7 +83,7 @@ procedure This;
 procedure Foo;
 ----
 
-The whole idea of auto-linking is that you will have to seldom use `@noAutoLink` and `@noAutoLinkHere` tags, but on the other hand you will almost never have to use `@link` tag. Without auto-linking, there's no need to ever use `@noAutoLink` or `@noAutoLinkHere` tags (they don't change anything), but you have to very often use @link tag.
+The idea of auto-linking is that you will have to sometimes add `@noAutoLink` and `@noAutoLinkHere` tags, but on the other hand you will be able to avoid a lot of `@link` tags. Without auto-linking, there's no need to ever use `@noAutoLink` or `@noAutoLinkHere` tags (they don't change anything), but you have to very often use the `@link` tag.
 
 # [[details]] Details
 
