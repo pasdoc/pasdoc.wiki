@@ -22,10 +22,13 @@ link:WritingDocumentation[WritingDocumentation] and
 link:SupportedTags[SupportedTags] for information on how to document
 your source code.
 
-Available output formats are link:HtmlOutput[HTML],
-link:HtmlHelp[HtmlHelp], link:LatexOutput[LaTeX],
-link:Latex2RtfOutput[Latex2rtf], link:SimpleXmlOutput[SimpleXml], link:PhpOutput[PHP].
-More output formats may be added in the future.
+Available output formats are 
+* link:HtmlOutput[HTML],
+* link:HtmlHelp[HtmlHelp], 
+* link:LatexOutput[LaTeX],
+* link:Latex2RtfOutput[Latex2rtf], 
+* link:SimpleXmlOutput[SimpleXml], 
+* link:PhpOutput[PHP].
 
 Check out the link:CommandLine[CommandLine] to get a better feeling
 for how PasDoc works. There is also a GUI interface, see
