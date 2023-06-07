@@ -1,3 +1,5 @@
+:doctitle: @longCode tag
+
 link:Home[PasDoc] uses the tag @longcode to mark example code which
 is preformatted so the layout should not be changed in the output. In
 addition link:Home[PasDoc] will add code highlighting like in the

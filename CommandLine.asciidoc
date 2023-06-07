@@ -1,3 +1,5 @@
+:doctitle: Command-line
+
 link:Home[PasDoc] is called like
 
 ----
